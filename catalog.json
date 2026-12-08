@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -51215,6 +51215,43 @@
       ],
       "contentFlags": [],
       "popularity": 73
+    },
+    {
+      "id": "ol27310398w",
+      "title": "Haunting Adeline",
+      "author": "H. D. Carlton",
+      "isbn": "9781638932918",
+      "cover": "c3",
+      "blurb": "A woman who can sway people's emotions meets a man who watches her closely and won't let her go.",
+      "aside": "A dark romance that leans hard into obsession, so know what you're signing up for before you start.",
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 624,
+      "tags": [
+        {
+          "text": "dark romance",
+          "accent": "rose"
+        },
+        {
+          "text": "obsessive love",
+          "accent": "gold"
+        },
+        {
+          "text": "manipulation powers",
+          "accent": "sage"
+        },
+        {
+          "text": "624 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Romance",
+        "Mystery & Thriller"
+      ],
+      "contentFlags": [],
+      "popularity": 13117
     }
   ]
 }
