@@ -1,5 +1,5 @@
 {
-  "version": 81,
+  "version": 82,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -50739,6 +50739,407 @@
       ],
       "contentFlags": [],
       "popularity": 10
+    },
+    {
+      "id": "ol19716704w",
+      "title": "Seven Days of Us",
+      "author": "Francesca Hornak",
+      "isbn": "9780349415611",
+      "cover": "c4",
+      "blurb": "A divided family is forced into a week of quarantine together at their country house over Christmas.",
+      "aside": "Everyone is busy pretending the holidays are fine, which makes a week stuck together the most entertaining kind of trouble.",
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 384,
+      "tags": [
+        {
+          "text": "family quarantine",
+          "accent": "rose"
+        },
+        {
+          "text": "country house christmas",
+          "accent": "gold"
+        },
+        {
+          "text": "sharp family comedy",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "contentFlags": [],
+      "popularity": 3
+    },
+    {
+      "id": "ol42401589w",
+      "title": "The Tenant",
+      "author": "Freida McFadden",
+      "isbn": "9781464238819",
+      "cover": "c5",
+      "blurb": "After losing his job, Blake rents a room to a charming stranger, and then his home starts to feel wrong.",
+      "aside": "Blake should have checked references before inviting Whitney in, and the book is happy to remind you of that.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 322,
+      "tags": [
+        {
+          "text": "unwanted housemate",
+          "accent": "rose"
+        },
+        {
+          "text": "domestic thriller",
+          "accent": "gold"
+        },
+        {
+          "text": "creeping dread",
+          "accent": "sage"
+        },
+        {
+          "text": "322 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Mystery & Thriller"
+      ],
+      "contentFlags": [],
+      "popularity": 176
+    },
+    {
+      "id": "ol42417175w",
+      "title": "The Crash",
+      "author": "Freida McFadden",
+      "isbn": "9781464228636",
+      "cover": "c4",
+      "blurb": "Eight months pregnant and stranded in a Maine blizzard, Tegan accepts a room from a couple who seem too kind.",
+      "aside": "Some rescues are a little too convenient, and this one arrives with a warm cabin and a very good reason to worry.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 376,
+      "tags": [
+        {
+          "text": "snowbound rescue",
+          "accent": "rose"
+        },
+        {
+          "text": "pregnant heroine",
+          "accent": "gold"
+        },
+        {
+          "text": "isolated cabin",
+          "accent": "sage"
+        },
+        {
+          "text": "376 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Mystery & Thriller"
+      ],
+      "contentFlags": [],
+      "popularity": 102
+    },
+    {
+      "id": "ol27729743w",
+      "title": "The Housemaid",
+      "author": "Freida McFadden",
+      "isbn": "9780349132853",
+      "cover": "c4",
+      "blurb": "A live-in housemaid begins to envy the glamorous life of the family she cleans for.",
+      "aside": "Every spotless room hides a secret, and the housemaid is the only one who keeps noticing.",
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "pageCount": 336,
+      "tags": [
+        {
+          "text": "live-in housemaid",
+          "accent": "rose"
+        },
+        {
+          "text": "toxic marriage",
+          "accent": "gold"
+        },
+        {
+          "text": "domestic suspense",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Mystery & Thriller"
+      ],
+      "contentFlags": [],
+      "popularity": 2555
+    },
+    {
+      "id": "ol471509w",
+      "title": "The A.B.C. Murders",
+      "author": "Agatha Christie",
+      "isbn": "9780008310226",
+      "cover": "c3",
+      "blurb": "A serial killer works through the alphabet, and only Hercule Poirot seems to see the pattern.",
+      "aside": "Christie's crime is methodical, and her detective is delightfully smug about it.",
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 227,
+      "tags": [
+        {
+          "text": "alphabet killer",
+          "accent": "rose"
+        },
+        {
+          "text": "poirot",
+          "accent": "gold"
+        },
+        {
+          "text": "golden age whodunit",
+          "accent": "sage"
+        },
+        {
+          "text": "227 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Mystery & Thriller"
+      ],
+      "contentFlags": [],
+      "popularity": 1343
+    },
+    {
+      "id": "ol20088585w",
+      "title": "Ask Again, Yes",
+      "author": "Mary Beth Keane",
+      "isbn": "9781982129873",
+      "cover": "c1",
+      "blurb": "Two New York cop families and a friendship that lasts thirty years, pulled apart by one shocking night.",
+      "aside": "Some friendships bend and some break, and this one is a long, hard look at which kind you're reading about.",
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "pageCount": 400,
+      "tags": [
+        {
+          "text": "lifelong friendship",
+          "accent": "rose"
+        },
+        {
+          "text": "police families",
+          "accent": "gold"
+        },
+        {
+          "text": "generational loyalty",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "contentFlags": [],
+      "popularity": 42
+    },
+    {
+      "id": "ol20049789w",
+      "title": "Victoria",
+      "author": "Daisy Goodwin",
+      "isbn": "9781250045478",
+      "cover": "c4",
+      "blurb": "Eighteen-year-old Alexandrina wakes to find she's Queen of England, and the men around her assume she'll be easy to manage.",
+      "aside": "Her advisers keep underestimating her, which is always the most fun way to start a reign.",
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "pageCount": 422,
+      "tags": [
+        {
+          "text": "young queen",
+          "accent": "rose"
+        },
+        {
+          "text": "royal court",
+          "accent": "gold"
+        },
+        {
+          "text": "victorian england",
+          "accent": "sage"
+        },
+        {
+          "text": "422 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Historical Fiction"
+      ],
+      "contentFlags": [],
+      "popularity": 10
+    },
+    {
+      "id": "ol20018137w",
+      "title": "Rebel Queen",
+      "author": "Michelle Moran",
+      "isbn": "9781476716367",
+      "cover": "c3",
+      "blurb": "When the British come for Jhansi in the 1850s, its queen refuses to hand over her kingdom without a fight.",
+      "aside": "Empire expected an easy win, and Lakshmi's refusal to play along makes the history very personal.",
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 368,
+      "tags": [
+        {
+          "text": "warrior queen",
+          "accent": "rose"
+        },
+        {
+          "text": "colonial india",
+          "accent": "gold"
+        },
+        {
+          "text": "historical siege",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Historical Fiction"
+      ],
+      "contentFlags": [],
+      "popularity": 6
+    },
+    {
+      "id": "ol20030286w",
+      "title": "The Gilded Years",
+      "author": "Karin Tanabe",
+      "isbn": "9781410492616",
+      "cover": "c5",
+      "blurb": "Passing as white, Anita becomes the only Black student at Vassar in 1897, rooming with a rich, dazzling heiress.",
+      "aside": "Secrets this heavy are hard to keep at a women's college, which is exactly why the book is so hard to put down.",
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "pageCount": 400,
+      "tags": [
+        {
+          "text": "passing for white",
+          "accent": "rose"
+        },
+        {
+          "text": "vassar 1897",
+          "accent": "gold"
+        },
+        {
+          "text": "gilded age",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Historical Fiction",
+        "Literary Fiction"
+      ],
+      "contentFlags": [],
+      "popularity": 7
+    },
+    {
+      "id": "ol20119862w",
+      "title": "The Sweetest Fruits",
+      "author": "Monique Truong",
+      "isbn": "9780735221017",
+      "cover": "c3",
+      "blurb": "Three women who knew Lafcadio Hearn tell their own stories, and their own lives outside what their times allowed.",
+      "aside": "A literary portrait told from three sides, with more on its mind than the famous man at its center.",
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 299,
+      "tags": [
+        {
+          "text": "three voices",
+          "accent": "rose"
+        },
+        {
+          "text": "meiji japan",
+          "accent": "gold"
+        },
+        {
+          "text": "literary biography",
+          "accent": "sage"
+        },
+        {
+          "text": "299 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Literary Fiction"
+      ],
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "popularity": 2
+    },
+    {
+      "id": "ol21797969w",
+      "title": "My Heart",
+      "author": "Semezdin Mehmedinovic",
+      "isbn": "9781646220076",
+      "cover": "c1",
+      "blurb": "A writer recovering from a heart attack in a country that isn't his own reflects on family, war and mortality.",
+      "aside": "A quiet book that makes a hospital bed feel like the most honest room in the house.",
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "pageCount": 233,
+      "tags": [
+        {
+          "text": "heart attack",
+          "accent": "rose"
+        },
+        {
+          "text": "refugee family",
+          "accent": "gold"
+        },
+        {
+          "text": "bosnian war",
+          "accent": "sage"
+        },
+        {
+          "text": "233 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Literary Fiction"
+      ],
+      "contentFlags": [],
+      "popularity": 3
     }
   ]
 }
