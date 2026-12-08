@@ -1,5 +1,5 @@
 {
-  "version": 82,
+  "version": 83,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -51140,6 +51140,81 @@
       ],
       "contentFlags": [],
       "popularity": 3
+    },
+    {
+      "id": "ol29226517w",
+      "title": "Fourth Wing",
+      "author": "Rebecca Yarros",
+      "isbn": "9781649377371",
+      "cover": "c5",
+      "blurb": "A young woman is forced into a deadly dragon-riding academy, where survival is as hard as the training.",
+      "aside": "Dragons, a war college and a commander with terrible manners: the book knows exactly what you came for.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 522,
+      "tags": [
+        {
+          "text": "dragon rider academy",
+          "accent": "rose"
+        },
+        {
+          "text": "enemies to lovers",
+          "accent": "gold"
+        },
+        {
+          "text": "brutal war college",
+          "accent": "sage"
+        },
+        {
+          "text": "522 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 3626
+    },
+    {
+      "id": "ol37618227w",
+      "title": "The Wedding People",
+      "author": "Alison Espach",
+      "isbn": "9781399622752",
+      "cover": "c3",
+      "blurb": "A newly alone woman checks into a Newport inn during a lavish wedding and strikes up an unexpected bond with the bride.",
+      "aside": "Everyone assumes she's part of the wedding party, which is the first of many charming misreadings in this sharp, warm story.",
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "pageCount": 384,
+      "tags": [
+        {
+          "text": "unlikely friendship",
+          "accent": "rose"
+        },
+        {
+          "text": "wedding weekend",
+          "accent": "gold"
+        },
+        {
+          "text": "reinvention",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Literary Fiction",
+        "Contemporary",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 73
     }
   ]
 }
