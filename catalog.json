@@ -1,5 +1,5 @@
 {
-  "version": 84,
+  "version": 85,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -51252,6 +51252,598 @@
       ],
       "contentFlags": [],
       "popularity": 13117
+    },
+    {
+      "id": "ol34028551w",
+      "title": "Iron Flame",
+      "author": "Rebecca Yarros",
+      "isbn": "9780349440187",
+      "cover": "c1",
+      "blurb": "Violet survives a second year at Basgiath, where the war outside and the rot inside are both getting closer.",
+      "aside": "Dragons, a war college and a second year that is somehow worse than the first: the book wastes no time.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 640,
+      "tags": [
+        {
+          "text": "dragon rider war",
+          "accent": "rose"
+        },
+        {
+          "text": "brutal academy",
+          "accent": "gold"
+        },
+        {
+          "text": "slow-burn rivals",
+          "accent": "sage"
+        },
+        {
+          "text": "640 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 1211
+    },
+    {
+      "id": "ol41943074w",
+      "title": "Onyx Storm",
+      "author": "Rebecca Yarros",
+      "isbn": "9780349443768",
+      "cover": "c1",
+      "blurb": "After eighteen months at Basgiath, Violet has no time left for lessons as the battle reaches the wards.",
+      "aside": "The third Empyrean book pushes every character to their limit, and the fallout is worth the wait.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 544,
+      "tags": [
+        {
+          "text": "dragon rider war",
+          "accent": "rose"
+        },
+        {
+          "text": "high stakes",
+          "accent": "gold"
+        },
+        {
+          "text": "enemies to lovers",
+          "accent": "sage"
+        },
+        {
+          "text": "544 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 1123
+    },
+    {
+      "id": "ol17352669w",
+      "title": "A Court of Thorns and Roses",
+      "author": "Sarah J. Maas",
+      "isbn": "9781635575569",
+      "cover": "c3",
+      "blurb": "A huntress who kills a wolf is dragged into a magical land, where a dangerous Fae lord demands a price.",
+      "aside": "A slow-build fairy-tale retelling with a dangerous courtship, and the bargain is more interesting than it first looks.",
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "pageCount": 454,
+      "tags": [
+        {
+          "text": "fae bargain",
+          "accent": "rose"
+        },
+        {
+          "text": "fairy-tale retelling",
+          "accent": "gold"
+        },
+        {
+          "text": "slow-burn romance",
+          "accent": "sage"
+        },
+        {
+          "text": "454 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 4625
+    },
+    {
+      "id": "ol17860744w",
+      "title": "A Court of Mist and Fury",
+      "author": "Sarah J. Maas",
+      "isbn": "9781804225561",
+      "cover": "c1",
+      "blurb": "Feyre, now High Fae, is haunted by the trials that nearly broke her and faces a powerful new threat.",
+      "aside": "The sequel turns up every dial, and the heat matches the stakes.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 626,
+      "tags": [
+        {
+          "text": "high fae",
+          "accent": "rose"
+        },
+        {
+          "text": "haunted heroine",
+          "accent": "gold"
+        },
+        {
+          "text": "fated mates",
+          "accent": "sage"
+        },
+        {
+          "text": "626 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 9436
+    },
+    {
+      "id": "ol17823218w",
+      "title": "A Court of Wings and Ruin",
+      "author": "Sarah J. Maas",
+      "isbn": "9781420515756",
+      "cover": "c5",
+      "blurb": "As war threatens everything Feyre loves, she has to decide how far she'll go to protect them.",
+      "aside": "A big, bloody finale with plenty of heat along the way, for readers who like their war with a side of romance.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 720,
+      "tags": [
+        {
+          "text": "war and romance",
+          "accent": "rose"
+        },
+        {
+          "text": "fae court",
+          "accent": "gold"
+        },
+        {
+          "text": "found family",
+          "accent": "sage"
+        },
+        {
+          "text": "720 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 1278
+    },
+    {
+      "id": "ol19655889w",
+      "title": "A Court of Frost and Starlight",
+      "author": "Sarah J. Maas",
+      "isbn": "9781408890318",
+      "cover": "c3",
+      "blurb": "A winter novella set months after the war, as Feyre's family gathers for a quiet holiday.",
+      "aside": "A gentle breather between the big books, with just enough heat to remind you why you're here.",
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "pageCount": 259,
+      "tags": [
+        {
+          "text": "winter novella",
+          "accent": "rose"
+        },
+        {
+          "text": "found family",
+          "accent": "gold"
+        },
+        {
+          "text": "holiday in the court",
+          "accent": "sage"
+        },
+        {
+          "text": "259 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 524
+    },
+    {
+      "id": "ol21703979w",
+      "title": "A Court of Silver Flames",
+      "author": "Sarah J. Maas",
+      "isbn": "9781639730841",
+      "cover": "c1",
+      "blurb": "Nesta Archeron, proud and quick to anger, struggles to find her place in the Night Court.",
+      "aside": "A slow-burn story about a prickly heroine and the warrior who won't stop watching her.",
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 768,
+      "tags": [
+        {
+          "text": "prickly heroine",
+          "accent": "rose"
+        },
+        {
+          "text": "slow-burn tension",
+          "accent": "gold"
+        },
+        {
+          "text": "winged warrior",
+          "accent": "sage"
+        },
+        {
+          "text": "768 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 722
+    },
+    {
+      "id": "ol24633401w",
+      "title": "The Awakening",
+      "author": "Caroline Peckham",
+      "isbn": "9781916926257",
+      "cover": "c4",
+      "blurb": "A twin heir discovers she's Fae and must prove she's the most powerful supernatural at a school where everyone wants her throne.",
+      "aside": "A school of rivals and a throne at stake, and the heroine is far too stubborn to make it easy.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 484,
+      "tags": [
+        {
+          "text": "fae academy",
+          "accent": "rose"
+        },
+        {
+          "text": "hidden heir",
+          "accent": "gold"
+        },
+        {
+          "text": "rival heroes",
+          "accent": "sage"
+        },
+        {
+          "text": "484 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 377
+    },
+    {
+      "id": "ol27132925w",
+      "title": "Zodiac Academy 2",
+      "author": "Caroline Peckham",
+      "isbn": "9781916926295",
+      "cover": "c4",
+      "blurb": "The Celestial Heirs think the stars are on their side, and the survivors plan to stay under the radar.",
+      "aside": "A bloody sequel where revenge is the plan and nobody's plan is entirely honest.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 538,
+      "tags": [
+        {
+          "text": "revenge plot",
+          "accent": "rose"
+        },
+        {
+          "text": "found family",
+          "accent": "gold"
+        },
+        {
+          "text": "dark academy",
+          "accent": "sage"
+        },
+        {
+          "text": "538 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 53
+    },
+    {
+      "id": "ol30323999w",
+      "title": "Zodiac Academy 3",
+      "author": "Caroline Peckham",
+      "isbn": "9781916926301",
+      "cover": "c5",
+      "blurb": "A lunar eclipse looms over the school while the survivors chase the truth behind the shadows.",
+      "aside": "The mysteries keep piling up, and so does the heat.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 528,
+      "tags": [
+        {
+          "text": "lunar eclipse",
+          "accent": "rose"
+        },
+        {
+          "text": "dark mystery",
+          "accent": "gold"
+        },
+        {
+          "text": "dark academy",
+          "accent": "sage"
+        },
+        {
+          "text": "528 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 46
+    },
+    {
+      "id": "ol21997557w",
+      "title": "Zodiac Academy 4",
+      "author": "Caroline Peckham",
+      "isbn": "9781914425066",
+      "cover": "c1",
+      "blurb": "The shadows are in her blood, crawling under her skin, and the darkness is harder to fight than anyone expected.",
+      "aside": "A darker instalment that takes the heroine somewhere she can't easily come back from.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 653,
+      "tags": [
+        {
+          "text": "darkness within",
+          "accent": "rose"
+        },
+        {
+          "text": "fae politics",
+          "accent": "gold"
+        },
+        {
+          "text": "dark academy",
+          "accent": "sage"
+        },
+        {
+          "text": "653 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 51
+    },
+    {
+      "id": "ol26805579w",
+      "title": "Zodiac Academy 5",
+      "author": "Caroline Peckham",
+      "isbn": "9798647484109",
+      "cover": "c2",
+      "blurb": "After the devastating events at the academy, the group faces a hollow reality and a villain who seeks power.",
+      "aside": "The stakes climb as the friends are forced apart and the villains get closer.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 704,
+      "tags": [
+        {
+          "text": "hollow reality",
+          "accent": "rose"
+        },
+        {
+          "text": "villain pursuit",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fae",
+          "accent": "sage"
+        },
+        {
+          "text": "704 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 64
+    },
+    {
+      "id": "ol27017432w",
+      "title": "Zodiac Academy 6",
+      "author": "Caroline Peckham",
+      "isbn": "9798584785994",
+      "cover": "c3",
+      "blurb": "Without her sister, the world seems darker, and the shadows rise to answer a call.",
+      "aside": "The heartbreak lands hard, and the heat keeps the story moving.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 664,
+      "tags": [
+        {
+          "text": "torn apart",
+          "accent": "rose"
+        },
+        {
+          "text": "rising shadows",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fae",
+          "accent": "sage"
+        },
+        {
+          "text": "664 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 87
+    },
+    {
+      "id": "ol27033577w",
+      "title": "Zodiac Academy 7",
+      "author": "Caroline Peckham",
+      "isbn": "9781914425141",
+      "cover": "c4",
+      "blurb": "The winds of fate shift in their favour, but they are on the run and cast out from society.",
+      "aside": "The fugitive chapter, where the friends are hunted and the plan gets more daring.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 714,
+      "tags": [
+        {
+          "text": "on the run",
+          "accent": "rose"
+        },
+        {
+          "text": "fate shifts",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fae",
+          "accent": "sage"
+        },
+        {
+          "text": "714 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 54
+    },
+    {
+      "id": "ol32341405w",
+      "title": "Zodiac Academy 8",
+      "author": "Caroline Peckham",
+      "isbn": "9781916926103",
+      "cover": "c5",
+      "blurb": "Bloody and broken, the survivors fight on, asking whether fate can ever turn back in their favour.",
+      "aside": "A long, brutal instalment that asks more of its readers than most.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 831,
+      "tags": [
+        {
+          "text": "broken survivors",
+          "accent": "rose"
+        },
+        {
+          "text": "fate and war",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fae",
+          "accent": "sage"
+        },
+        {
+          "text": "831 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 29
+    },
+    {
+      "id": "ol38400325w",
+      "title": "Zodiac Academy 9",
+      "author": "Caroline Peckham",
+      "isbn": "9781916926172",
+      "cover": "c1",
+      "blurb": "Orphans, changelings, princesses and queens: every one of them has a fate weighed on the scales of the stars.",
+      "aside": "The longest chapter of the saga, and the final reckoning the series has been building towards.",
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "pageCount": 910,
+      "tags": [
+        {
+          "text": "royal reckoning",
+          "accent": "rose"
+        },
+        {
+          "text": "changelings",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fae",
+          "accent": "sage"
+        },
+        {
+          "text": "910 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "contentFlags": [],
+      "popularity": 13
     }
   ]
 }
