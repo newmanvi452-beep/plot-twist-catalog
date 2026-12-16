@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -51844,6 +51844,384 @@
       ],
       "contentFlags": [],
       "popularity": 13
+    },
+    {
+      "id": "ol36436160w",
+      "title": "The Haar",
+      "author": "David Sodergren",
+      "isbn": "9798800159837",
+      "pageCount": 220,
+      "popularity": 21,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "folk horror",
+          "accent": "rose"
+        },
+        {
+          "text": "coastal village",
+          "accent": "gold"
+        },
+        {
+          "text": "old love",
+          "accent": "sage"
+        },
+        {
+          "text": "220 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A property developer wants her fishing village gone, until a strange fog rolls in from the sea.",
+      "aside": "Never try to evict a Scottish woman who has already decided where she is going to die.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol257943w",
+      "title": "A Game of Thrones",
+      "author": "George R. R. Martin",
+      "isbn": "9780006479901",
+      "pageCount": 801,
+      "popularity": 13861,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs",
+        "cliffhangers for sequels"
+      ],
+      "tags": [
+        {
+          "text": "political intrigue",
+          "accent": "rose"
+        },
+        {
+          "text": "family feuds",
+          "accent": "gold"
+        },
+        {
+          "text": "dragons",
+          "accent": "sage"
+        },
+        {
+          "text": "801 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Noble families scheme and fight for the Iron Throne while older dangers stir in Westeros.",
+      "aside": "You already have opinions about the ending; you might as well earn them from the beginning.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol36090166w",
+      "title": "Regretting You",
+      "author": "Colleen Hoover",
+      "isbn": "9781542016421",
+      "pageCount": 366,
+      "popularity": 985,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "mother and daughter",
+          "accent": "rose"
+        },
+        {
+          "text": "second chances",
+          "accent": "gold"
+        },
+        {
+          "text": "family secrets",
+          "accent": "sage"
+        },
+        {
+          "text": "366 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young mother and her teenage daughter clash over mistakes one made and the other might.",
+      "aside": "For when you want to text your mother, then think better of it, then cry anyway.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol22563730w",
+      "title": "People We Meet On Vacation",
+      "author": "Emily Henry",
+      "isbn": "9781984806758",
+      "pageCount": 432,
+      "popularity": 618,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "friends to lovers",
+          "accent": "rose"
+        },
+        {
+          "text": "opposites attract",
+          "accent": "gold"
+        },
+        {
+          "text": "summer trips",
+          "accent": "sage"
+        },
+        {
+          "text": "432 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "She craves adventure, he likes staying home, and one vacation a year keeps them best friends.",
+      "aside": "Ten summers of just friends is a lot of denial, and you will enjoy every one.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol17887575w",
+      "title": "Conversations With Friends",
+      "author": "Sally Rooney",
+      "isbn": "9780571333127",
+      "pageCount": 315,
+      "popularity": 225,
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "messy friendships",
+          "accent": "rose"
+        },
+        {
+          "text": "affair",
+          "accent": "gold"
+        },
+        {
+          "text": "Dublin",
+          "accent": "sage"
+        },
+        {
+          "text": "315 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A sharp young Dublin writer and her best friend drift into an older couple's sophisticated orbit.",
+      "aside": "Excellent for anyone who insists they are being very normal about a married man.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20033369w",
+      "title": "Small great things",
+      "author": "Jodi Picoult",
+      "isbn": "9780345544957",
+      "pageCount": 470,
+      "popularity": 18,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "courtroom drama",
+          "accent": "rose"
+        },
+        {
+          "text": "racial injustice",
+          "accent": "gold"
+        },
+        {
+          "text": "moral dilemma",
+          "accent": "sage"
+        },
+        {
+          "text": "470 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Black labor nurse is ordered off a newborn's care, and what happens next changes everything.",
+      "aside": "Bring it to book club and watch someone discover they have things to think about.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19746042w",
+      "title": "My Oxford Year",
+      "author": "Julia Whelan",
+      "isbn": "9780062740649",
+      "pageCount": 341,
+      "popularity": 47,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "study abroad",
+          "accent": "rose"
+        },
+        {
+          "text": "student and teacher",
+          "accent": "gold"
+        },
+        {
+          "text": "life-changing secret",
+          "accent": "sage"
+        },
+        {
+          "text": "341 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An ambitious American spends a dream year at Oxford and falls for a professor hiding something.",
+      "aside": "You came for the spires and the flirting; pack tissues anyway.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20062012w",
+      "title": "The Beekeeper of Aleppo",
+      "author": "Christy Lefteri",
+      "isbn": "9781984821218",
+      "pageCount": 348,
+      "popularity": 35,
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "refugee journey",
+          "accent": "rose"
+        },
+        {
+          "text": "marriage",
+          "accent": "gold"
+        },
+        {
+          "text": "war",
+          "accent": "sage"
+        },
+        {
+          "text": "348 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A beekeeper and his artist wife flee war-torn Aleppo, carrying losses neither can easily face.",
+      "aside": "Keep something sweet nearby, because the honey in here comes with a lot of grief.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20865771w",
+      "title": "Daddy",
+      "author": "Emma Cline",
+      "isbn": "9780593230244",
+      "pageCount": 240,
+      "popularity": 6,
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "family tension",
+          "accent": "gold"
+        },
+        {
+          "text": "self-sabotage",
+          "accent": "sage"
+        },
+        {
+          "text": "240 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Ten stories about ordinary lives buckling, as people reach for connection and sabotage themselves instead.",
+      "aside": "Perfect if you like watching people make terrible choices in very well-built sentences.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19642306w",
+      "title": "See me",
+      "author": "Nicholas Sparks",
+      "isbn": "9781455520619",
+      "pageCount": 562,
+      "popularity": 36,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "second chances",
+          "accent": "rose"
+        },
+        {
+          "text": "opposites attract",
+          "accent": "gold"
+        },
+        {
+          "text": "romantic suspense",
+          "accent": "sage"
+        },
+        {
+          "text": "562 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A man rebuilding his life meets a hardworking lawyer on a rainy North Carolina night.",
+      "aside": "Yes, there is rain. It is Nicholas Sparks. You knew what you were doing.",
+      "cover": "c1"
     }
   ]
 }
