@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -52221,6 +52221,380 @@
       ],
       "blurb": "A man rebuilding his life meets a hardworking lawyer on a rainy North Carolina night.",
       "aside": "Yes, there is rain. It is Nicholas Sparks. You knew what you were doing.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol18821083w",
+      "title": "Strange Weather: Four Short Novels",
+      "author": "Joe Hill",
+      "isbn": "9780062663115",
+      "pageCount": 448,
+      "popularity": 28,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "four novellas",
+          "accent": "rose"
+        },
+        {
+          "text": "memory-stealing camera",
+          "accent": "gold"
+        },
+        {
+          "text": "rain of nails",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Four short novels, from a camera that erases memories to a sky raining nails.",
+      "aside": "Four chances to lose sleep, and you'll insist on reading just one more.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20016684w",
+      "title": "Songs of a dead dreamer and Grimscribe",
+      "author": "Thomas Ligotti",
+      "isbn": "9780143107767",
+      "pageCount": 448,
+      "popularity": 34,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cosmic horror",
+          "accent": "rose"
+        },
+        {
+          "text": "decaying cities",
+          "accent": "gold"
+        },
+        {
+          "text": "short stories",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Stories of rotting cities and dreamscapes where reality cracks open onto something worse.",
+      "aside": "For when ordinary dread is not quite thorough enough for you.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19711377w",
+      "title": "The Twenty Days of Turin",
+      "author": "Giorgio De Maria",
+      "isbn": "9781631492297",
+      "pageCount": 206,
+      "popularity": 13,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cursed library",
+          "accent": "rose"
+        },
+        {
+          "text": "collective madness",
+          "accent": "gold"
+        },
+        {
+          "text": "amateur investigator",
+          "accent": "sage"
+        },
+        {
+          "text": "206 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A salaryman digs into Turin's buried nights of mass psychosis and a library of private confessions.",
+      "aside": "A library where strangers read your diary. You post less already, don't you?",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19624286w",
+      "title": "Dark Tales",
+      "author": "Shirley Jackson",
+      "isbn": "9780143132004",
+      "pageCount": 206,
+      "popularity": 15,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "quiet menace",
+          "accent": "rose"
+        },
+        {
+          "text": "small-town secrets",
+          "accent": "gold"
+        },
+        {
+          "text": "short stories",
+          "accent": "sage"
+        },
+        {
+          "text": "206 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Commutes, marriages and neighbourly concern turn sinister in this gathering of Shirley Jackson's scariest stories.",
+      "aside": "Your nice neighbour would like a word. Do not let them in.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol21250212w",
+      "title": "Girls Against God",
+      "author": "Jenny Hval",
+      "isbn": "9781788738958",
+      "pageCount": 240,
+      "popularity": 35,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "coven of witches",
+          "accent": "rose"
+        },
+        {
+          "text": "black metal",
+          "accent": "gold"
+        },
+        {
+          "text": "feminist rage",
+          "accent": "sage"
+        },
+        {
+          "text": "240 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In 1990s Norway, an artist's cursing coven stirs up very strange things behind the picket fences.",
+      "aside": "Edvard Munch joins a death metal band. Either that sold you or nothing will.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19721010w",
+      "title": "The Doll's Alphabet",
+      "author": "Camilla Grudova",
+      "isbn": "9781910695371",
+      "pageCount": 162,
+      "popularity": 4,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "surreal",
+          "accent": "rose"
+        },
+        {
+          "text": "uncanny domestic",
+          "accent": "gold"
+        },
+        {
+          "text": "short stories",
+          "accent": "sage"
+        },
+        {
+          "text": "162 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Dolls, sewing machines, tinned food and failing bodies fill these deeply unsettling little stories.",
+      "aside": "Small book, lasting side effects. You will look at your sewing kit differently.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol28217228w",
+      "title": "White Cat, Black Dog",
+      "author": "Kelly Link",
+      "isbn": "9780593449950",
+      "pageCount": 274,
+      "popularity": 7,
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "fairy tale retellings",
+          "accent": "rose"
+        },
+        {
+          "text": "strange quests",
+          "accent": "gold"
+        },
+        {
+          "text": "short stories",
+          "accent": "sage"
+        },
+        {
+          "text": "274 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Old fairy tales and ballads respun into strange new quests for love, revenge and purpose.",
+      "aside": "Bedtime stories for someone who has no intention of sleeping.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19761102w",
+      "title": "The chrysalis",
+      "author": "Brendan Deneen",
+      "isbn": "9781250823373",
+      "pageCount": 304,
+      "popularity": 2,
+      "genres": [
+        "Horror",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted suburbia",
+          "accent": "rose"
+        },
+        {
+          "text": "thing in the basement",
+          "accent": "gold"
+        },
+        {
+          "text": "new parents",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A broke young couple's bargain suburban house comes with a basement that rewards him horribly well.",
+      "aside": "The house was cheap. You already know what that means.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol24459012w",
+      "title": "Reprieve",
+      "author": "James Han Mattson",
+      "isbn": "9780063079922",
+      "pageCount": 426,
+      "popularity": 6,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "haunted attraction",
+          "accent": "rose"
+        },
+        {
+          "text": "murder mid-game",
+          "accent": "gold"
+        },
+        {
+          "text": "shifting accounts",
+          "accent": "sage"
+        },
+        {
+          "text": "426 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A full-contact escape room challenge ends in murder, pieced together by the people who were there.",
+      "aside": "There is a safe word. You will want one long before they do.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19111325w",
+      "title": "Meddling Kids: A Novel",
+      "author": "Edgar Cantero",
+      "isbn": "9780385542005",
+      "pageCount": 322,
+      "popularity": 2,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "grown-up kid detectives",
+          "accent": "rose"
+        },
+        {
+          "text": "reunion",
+          "accent": "gold"
+        },
+        {
+          "text": "mansion horrors",
+          "accent": "sage"
+        },
+        {
+          "text": "322 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Former teen detectives return to their last case, where the monster may not have been a man in a mask.",
+      "aside": "Those meddling kids are adults now, and they are not coping.",
       "cover": "c1"
     }
   ]
