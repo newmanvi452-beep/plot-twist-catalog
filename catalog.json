@@ -1,5 +1,5 @@
 {
-  "version": 88,
+  "version": 89,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -52746,6 +52746,43 @@
       "blurb": "A violent afternoon at the mall reveals that Andrea's quiet mother has spent thirty years hiding who she was.",
       "aside": "Your mother was never this interesting, and neither was anyone else's.",
       "cover": "c5"
+    },
+    {
+      "id": "ol20626992w",
+      "title": "Long Bright River",
+      "author": "Liz Moore",
+      "isbn": "9780593152249",
+      "pageCount": 473,
+      "popularity": 14,
+      "genres": [
+        "Mystery & Thriller",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "estranged sisters",
+          "accent": "rose"
+        },
+        {
+          "text": "beat cop",
+          "accent": "gold"
+        },
+        {
+          "text": "opioid crisis",
+          "accent": "sage"
+        },
+        {
+          "text": "473 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Philadelphia patrolwoman hunts a killer of women while searching for her addicted, missing sister.",
+      "aside": "The mystery is good; the sisters are the part that will stay in your chest.",
+      "cover": "c3"
     }
   ]
 }
