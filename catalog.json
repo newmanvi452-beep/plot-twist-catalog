@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -52596,6 +52596,156 @@
       "blurb": "Former teen detectives return to their last case, where the monster may not have been a man in a mask.",
       "aside": "Those meddling kids are adults now, and they are not coping.",
       "cover": "c1"
+    },
+    {
+      "id": "ol18825181w",
+      "title": "A Dog's Way Home",
+      "author": "W. Bruce Cameron",
+      "isbn": "9781509855940",
+      "pageCount": 336,
+      "popularity": 44,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "lost dog",
+          "accent": "rose"
+        },
+        {
+          "text": "long journey home",
+          "accent": "gold"
+        },
+        {
+          "text": "boy and his pit bull",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A pit bull separated from her boy sets off across four hundred miles of Colorado wilderness to get back.",
+      "aside": "Bring tissues; the dog is far better at perseverance than you are.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19735648w",
+      "title": "The Wife Between Us",
+      "author": "Greer Hendricks",
+      "isbn": "9781432847371",
+      "pageCount": 392,
+      "popularity": 110,
+      "genres": [
+        "Mystery & Thriller",
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "unreliable narrators",
+          "accent": "rose"
+        },
+        {
+          "text": "jealous ex-wife",
+          "accent": "gold"
+        },
+        {
+          "text": "twisty marriage",
+          "accent": "sage"
+        },
+        {
+          "text": "392 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A divorced wife shadows her ex-husband's new fiancée, and nothing about who is who is what it seems.",
+      "aside": "Every assumption you make in the first half is wrong, and it is delightful to be fooled.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20655786w",
+      "title": "Darling Rose Gold",
+      "author": "Stephanie Wrobel",
+      "isbn": "9780593100073",
+      "pageCount": 320,
+      "popularity": 18,
+      "genres": [
+        "Mystery & Thriller",
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "toxic mother-daughter",
+          "accent": "rose"
+        },
+        {
+          "text": "revenge",
+          "accent": "gold"
+        },
+        {
+          "text": "fake illness",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After five years in prison, a mother moves in with the daughter she made sick, and both have plans.",
+      "aside": "Two women, one house, and a truly alarming amount of smiling.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol26328127w",
+      "title": "Pieces of Her",
+      "author": "Karin Slaughter",
+      "isbn": "9780008150822",
+      "pageCount": 470,
+      "popularity": 20,
+      "genres": [
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "secret identity",
+          "accent": "rose"
+        },
+        {
+          "text": "mother's past",
+          "accent": "gold"
+        },
+        {
+          "text": "on the run",
+          "accent": "sage"
+        },
+        {
+          "text": "470 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A violent afternoon at the mall reveals that Andrea's quiet mother has spent thirty years hiding who she was.",
+      "aside": "Your mother was never this interesting, and neither was anyone else's.",
+      "cover": "c5"
     }
   ]
 }
