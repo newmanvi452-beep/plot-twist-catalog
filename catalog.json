@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -52820,6 +52820,381 @@
       "blurb": "Years after a teacher's affair with her at fifteen, Vanessa must decide whether it was love or abuse.",
       "aside": "Uncomfortable on purpose, and very hard to put down once it gets its hooks in.",
       "cover": "c2"
+    },
+    {
+      "id": "ol17840828w",
+      "title": "Sourdough",
+      "author": "Robin Sloan",
+      "isbn": "9781250192752",
+      "pageCount": 272,
+      "popularity": 50,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "found purpose",
+          "accent": "rose"
+        },
+        {
+          "text": "food obsession",
+          "accent": "gold"
+        },
+        {
+          "text": "tech burnout",
+          "accent": "sage"
+        },
+        {
+          "text": "272 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A burnt-out robotics coder inherits a sourdough starter and finds herself baking her way into a new world.",
+      "aside": "You will eye your own kitchen counter and wonder what it could be doing with its life.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20030771w",
+      "title": "The course of love",
+      "author": "Alain De Botton",
+      "isbn": "9780241145470",
+      "pageCount": 233,
+      "popularity": 83,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "after happily ever after",
+          "accent": "rose"
+        },
+        {
+          "text": "marriage under pressure",
+          "accent": "gold"
+        },
+        {
+          "text": "love as skill",
+          "accent": "sage"
+        },
+        {
+          "text": "233 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A couple in Edinburgh discover that marriage and children turn love into something that has to be learned.",
+      "aside": "Read it before your next argument about something small, which was never really about that.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol21093074w",
+      "title": "First Bad Man",
+      "author": "Miranda July",
+      "isbn": "9781838852740",
+      "pageCount": 288,
+      "popularity": 32,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "obsessive narrator",
+          "accent": "rose"
+        },
+        {
+          "text": "unlikely roommate",
+          "accent": "gold"
+        },
+        {
+          "text": "late awakening",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A single woman, tangled in obsessions she blames on past lives, is finally forced to face what is real.",
+      "aside": "She is deeply strange, and you may recognise more of her than you will admit at brunch.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol25324321w",
+      "title": "Sankofa",
+      "author": "Chibundu Onuzo",
+      "isbn": "9780349013138",
+      "pageCount": 304,
+      "popularity": 9,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "search for a father",
+          "accent": "rose"
+        },
+        {
+          "text": "midlife reinvention",
+          "accent": "gold"
+        },
+        {
+          "text": "family secrets",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A newly separated woman learns her unknown father became a West African president, and goes to find him.",
+      "aside": "You thought your family had awkward reunions; this one comes with a presidential palace.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20027043w",
+      "title": "The curious charms of Arthur Pepper",
+      "author": "Phaedra Patrick",
+      "isbn": "9780778319337",
+      "pageCount": 331,
+      "popularity": 8,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "late-life quest",
+          "accent": "rose"
+        },
+        {
+          "text": "secret past",
+          "accent": "gold"
+        },
+        {
+          "text": "grief to hope",
+          "accent": "sage"
+        },
+        {
+          "text": "331 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A widower finds his late wife's mysterious charm bracelet and follows it from London to India.",
+      "aside": "Meet the man in the mustard sweater vest, then try not to root for him out loud.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20045981w",
+      "title": "Hot milk",
+      "author": "Deborah Levy",
+      "isbn": "9781410493828",
+      "pageCount": 232,
+      "popularity": 23,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "mother and daughter",
+          "accent": "rose"
+        },
+        {
+          "text": "mystery illness",
+          "accent": "gold"
+        },
+        {
+          "text": "sun-baked self-discovery",
+          "accent": "sage"
+        },
+        {
+          "text": "232 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young woman takes her ailing mother to Spain for a last-chance cure and starts examining her own desires.",
+      "aside": "For anyone who has ever suspected a parent's symptoms of having an agenda.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20134721w",
+      "title": "Red at the Bone",
+      "author": "Jacqueline Woodson",
+      "isbn": "9781474616430",
+      "pageCount": 208,
+      "popularity": 60,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "generations of family",
+          "accent": "rose"
+        },
+        {
+          "text": "unplanned pregnancy",
+          "accent": "gold"
+        },
+        {
+          "text": "class divide",
+          "accent": "sage"
+        },
+        {
+          "text": "208 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An unexpected pregnancy binds two families of different social classes, felt across generations from one Brooklyn celebration.",
+      "aside": "It is short, so there is no excuse, and it will sit with you far longer than it takes.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol24162003w",
+      "title": "That Summer",
+      "author": "Jennifer Weiner",
+      "isbn": "9780349429823",
+      "pageCount": 432,
+      "popularity": 13,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "misdirected emails",
+          "accent": "rose"
+        },
+        {
+          "text": "new friendship",
+          "accent": "gold"
+        },
+        {
+          "text": "hidden motive",
+          "accent": "sage"
+        },
+        {
+          "text": "432 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A restless suburban mother befriends the glamorous woman whose emails keep landing in her inbox by mistake.",
+      "aside": "Go on, read someone else's mail; you were curious before you finished this sentence.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19663753w",
+      "title": "13 ways of looking at a fat girl",
+      "author": "Mona Awad",
+      "isbn": "9780606385701",
+      "pageCount": 228,
+      "popularity": 20,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "body image",
+          "accent": "rose"
+        },
+        {
+          "text": "coming of age",
+          "accent": "gold"
+        },
+        {
+          "text": "sharp dark wit",
+          "accent": "sage"
+        },
+        {
+          "text": "228 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young woman fights her way thin, yet never stops seeing herself as the fat girl she was.",
+      "aside": "It is funny right up to the moment it notices you looking in the mirror.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20010769w",
+      "title": "Precious gifts",
+      "author": "Danielle Steel",
+      "isbn": "9781446487730",
+      "pageCount": 352,
+      "popularity": 20,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "inheritance",
+          "accent": "rose"
+        },
+        {
+          "text": "three sisters",
+          "accent": "gold"
+        },
+        {
+          "text": "absent father",
+          "accent": "sage"
+        },
+        {
+          "text": "352 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A charming, absent father dies, and his will forces his grown children to see him and themselves anew.",
+      "aside": "Nobody stays composed at a will reading, which is exactly why you want a front-row seat.",
+      "cover": "c5"
     }
   ]
 }
