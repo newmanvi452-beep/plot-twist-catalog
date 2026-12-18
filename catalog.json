@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -52783,6 +52783,43 @@
       "blurb": "A Philadelphia patrolwoman hunts a killer of women while searching for her addicted, missing sister.",
       "aside": "The mystery is good; the sisters are the part that will stay in your chest.",
       "cover": "c3"
+    },
+    {
+      "id": "ol20652090w",
+      "title": "My dark Vanessa",
+      "author": "Kate Elizabeth Russell",
+      "isbn": "9780008342289",
+      "pageCount": 384,
+      "popularity": 382,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "unreliable memory",
+          "accent": "rose"
+        },
+        {
+          "text": "teacher scandal",
+          "accent": "gold"
+        },
+        {
+          "text": "metoo reckoning",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Years after a teacher's affair with her at fifteen, Vanessa must decide whether it was love or abuse.",
+      "aside": "Uncomfortable on purpose, and very hard to put down once it gets its hooks in.",
+      "cover": "c2"
     }
   ]
 }
