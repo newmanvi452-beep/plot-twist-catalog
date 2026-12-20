@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -40,7 +40,8 @@
         "Contemporary"
       ],
       "contentFlags": [],
-      "popularity": 380
+      "popularity": 380,
+      "seriesPosition": 1
     },
     {
       "id": "piranesi",
@@ -1114,7 +1115,8 @@
           "accent": "textSoft"
         }
       ],
-      "popularity": 492
+      "popularity": 492,
+      "seriesPosition": 1
     },
     {
       "id": "ol17824318w",
@@ -2359,7 +2361,8 @@
         "Romance",
         "Contemporary"
       ],
-      "contentFlags": []
+      "contentFlags": [],
+      "seriesPosition": 1
     },
     {
       "id": "credence",
@@ -5142,7 +5145,8 @@
       "contentFlags": [
         "multiple POVs"
       ],
-      "popularity": 9928
+      "popularity": 9928,
+      "seriesPosition": 1
     },
     {
       "id": "ol25555522w",
@@ -12540,7 +12544,8 @@
       "contentFlags": [
         "multiple POVs"
       ],
-      "popularity": 222
+      "popularity": 222,
+      "seriesPosition": 1
     },
     {
       "id": "ol25446660w",
@@ -12807,7 +12812,8 @@
       "contentFlags": [
         "cliffhangers for sequels"
       ],
-      "popularity": 71
+      "popularity": 71,
+      "seriesPosition": 1
     },
     {
       "id": "ol37505411w",
@@ -14783,7 +14789,8 @@
         "Mystery & Thriller"
       ],
       "contentFlags": [],
-      "popularity": 26
+      "popularity": 26,
+      "seriesPosition": 3
     },
     {
       "id": "ol19631813w",
@@ -14972,7 +14979,8 @@
         "Fantasy"
       ],
       "contentFlags": [],
-      "popularity": 255
+      "popularity": 255,
+      "seriesPosition": 1
     },
     {
       "id": "ol24514935w",
@@ -15275,7 +15283,8 @@
         "Fantasy"
       ],
       "contentFlags": [],
-      "popularity": 204
+      "popularity": 204,
+      "seriesPosition": 1
     },
     {
       "id": "ol20652046w",
@@ -21425,7 +21434,8 @@
         "Science Fiction"
       ],
       "contentFlags": [],
-      "popularity": 279
+      "popularity": 279,
+      "seriesPosition": 1
     },
     {
       "id": "ol17268037w",
@@ -22287,7 +22297,8 @@
       "contentFlags": [
         "present tense"
       ],
-      "popularity": 44511
+      "popularity": 44511,
+      "seriesPosition": 1
     },
     {
       "id": "ol17716925w",
@@ -22556,7 +22567,8 @@
         "multiple POVs",
         "cliffhangers for sequels"
       ],
-      "popularity": 602
+      "popularity": 602,
+      "seriesPosition": 1
     },
     {
       "id": "ol16216065w",
@@ -23011,7 +23023,8 @@
       "contentFlags": [
         "multiple POVs"
       ],
-      "popularity": 191
+      "popularity": 191,
+      "seriesPosition": 1
     },
     {
       "id": "ol771891w",
@@ -24515,7 +24528,8 @@
         "Historical Fiction"
       ],
       "contentFlags": [],
-      "popularity": 58
+      "popularity": 58,
+      "seriesPosition": 1
     },
     {
       "id": "ol16667087w",
@@ -33684,7 +33698,8 @@
         "Historical Fiction"
       ],
       "contentFlags": [],
-      "popularity": 81
+      "popularity": 81,
+      "seriesPosition": 1
     },
     {
       "id": "ol15655722w",
@@ -36210,7 +36225,8 @@
       "contentFlags": [
         "talking animals"
       ],
-      "popularity": 616
+      "popularity": 616,
+      "seriesPosition": 1
     },
     {
       "id": "ol8036957w",
@@ -40712,7 +40728,8 @@
         "Fantasy"
       ],
       "contentFlags": [],
-      "popularity": 1691
+      "popularity": 1691,
+      "seriesPosition": 1
     },
     {
       "id": "ol8400950w",
@@ -40857,7 +40874,8 @@
         "Fantasy"
       ],
       "contentFlags": [],
-      "popularity": 217
+      "popularity": 217,
+      "seriesPosition": 33
     },
     {
       "id": "ol1946681w",
@@ -41547,7 +41565,8 @@
         "Science Fiction"
       ],
       "contentFlags": [],
-      "popularity": 112
+      "popularity": 112,
+      "seriesPosition": 9
     },
     {
       "id": "ol26348345w",
@@ -41584,7 +41603,8 @@
         "Fantasy"
       ],
       "contentFlags": [],
-      "popularity": 521
+      "popularity": 521,
+      "seriesPosition": 9
     },
     {
       "id": "ol20926118w",
@@ -42310,7 +42330,8 @@
         "Historical Fiction"
       ],
       "contentFlags": [],
-      "popularity": 62
+      "popularity": 62,
+      "seriesPosition": 2
     },
     {
       "id": "ol14871640w",
@@ -42457,7 +42478,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 1044
+      "popularity": 1044,
+      "seriesPosition": 2
     },
     {
       "id": "ol19347273w",
@@ -42567,7 +42589,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 170
+      "popularity": 170,
+      "seriesPosition": 2
     },
     {
       "id": "ol20077655w",
@@ -42785,7 +42808,8 @@
         "Mystery & Thriller"
       ],
       "contentFlags": [],
-      "popularity": 118
+      "popularity": 118,
+      "seriesPosition": 23
     },
     {
       "id": "ol19712838w",
@@ -45758,7 +45782,8 @@
         "Mystery & Thriller"
       ],
       "contentFlags": [],
-      "popularity": 18
+      "popularity": 18,
+      "seriesPosition": 2
     },
     {
       "id": "ol16318485w",
@@ -46747,7 +46772,8 @@
         "Fantasy"
       ],
       "contentFlags": [],
-      "popularity": 111
+      "popularity": 111,
+      "seriesPosition": 39
     },
     {
       "id": "ol1916907w",
@@ -46819,7 +46845,8 @@
         "Mystery & Thriller"
       ],
       "contentFlags": [],
-      "popularity": 726
+      "popularity": 726,
+      "seriesPosition": 1
     },
     {
       "id": "ol1846845w",
@@ -48286,7 +48313,8 @@
         "Literary Fiction"
       ],
       "contentFlags": [],
-      "popularity": 34
+      "popularity": 34,
+      "seriesPosition": 9
     },
     {
       "id": "ol2752583w",
@@ -50255,7 +50283,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 29
+      "popularity": 29,
+      "seriesPosition": 1
     },
     {
       "id": "ol28954802w",
@@ -50919,7 +50948,8 @@
         "Mystery & Thriller"
       ],
       "contentFlags": [],
-      "popularity": 1343
+      "popularity": 1343,
+      "seriesPosition": 13
     },
     {
       "id": "ol20088585w",
@@ -51176,7 +51206,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 3626
+      "popularity": 3626,
+      "seriesPosition": 1
     },
     {
       "id": "ol37618227w",
@@ -51251,7 +51282,8 @@
         "Mystery & Thriller"
       ],
       "contentFlags": [],
-      "popularity": 13117
+      "popularity": 13117,
+      "seriesPosition": 1
     },
     {
       "id": "ol34028551w",
@@ -51288,7 +51320,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 1211
+      "popularity": 1211,
+      "seriesPosition": 2
     },
     {
       "id": "ol41943074w",
@@ -51325,7 +51358,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 1123
+      "popularity": 1123,
+      "seriesPosition": 3
     },
     {
       "id": "ol17352669w",
@@ -51362,7 +51396,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 4625
+      "popularity": 4625,
+      "seriesPosition": 1
     },
     {
       "id": "ol17860744w",
@@ -51399,7 +51434,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 9436
+      "popularity": 9436,
+      "seriesPosition": 2
     },
     {
       "id": "ol17823218w",
@@ -51436,7 +51472,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 1278
+      "popularity": 1278,
+      "seriesPosition": 3
     },
     {
       "id": "ol19655889w",
@@ -51473,7 +51510,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 524
+      "popularity": 524,
+      "seriesPosition": 4
     },
     {
       "id": "ol21703979w",
@@ -51510,7 +51548,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 722
+      "popularity": 722,
+      "seriesPosition": 5
     },
     {
       "id": "ol24633401w",
@@ -51584,7 +51623,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 53
+      "popularity": 53,
+      "seriesPosition": 2
     },
     {
       "id": "ol30323999w",
@@ -51621,7 +51661,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 46
+      "popularity": 46,
+      "seriesPosition": 3
     },
     {
       "id": "ol21997557w",
@@ -51658,7 +51699,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 51
+      "popularity": 51,
+      "seriesPosition": 4
     },
     {
       "id": "ol26805579w",
@@ -51695,7 +51737,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 64
+      "popularity": 64,
+      "seriesPosition": 5
     },
     {
       "id": "ol27017432w",
@@ -51732,7 +51775,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 87
+      "popularity": 87,
+      "seriesPosition": 6
     },
     {
       "id": "ol27033577w",
@@ -51769,7 +51813,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 54
+      "popularity": 54,
+      "seriesPosition": 7
     },
     {
       "id": "ol32341405w",
@@ -51806,7 +51851,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 29
+      "popularity": 29,
+      "seriesPosition": 8
     },
     {
       "id": "ol38400325w",
@@ -51843,7 +51889,8 @@
         "Romance"
       ],
       "contentFlags": [],
-      "popularity": 13
+      "popularity": 13,
+      "seriesPosition": 9
     },
     {
       "id": "ol36436160w",
@@ -51918,7 +51965,8 @@
       ],
       "blurb": "Noble families scheme and fight for the Iron Throne while older dangers stir in Westeros.",
       "aside": "You already have opinions about the ending; you might as well earn them from the beginning.",
-      "cover": "c2"
+      "cover": "c2",
+      "seriesPosition": 1
     },
     {
       "id": "ol36090166w",
@@ -53195,6 +53243,341 @@
       "blurb": "A charming, absent father dies, and his will forces his grown children to see him and themselves anew.",
       "aside": "Nobody stays composed at a will reading, which is exactly why you want a front-row seat.",
       "cover": "c5"
+    },
+    {
+      "id": "ol20036652w",
+      "title": "The Butterfly Garden",
+      "author": "Dot Hutchison",
+      "isbn": "9781511372435",
+      "pageCount": 304,
+      "popularity": 677,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "captivity",
+          "accent": "rose"
+        },
+        {
+          "text": "survivor testimony",
+          "accent": "gold"
+        },
+        {
+          "text": "FBI interrogation",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A survivor tells FBI agents about the mansion garden where a man collected kidnapped women as butterflies.",
+      "aside": "She answers every question except the one you'll keep flipping pages to ask.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol37613492w",
+      "title": "Don't Let the Forest In",
+      "author": "C. G. Drews",
+      "isbn": "9781444978049",
+      "pageCount": 336,
+      "popularity": 106,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "boarding school",
+          "accent": "rose"
+        },
+        {
+          "text": "drawings come alive",
+          "accent": "gold"
+        },
+        {
+          "text": "queer gothic",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A boy's dark fairytales take monstrous shape, and he and his artist friend fight them nightly.",
+      "aside": "Should you ask why there's blood on his sleeve? Absolutely. Will anyone? Not soon enough.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20852608w",
+      "title": "The Deathless Girls",
+      "author": "Kiran Millwood Hargrave",
+      "isbn": "9781510107700",
+      "pageCount": 368,
+      "popularity": 11,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "vampire brides",
+          "accent": "rose"
+        },
+        {
+          "text": "twin sisters",
+          "accent": "gold"
+        },
+        {
+          "text": "sapphic",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Captured on the eve of their divining, twin sisters learn what a legendary Dragon wants with girls.",
+      "aside": "You've heard of Dracula's brides; it's about time somebody asked them how they got there.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20758204w",
+      "title": "Anthill",
+      "author": "Julianne Pachico",
+      "isbn": "9780571331475",
+      "pageCount": 320,
+      "popularity": 1,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "ghost story",
+          "accent": "rose"
+        },
+        {
+          "text": "homecoming",
+          "accent": "gold"
+        },
+        {
+          "text": "buried memory",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young woman returns to Colombia seeking redemption for a past she can't entirely remember.",
+      "aside": "Going home is risky enough when you do remember what you did there.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol25285226w",
+      "title": "Notes from the Crawl Room",
+      "author": "A. M. Moskovitz",
+      "isbn": "9781350191884",
+      "pageCount": 224,
+      "popularity": 1,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "philosophical horror",
+          "accent": "gold"
+        },
+        {
+          "text": "dark satire",
+          "accent": "sage"
+        },
+        {
+          "text": "224 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Horror stories that poke at philosophy's absurdities, from bureaucratic nightmares to patriarchy's lingering spectres.",
+      "aside": "For anyone who has sat through a seminar and felt genuine dread.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20697908w",
+      "title": "A Quaint and Curious Volume",
+      "author": "Sarah Perry",
+      "isbn": "9780008368876",
+      "pageCount": 240,
+      "popularity": 1,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "classic gothic",
+          "accent": "rose"
+        },
+        {
+          "text": "anthology",
+          "accent": "gold"
+        },
+        {
+          "text": "ravens and castles",
+          "accent": "sage"
+        },
+        {
+          "text": "240 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A curated gathering of early Gothic writing from masters including Poe, Christina Rossetti and Mary Shelley.",
+      "aside": "Meet the people who were flickering candles at readers long before you thought it was cool.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20146108w",
+      "title": "Imiginary Friend",
+      "author": "Stephen Chbosky",
+      "isbn": "9781538734421",
+      "pageCount": 720,
+      "popularity": 123,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "small town",
+          "accent": "rose"
+        },
+        {
+          "text": "missing child",
+          "accent": "gold"
+        },
+        {
+          "text": "sinister woods",
+          "accent": "sage"
+        },
+        {
+          "text": "720 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A boy vanishes into the woods for six days and comes back changed, in a town hiding trouble.",
+      "aside": "Fresh start, quiet town, one road in and out: you already know better.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol17857187w",
+      "title": "The fifth house of the heart",
+      "author": "Ben Tripp",
+      "isbn": "9781476782638",
+      "pageCount": 390,
+      "popularity": 6,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "vampire hunting",
+          "accent": "rose"
+        },
+        {
+          "text": "antiques dealer",
+          "accent": "gold"
+        },
+        {
+          "text": "treasure hoards",
+          "accent": "sage"
+        },
+        {
+          "text": "390 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A flamboyant antiques dealer who got rich robbing slain vampires finds his past coming for those he loves.",
+      "aside": "Never ask an antiques dealer about provenance; this one might actually tell you.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19754743w",
+      "title": "Melmoth",
+      "author": "Sarah Perry",
+      "isbn": "9780062856401",
+      "pageCount": 307,
+      "popularity": 3,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "gothic legend",
+          "accent": "rose"
+        },
+        {
+          "text": "Prague",
+          "accent": "gold"
+        },
+        {
+          "text": "the watcher",
+          "accent": "sage"
+        },
+        {
+          "text": "307 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A translator in Prague is drawn into the legend of a wandering witness who damns those she persuades.",
+      "aside": "Feeling watched? Read this somewhere with the curtains drawn.",
+      "cover": "c4"
     }
   ]
 }
