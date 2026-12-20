@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -53578,6 +53578,276 @@
       "blurb": "A translator in Prague is drawn into the legend of a wandering witness who damns those she persuades.",
       "aside": "Feeling watched? Read this somewhere with the curtains drawn.",
       "cover": "c4"
+    },
+    {
+      "id": "ol17837368w",
+      "title": "Hag-Seed",
+      "author": "Margaret Atwood",
+      "isbn": "9781444832426",
+      "pageCount": 320,
+      "popularity": 96,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "revenge plot",
+          "accent": "rose"
+        },
+        {
+          "text": "prison theatre",
+          "accent": "gold"
+        },
+        {
+          "text": "Shakespeare retold",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An ousted theatre director plots revenge by staging The Tempest with a cast of prison inmates.",
+      "aside": "Twelve years is a long time to hold a grudge, and he has used every minute.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol21164754w",
+      "title": "You Had Me at Hola",
+      "author": "Alexis Daria",
+      "isbn": "9780062959928",
+      "pageCount": 384,
+      "popularity": 35,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "costar romance",
+          "accent": "rose"
+        },
+        {
+          "text": "telenovela hunk",
+          "accent": "gold"
+        },
+        {
+          "text": "rocky first meeting",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A soap star swearing off romance is paired with a telenovela heartthrob in a bilingual romcom.",
+      "aside": "She has a Leading Lady Plan. You already know how long plans last.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol17356870w",
+      "title": "Kitchens of the Great Midwest",
+      "author": "J. Ryan Stradal",
+      "isbn": "9780525429142",
+      "pageCount": 312,
+      "popularity": 9,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "food world",
+          "accent": "rose"
+        },
+        {
+          "text": "chef's rise",
+          "accent": "gold"
+        },
+        {
+          "text": "father and daughter",
+          "accent": "sage"
+        },
+        {
+          "text": "312 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A girl raised on her father's love of food grows into the chef behind a secretive supper club.",
+      "aside": "Do not start this hungry. We mention it purely for your own safety.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20648061w",
+      "title": "Real life",
+      "author": "Brandon Taylor",
+      "isbn": "9780593418512",
+      "pageCount": 336,
+      "popularity": 38,
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "campus life",
+          "accent": "rose"
+        },
+        {
+          "text": "friend group tensions",
+          "accent": "gold"
+        },
+        {
+          "text": "guarded hero",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Over one late-summer weekend, a guarded biochemistry student's careful distance from his friends begins to crack.",
+      "aside": "You keep people at arm's length too, don't you? Read it anyway.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19669992w",
+      "title": "The Mothers",
+      "author": "Brit Bennett",
+      "isbn": "9780399184512",
+      "pageCount": 296,
+      "popularity": 31,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "love triangles",
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "small community",
+          "accent": "rose"
+        },
+        {
+          "text": "big secret",
+          "accent": "gold"
+        },
+        {
+          "text": "first love",
+          "accent": "sage"
+        },
+        {
+          "text": "296 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A teenage romance with the pastor's son leaves a secret that follows three young people into adulthood.",
+      "aside": "The church mothers know everything, and they are going to tell you.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20934961w",
+      "title": "The Office of Historical Corrections",
+      "author": "Danielle Evans",
+      "isbn": "9781594487330",
+      "pageCount": 288,
+      "popularity": 28,
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "novella included",
+          "accent": "gold"
+        },
+        {
+          "text": "history's long shadow",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Stories and a novella about Black and multiracial Americans facing love, grief and the history that follows them.",
+      "aside": "Good for people who claim they have no time, then read just one more.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol17320760w",
+      "title": "The gap of time",
+      "author": "Jeanette Winterson",
+      "isbn": "9780804141376",
+      "pageCount": 288,
+      "popularity": 11,
+      "genres": [
+        "Literary Fiction",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "Shakespeare retold",
+          "accent": "rose"
+        },
+        {
+          "text": "jealousy",
+          "accent": "gold"
+        },
+        {
+          "text": "second chances",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A modern Winter's Tale in which one man's jealousy wrecks a family and love attempts the repair.",
+      "aside": "If you have ever checked someone's phone, sit down. This one is about consequences.",
+      "cover": "c2"
     }
   ]
 }
