@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -53848,6 +53848,307 @@
       "blurb": "A modern Winter's Tale in which one man's jealousy wrecks a family and love attempts the repair.",
       "aside": "If you have ever checked someone's phone, sit down. This one is about consequences.",
       "cover": "c2"
+    },
+    {
+      "id": "ol278110w",
+      "title": "Heart-Shaped Box",
+      "author": "Joe Hill",
+      "isbn": "9780061944895",
+      "pageCount": 402,
+      "popularity": 136,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted rock star",
+          "accent": "rose"
+        },
+        {
+          "text": "ghost bought online",
+          "accent": "gold"
+        },
+        {
+          "text": "past catches up",
+          "accent": "sage"
+        },
+        {
+          "text": "402 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An aging rock star buys a haunted suit online, and the dead man comes with it.",
+      "aside": "You read the listing to the end, didn't you? Fine. Just don't click Buy.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol45608793w",
+      "title": "The Ship of Death",
+      "author": "Kyle Winkler",
+      "isbn": "9780063492356",
+      "pageCount": 256,
+      "popularity": 1,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "cursed game",
+          "accent": "rose"
+        },
+        {
+          "text": "found documents",
+          "accent": "gold"
+        },
+        {
+          "text": "cosmic horror",
+          "accent": "sage"
+        },
+        {
+          "text": "256 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A couple playtesting a mysterious tabletop game find it swallowing their kitchen, their minds and reality.",
+      "aside": "For anyone who says \"one more round\" at midnight and means it far too much.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol33851362w",
+      "title": "Black Sheep",
+      "author": "Rachel Harrison",
+      "isbn": "9780593545850",
+      "pageCount": 297,
+      "popularity": 11,
+      "genres": [
+        "Horror",
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "family wedding",
+          "accent": "rose"
+        },
+        {
+          "text": "religious cult",
+          "accent": "gold"
+        },
+        {
+          "text": "horror-star mother",
+          "accent": "sage"
+        },
+        {
+          "text": "297 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Years after leaving her devout family, Vesper goes home for a wedding and unearths something terrible.",
+      "aside": "You think your relatives are a lot at weddings. Vesper would like a word.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol24210358w",
+      "title": "Empire of the Vampire",
+      "author": "Jay Kristoff",
+      "isbn": "9781250245281",
+      "pageCount": 896,
+      "popularity": 174,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "sunless world",
+          "accent": "rose"
+        },
+        {
+          "text": "vampire war",
+          "accent": "gold"
+        },
+        {
+          "text": "captive's tale",
+          "accent": "sage"
+        },
+        {
+          "text": "896 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "The last silversaint, captive to vampires, recounts decades of war, lost faith and a Grail quest.",
+      "aside": "Nearly nine hundred pages without sunlight. Cancel your plans; you were looking for a reason.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20005425w",
+      "title": "Within these walls",
+      "author": "Ania Ahlborn",
+      "isbn": "9781476783741",
+      "pageCount": 456,
+      "popularity": 20,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "cult murders",
+          "accent": "rose"
+        },
+        {
+          "text": "true-crime writer",
+          "accent": "gold"
+        },
+        {
+          "text": "haunted house",
+          "accent": "sage"
+        },
+        {
+          "text": "456 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A struggling true-crime writer moves into a cult massacre house and finds he isn't alone there.",
+      "aside": "You'd take the job too, you nosy thing. Maybe don't sleep there.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol15278437w",
+      "title": "House",
+      "author": "Ted Dekker",
+      "isbn": "9781595541802",
+      "pageCount": 400,
+      "popularity": 43,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "deadly game",
+          "accent": "rose"
+        },
+        {
+          "text": "trapped till dawn",
+          "accent": "gold"
+        },
+        {
+          "text": "supernatural thriller",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Seven players trapped in a house must follow a killer's three rules before the game ends at dawn.",
+      "aside": "You skim board game instructions. These ones you'd better read twice.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol16799592w",
+      "title": "Occultation and Other Stories",
+      "author": "Laird Barron",
+      "isbn": "9781597801928",
+      "pageCount": 245,
+      "popularity": 13,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cosmic horror",
+          "accent": "rose"
+        },
+        {
+          "text": "short stories",
+          "accent": "gold"
+        },
+        {
+          "text": "prize winner",
+          "accent": "sage"
+        },
+        {
+          "text": "245 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Nine tales of ordinary people facing a hungry, chaotic cosmos, from an award-winning horror writer.",
+      "aside": "Read one before bed, you said. The cosmos heard you and was delighted.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19656457w",
+      "title": "Black Feathers: Dark Avian Tales: An Anthology",
+      "author": "Ellen Datlow",
+      "isbn": "9781681776583",
+      "pageCount": 308,
+      "popularity": 1,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "bird tales",
+          "accent": "rose"
+        },
+        {
+          "text": "anthology",
+          "accent": "gold"
+        },
+        {
+          "text": "dark magic",
+          "accent": "sage"
+        },
+        {
+          "text": "308 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An anthology of avian stories exploring the darker, stranger magic that birds carry.",
+      "aside": "You'll look at that pigeon differently. It has been looking at you for ages.",
+      "cover": "c3"
     }
   ]
 }
