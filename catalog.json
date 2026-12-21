@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -54149,6 +54149,394 @@
       "blurb": "An anthology of avian stories exploring the darker, stranger magic that birds carry.",
       "aside": "You'll look at that pigeon differently. It has been looking at you for ages.",
       "cover": "c3"
+    },
+    {
+      "id": "ol26350090w",
+      "title": "Love on the Brain",
+      "author": "Ali Hazelwood",
+      "isbn": "9780593336847",
+      "pageCount": 384,
+      "popularity": 1046,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "enemies to lovers",
+          "accent": "rose"
+        },
+        {
+          "text": "workplace romance",
+          "accent": "gold"
+        },
+        {
+          "text": "women in STEM",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A neuroscientist lands her dream NASA project, then learns she must co-lead it with her nemesis.",
+      "aside": "You know exactly where this is going, and you'd like to watch every step.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol42393330w",
+      "title": "Say You'll Remember Me",
+      "author": "Abby Jimenez",
+      "isbn": "9780349442839",
+      "pageCount": 352,
+      "popularity": 45,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "bad first impression",
+          "accent": "rose"
+        },
+        {
+          "text": "veterinarian hero",
+          "accent": "gold"
+        },
+        {
+          "text": "family crisis",
+          "accent": "sage"
+        },
+        {
+          "text": "352 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "One spectacular date with an infuriating vet, right before family trouble makes a relationship impossible.",
+      "aside": "She asks him to forget her. He has one job and you suspect he'll fail it.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol34098405w",
+      "title": "In the Likely Event",
+      "author": "Rebecca Yarros",
+      "isbn": "9781662511554",
+      "pageCount": 451,
+      "popularity": 21,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "second chance",
+          "accent": "rose"
+        },
+        {
+          "text": "plane crash",
+          "accent": "gold"
+        },
+        {
+          "text": "military romance",
+          "accent": "sage"
+        },
+        {
+          "text": "451 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two seatmates survive a plane crash, then spend years meeting at exactly the wrong times.",
+      "aside": "You complain about holiday flights. These two have you beaten.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20004833w",
+      "title": "Maybe in another life",
+      "author": "Taylor Jenkins Reid",
+      "isbn": "9781476776880",
+      "pageCount": 336,
+      "popularity": 167,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "parallel lives",
+          "accent": "rose"
+        },
+        {
+          "text": "old flame",
+          "accent": "gold"
+        },
+        {
+          "text": "fresh start",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "One late-night choice about a ride home splits Hannah's life into two parallel stories.",
+      "aside": "For anyone still wondering what happens if they had stayed at that party.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20669844w",
+      "title": "Archer's Voice",
+      "author": "Mia Sheridan",
+      "isbn": "9781538766941",
+      "pageCount": 384,
+      "popularity": 1113,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "small town",
+          "accent": "rose"
+        },
+        {
+          "text": "silent hero",
+          "accent": "gold"
+        },
+        {
+          "text": "healing",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A woman hiding from trauma in small-town Maine meets a man who communicates with no one.",
+      "aside": "Bring tissues and patience. He says very little and you'll hang on all of it.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol37576766w",
+      "title": "Call It What You Want",
+      "author": "Alissa DeRogatis",
+      "isbn": "9781464227660",
+      "pageCount": 288,
+      "popularity": 193,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "situationship",
+          "accent": "rose"
+        },
+        {
+          "text": "college senior",
+          "accent": "gold"
+        },
+        {
+          "text": "upstairs neighbor",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A college senior with New York plans gets tangled up with her upstairs neighbor.",
+      "aside": "You swore you'd never call it nothing again. Read this and see.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol4331832w",
+      "title": "Again the Magic",
+      "author": "Lisa Kleypas",
+      "isbn": "9780380811083",
+      "pageCount": 391,
+      "popularity": 101,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "second chance",
+          "accent": "rose"
+        },
+        {
+          "text": "class divide",
+          "accent": "gold"
+        },
+        {
+          "text": "revenge plot",
+          "accent": "sage"
+        },
+        {
+          "text": "391 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Twelve years after being sent away, a former servant returns rich and set on revenge.",
+      "aside": "He says revenge. Nobody in the county believes him, and neither will you.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol44626540w",
+      "title": "The Shots You Take",
+      "author": "Rachel Reid",
+      "isbn": "9781335015327",
+      "pageCount": 336,
+      "popularity": 18,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "hockey romance",
+          "accent": "rose"
+        },
+        {
+          "text": "second chance",
+          "accent": "gold"
+        },
+        {
+          "text": "former best friends",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A tragedy sends a hockey star to Nova Scotia to win back his former best friend.",
+      "aside": "Ten years of not talking about it. You can give them a weekend.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol5730765w",
+      "title": "Can You Keep A Secret?",
+      "author": "Sophie Kinsella",
+      "isbn": "9780385336819",
+      "pageCount": 366,
+      "popularity": 289,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "romantic comedy",
+          "accent": "rose"
+        },
+        {
+          "text": "secrets spilled",
+          "accent": "gold"
+        },
+        {
+          "text": "office romance",
+          "accent": "sage"
+        },
+        {
+          "text": "366 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Emma keeps a long list of secrets from everyone, until they start to matter.",
+      "aside": "You have a list like hers. Yours is just better hidden, you hope.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol42418402w",
+      "title": "Love in Focus",
+      "author": "Lyla Lee",
+      "isbn": "9781538767559",
+      "pageCount": 336,
+      "popularity": 5,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "sapphic romance",
+          "accent": "rose"
+        },
+        {
+          "text": "exes reunited",
+          "accent": "gold"
+        },
+        {
+          "text": "forced collaboration",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A heartbroken advice columnist must team up with a photographer who happens to be her ex.",
+      "aside": "A work assignment about love, with the ex. Surely this stays professional.",
+      "cover": "c5"
     }
   ]
 }
