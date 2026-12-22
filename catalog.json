@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -54536,6 +54536,374 @@
       ],
       "blurb": "A heartbroken advice columnist must team up with a photographer who happens to be her ex.",
       "aside": "A work assignment about love, with the ex. Surely this stays professional.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol551022w",
+      "title": "The Little Stranger",
+      "author": "Sarah Waters",
+      "isbn": "9781101051504",
+      "pageCount": 512,
+      "popularity": 95,
+      "genres": [
+        "Horror",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted manor",
+          "accent": "rose"
+        },
+        {
+          "text": "post-war England",
+          "accent": "gold"
+        },
+        {
+          "text": "unreliable doctor",
+          "accent": "sage"
+        },
+        {
+          "text": "512 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In a dusty post-war summer, a country doctor is called to a family's crumbling Georgian house.",
+      "aside": "The doctor is so very reasonable. Keep an eye on how reasonable.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol18938w",
+      "title": "Lullaby",
+      "author": "Chuck Palahniuk",
+      "isbn": "9780224063012",
+      "pageCount": 262,
+      "popularity": 87,
+      "genres": [
+        "Horror",
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "deadly poem",
+          "accent": "rose"
+        },
+        {
+          "text": "dark satire",
+          "accent": "gold"
+        },
+        {
+          "text": "road trip",
+          "accent": "sage"
+        },
+        {
+          "text": "262 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A reporter discovers a lullaby that kills, then finds he cannot get it out of his head.",
+      "aside": "You get songs stuck in your head too. Count yourself lucky.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol22421894w",
+      "title": "The small hand",
+      "author": "Susan Hill",
+      "isbn": "9781846682407",
+      "pageCount": 186,
+      "popularity": 8,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "ghost story",
+          "accent": "rose"
+        },
+        {
+          "text": "derelict house",
+          "accent": "gold"
+        },
+        {
+          "text": "short and chilling",
+          "accent": "sage"
+        },
+        {
+          "text": "186 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A wrong turn leads Adam to a derelict house, where a child's unseen hand slips into his.",
+      "aside": "Short enough for one night. Whether you sleep afterwards is your business.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol13648918w",
+      "title": "The birthing house",
+      "author": "Christopher Ransom",
+      "isbn": "9780312385842",
+      "pageCount": 308,
+      "popularity": 4,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "marriage in trouble",
+          "accent": "gold"
+        },
+        {
+          "text": "body in the wall",
+          "accent": "sage"
+        },
+        {
+          "text": "308 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A man buys an old Wisconsin house, and his wife soon leaves him alone with it.",
+      "aside": "You'd still have made an offer. You saw the listing and loved the porch.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol14932949w",
+      "title": "Audrey's Door",
+      "author": "Sarah Langan",
+      "isbn": "9780061937460",
+      "pageCount": 412,
+      "popularity": 10,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "sinister building",
+          "accent": "rose"
+        },
+        {
+          "text": "fraying mind",
+          "accent": "gold"
+        },
+        {
+          "text": "cheap rent",
+          "accent": "sage"
+        },
+        {
+          "text": "412 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A suspiciously cheap Manhattan apartment starts asking its new tenant to build a door.",
+      "aside": "Rent that low always has a catch. You'd sign anyway, wouldn't you?",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19823403w",
+      "title": "The Necromancer's House",
+      "author": "Christopher Buehlman",
+      "isbn": "9780425256657",
+      "pageCount": 413,
+      "popularity": 15,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "modern sorcery",
+          "accent": "rose"
+        },
+        {
+          "text": "old witch",
+          "accent": "gold"
+        },
+        {
+          "text": "found allies",
+          "accent": "sage"
+        },
+        {
+          "text": "413 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A warded-up sorcerer risks his quiet life to help a friend against a formidable witch.",
+      "aside": "Come for the sorcery. Stay because the butler used to be a very good dog.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol24664402w",
+      "title": "Tripping Arcadia",
+      "author": "Kit Mayquist",
+      "isbn": "9780593185209",
+      "pageCount": 368,
+      "popularity": 4,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "modern gothic",
+          "accent": "rose"
+        },
+        {
+          "text": "wealthy family",
+          "accent": "gold"
+        },
+        {
+          "text": "sinister parties",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A desperate med school dropout takes a strange job with a secretive, very rich Boston family.",
+      "aside": "No job description and a bizarre interview. You've ignored smaller red flags.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol27494497w",
+      "title": "House of Hunger",
+      "author": "Alexis Henderson",
+      "isbn": "9780593438466",
+      "pageCount": 290,
+      "popularity": 29,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "vampire nobility",
+          "accent": "rose"
+        },
+        {
+          "text": "gothic sapphic",
+          "accent": "gold"
+        },
+        {
+          "text": "dangerous job",
+          "accent": "sage"
+        },
+        {
+          "text": "290 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A girl from the slums answers a newspaper ad to become a bloodmaid to northern nobility.",
+      "aside": "Read the job listing twice. Then admit the benefits package tempts you.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol27494475w",
+      "title": "Such Sharp Teeth",
+      "author": "Rachel Harrison",
+      "isbn": "9780593545836",
+      "pageCount": 328,
+      "popularity": 17,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "werewolf",
+          "accent": "rose"
+        },
+        {
+          "text": "twin sisters",
+          "accent": "gold"
+        },
+        {
+          "text": "hometown return",
+          "accent": "sage"
+        },
+        {
+          "text": "328 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Back home to help her pregnant twin, Rory hits something with her car and gets bitten.",
+      "aside": "A visit home that turns you into a monster. Yours only felt that way.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol17654476w",
+      "title": "The Croning",
+      "author": "Laird Barron",
+      "isbn": "9781597802307",
+      "pageCount": 294,
+      "popularity": 34,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cosmic horror",
+          "accent": "rose"
+        },
+        {
+          "text": "ancient cult",
+          "accent": "gold"
+        },
+        {
+          "text": "family secrets",
+          "accent": "sage"
+        },
+        {
+          "text": "294 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An absent-minded geologist nears eighty and the truth about what has stalked his family.",
+      "aside": "Forgetting things has served him well. You may envy him by the end.",
       "cover": "c5"
     }
   ]
