@@ -1,5 +1,5 @@
 {
-  "version": 96,
+  "version": 97,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -54905,6 +54905,311 @@
       "blurb": "An absent-minded geologist nears eighty and the truth about what has stalked his family.",
       "aside": "Forgetting things has served him well. You may envy him by the end.",
       "cover": "c5"
+    },
+    {
+      "id": "ol21680947w",
+      "title": "The Ministry for the Future",
+      "author": "Kim Stanley Robinson",
+      "isbn": "9780316300131",
+      "pageCount": 576,
+      "popularity": 206,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "climate change",
+          "accent": "rose"
+        },
+        {
+          "text": "near future",
+          "accent": "gold"
+        },
+        {
+          "text": "eyewitness accounts",
+          "accent": "sage"
+        },
+        {
+          "text": "576 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Eyewitness accounts from a near future reveal how climate change reaches everyone, and what gets done about it.",
+      "aside": "You've been avoiding the news. This is the news, with a plan.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19159115w",
+      "title": "The First Fifteen Lives of Harry August",
+      "author": "Claire North",
+      "isbn": "9780356502564",
+      "pageCount": 416,
+      "popularity": 120,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "life on repeat",
+          "accent": "rose"
+        },
+        {
+          "text": "time loop",
+          "accent": "gold"
+        },
+        {
+          "text": "end of the world",
+          "accent": "sage"
+        },
+        {
+          "text": "416 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Every time Harry August dies he starts over, until a girl at his deathbed delivers a warning.",
+      "aside": "You'd fix so much with a second go. He's had a dozen.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19123425w",
+      "title": "We Are Legion",
+      "author": "Dennis E. Taylor",
+      "isbn": "9781680680324",
+      "pageCount": 345,
+      "popularity": 113,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "uploaded mind",
+          "accent": "rose"
+        },
+        {
+          "text": "space probe",
+          "accent": "gold"
+        },
+        {
+          "text": "ai hero",
+          "accent": "sage"
+        },
+        {
+          "text": "345 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Killed crossing the street, Bob wakes a century later as software slated to pilot an interstellar probe.",
+      "aside": "Look both ways. Or don't, if running a spaceship sounds like a promotion.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol17879630w",
+      "title": "Six Wakes",
+      "author": "Mur Lafferty",
+      "isbn": "9780316389686",
+      "pageCount": 391,
+      "popularity": 39,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "clones",
+          "accent": "rose"
+        },
+        {
+          "text": "locked-room mystery",
+          "accent": "gold"
+        },
+        {
+          "text": "lost memories",
+          "accent": "sage"
+        },
+        {
+          "text": "391 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Six clones wake on a starship beside their murdered bodies, with no memory of who did it.",
+      "aside": "Everyone's a suspect, including you, apparently. Trust nobody, especially the last you.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol16001889w",
+      "title": "Embassytown",
+      "author": "China Miéville",
+      "isbn": "9781596064102",
+      "pageCount": 392,
+      "popularity": 96,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "alien language",
+          "accent": "rose"
+        },
+        {
+          "text": "first contact",
+          "accent": "gold"
+        },
+        {
+          "text": "far colony",
+          "accent": "sage"
+        },
+        {
+          "text": "392 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "On a distant planet, a new ambassador speaks to hosts who cannot lie, and everything starts to unravel.",
+      "aside": "You like to think words are harmless. How sweet.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol15544038w",
+      "title": "Surface Detail",
+      "author": "Iain Banks",
+      "isbn": "9780316123402",
+      "pageCount": 634,
+      "popularity": 109,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "digital afterlife",
+          "accent": "rose"
+        },
+        {
+          "text": "revenge",
+          "accent": "gold"
+        },
+        {
+          "text": "space opera",
+          "accent": "sage"
+        },
+        {
+          "text": "634 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A woman bent on revenge is drawn into a war over digital hells where souls of the dead are stored.",
+      "aside": "You hold grudges. Meet someone who brought a warship to hers.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol14914265w",
+      "title": "Blackout",
+      "author": "Connie Willis",
+      "isbn": "9780345519641",
+      "pageCount": 507,
+      "popularity": 65,
+      "genres": [
+        "Science Fiction",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs",
+        "cliffhangers for sequels"
+      ],
+      "tags": [
+        {
+          "text": "time travel",
+          "accent": "rose"
+        },
+        {
+          "text": "the blitz",
+          "accent": "gold"
+        },
+        {
+          "text": "stranded historians",
+          "accent": "sage"
+        },
+        {
+          "text": "507 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Time-travelling historians from 2060 land in the Second World War, where their assignments spiral out of control.",
+      "aside": "You've romanticised the past. These three went and got shelled in it.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol24228313w",
+      "title": "Star Wars The High Republic - Light of the Jedi",
+      "author": "Charles Soule",
+      "isbn": "9780593157718",
+      "pageCount": 400,
+      "popularity": 74,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "jedi",
+          "accent": "rose"
+        },
+        {
+          "text": "hyperspace disaster",
+          "accent": "gold"
+        },
+        {
+          "text": "galaxy in peril",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "When a ship breaks apart in hyperspace, the Jedi race to save a system from the falling debris.",
+      "aside": "A golden age, they said. You know what happens to those.",
+      "cover": "c3"
     }
   ]
 }
