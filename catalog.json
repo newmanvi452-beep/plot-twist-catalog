@@ -1,5 +1,5 @@
 {
-  "version": 97,
+  "version": 98,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -55210,6 +55210,356 @@
       "blurb": "When a ship breaks apart in hyperspace, the Jedi race to save a system from the falling debris.",
       "aside": "A golden age, they said. You know what happens to those.",
       "cover": "c3"
+    },
+    {
+      "id": "ol20935002w",
+      "title": "One and Only",
+      "author": "Jenny Holiday",
+      "isbn": "9781455542406",
+      "pageCount": 368,
+      "popularity": 3,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "forbidden attraction",
+          "accent": "rose"
+        },
+        {
+          "text": "wedding chaos",
+          "accent": "gold"
+        },
+        {
+          "text": "soldier home",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A dutiful bridesmaid is stuck babysitting the groom's troublemaking brother, a soldier fresh from deployment.",
+      "aside": "Babysitting, she calls it. Nobody else in the wedding party is fooled.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol17900102w",
+      "title": "The Courtesan Duchess",
+      "author": "Joanna Shupe",
+      "isbn": "9781420135527",
+      "pageCount": 347,
+      "popularity": 25,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "estranged spouses",
+          "accent": "rose"
+        },
+        {
+          "text": "secret identity",
+          "accent": "gold"
+        },
+        {
+          "text": "venice",
+          "accent": "sage"
+        },
+        {
+          "text": "347 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A broke duchess poses as a courtesan in Venice to seduce the husband who abandoned her.",
+      "aside": "Eight years without a visit, and he still doesn't recognise his own wife. Make him pay.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20014828w",
+      "title": "Doing No Harm",
+      "author": "Carla Kelly",
+      "isbn": "9781462117383",
+      "pageCount": 310,
+      "popularity": 18,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "army surgeon",
+          "accent": "rose"
+        },
+        {
+          "text": "small fishing village",
+          "accent": "gold"
+        },
+        {
+          "text": "after the war",
+          "accent": "sage"
+        },
+        {
+          "text": "310 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A war-weary surgeon retreats to a small fishing village, hoping to put his skills to gentler use.",
+      "aside": "He came for peace and quiet. You know how villages feel about an unattached doctor.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20009149w",
+      "title": "The Wrong Bride",
+      "author": "Gayle Callen",
+      "isbn": "9780062267986",
+      "pageCount": 373,
+      "popularity": 47,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "mistaken identity",
+          "accent": "rose"
+        },
+        {
+          "text": "highland abduction",
+          "accent": "gold"
+        },
+        {
+          "text": "forced proximity",
+          "accent": "sage"
+        },
+        {
+          "text": "373 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Highlander carries off the woman promised to him since childhood, only she insists he's got the wrong one.",
+      "aside": "Checking the name first was apparently too much to ask. Enjoy the fallout.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol22313248w",
+      "title": "Beyond the Sunrise",
+      "author": "Mary Balogh",
+      "isbn": "9780451469694",
+      "pageCount": 531,
+      "popularity": 6,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "rival spies",
+          "accent": "rose"
+        },
+        {
+          "text": "second chance",
+          "accent": "gold"
+        },
+        {
+          "text": "peninsular war",
+          "accent": "sage"
+        },
+        {
+          "text": "531 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Parted as teenagers, two spies meet again in wartime Portugal, working against each other.",
+      "aside": "You never forgot your first crush either, though yours probably wasn't running a counter-mission.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20857918w",
+      "title": "From Wallflower to Countess",
+      "author": "Janice Preston",
+      "isbn": "9780263255591",
+      "pageCount": 368,
+      "popularity": 11,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "marriage of convenience",
+          "accent": "rose"
+        },
+        {
+          "text": "wallflower bride",
+          "accent": "gold"
+        },
+        {
+          "text": "love after wedding",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A shy, overlooked young woman marries a dashing earl who thinks love is for fools.",
+      "aside": "He's very sure about love being foolish. Stay and watch that age badly.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20786985w",
+      "title": "Something I Never Told You",
+      "author": "Shravya Bhinder",
+      "isbn": "9780143445906",
+      "pageCount": 256,
+      "popularity": 536,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "out of his league",
+          "accent": "rose"
+        },
+        {
+          "text": "love goes stale",
+          "accent": "gold"
+        },
+        {
+          "text": "bittersweet",
+          "accent": "sage"
+        },
+        {
+          "text": "256 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Ronnie wins over the woman he thought out of reach, then routine and doubt creep in.",
+      "aside": "The part after happily ever after. Text someone nice when you're done.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol17885113w",
+      "title": "Garden of Lies",
+      "author": "Jayne Ann Krentz",
+      "isbn": "9780349401669",
+      "pageCount": 370,
+      "popularity": 34,
+      "genres": [
+        "Mystery & Thriller",
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "victorian london",
+          "accent": "rose"
+        },
+        {
+          "text": "murdered secretary",
+          "accent": "gold"
+        },
+        {
+          "text": "amateur sleuths",
+          "accent": "sage"
+        },
+        {
+          "text": "370 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "When nobody believes her secretary was murdered, an agency owner enlists a mysterious client to investigate.",
+      "aside": "The police weren't interested. She has a brooding man and excellent filing instead.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20047335w",
+      "title": "The keeper of lost things",
+      "author": "Ruth Hogan",
+      "isbn": "9780062473530",
+      "pageCount": 312,
+      "popularity": 42,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "lost objects",
+          "accent": "rose"
+        },
+        {
+          "text": "unexpected inheritance",
+          "accent": "gold"
+        },
+        {
+          "text": "found friendship",
+          "accent": "sage"
+        },
+        {
+          "text": "312 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An assistant inherits her employer's house and his collection of lost things, along with the job of returning them.",
+      "aside": "You've kept a stranger's glove just in case. These are your people.",
+      "cover": "c4"
     }
   ]
 }
