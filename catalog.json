@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -55559,6 +55559,299 @@
       ],
       "blurb": "An assistant inherits her employer's house and his collection of lost things, along with the job of returning them.",
       "aside": "You've kept a stranger's glove just in case. These are your people.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol26666164w",
+      "title": "How to Sell a Haunted House",
+      "author": "Grady Hendrix",
+      "isbn": "9781803360553",
+      "pageCount": 413,
+      "popularity": 83,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "sibling feud",
+          "accent": "gold"
+        },
+        {
+          "text": "creepy puppets",
+          "accent": "sage"
+        },
+        {
+          "text": "413 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After their parents die, Louise must clear out the family home alongside the brother she can't stand.",
+      "aside": "Settling an estate with a sibling was already frightening enough before the puppets.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol937096w",
+      "title": "The woman in black",
+      "author": "Susan Hill",
+      "isbn": "9780749314248",
+      "pageCount": 160,
+      "popularity": 153,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "ghost story",
+          "accent": "rose"
+        },
+        {
+          "text": "unsettled estate",
+          "accent": "gold"
+        },
+        {
+          "text": "gothic chills",
+          "accent": "sage"
+        },
+        {
+          "text": "160 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Arthur Kipps goes to settle a dead client's estate and runs into some very unsettling matters.",
+      "aside": "It's short, so you'll think one sitting after dark is a good idea.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol114299w",
+      "title": "Ghost story",
+      "author": "Peter Straub",
+      "isbn": "9781101989197",
+      "pageCount": 510,
+      "popularity": 176,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "eerie stranger",
+          "accent": "rose"
+        },
+        {
+          "text": "captive mystery",
+          "accent": "gold"
+        },
+        {
+          "text": "creeping dread",
+          "accent": "sage"
+        },
+        {
+          "text": "510 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young man holds a little girl captive in a Florida motel, and her eerie calm unnerves him.",
+      "aside": "If the calm one in the room worries you most, your instincts are excellent.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20148523w",
+      "title": "The Twisted Ones",
+      "author": "T. Kingfisher",
+      "isbn": "9781534429581",
+      "pageCount": 393,
+      "popularity": 82,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "folk horror",
+          "accent": "rose"
+        },
+        {
+          "text": "hoarder house",
+          "accent": "gold"
+        },
+        {
+          "text": "loyal dog",
+          "accent": "sage"
+        },
+        {
+          "text": "393 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Clearing out her grandmother's hoard, Mouse finds a journal describing terrors she soon meets in the woods.",
+      "aside": "You'll read the old family papers anyway. You're exactly that sort.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20152825w",
+      "title": "The Luminous Dead",
+      "author": "Caitlin Starling",
+      "isbn": "9780062846914",
+      "pageCount": 432,
+      "popularity": 26,
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "deep cave",
+          "accent": "rose"
+        },
+        {
+          "text": "off-world survival",
+          "accent": "gold"
+        },
+        {
+          "text": "untrustworthy handler",
+          "accent": "sage"
+        },
+        {
+          "text": "432 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A caver who lied her way onto an expedition is left relying on one manipulative voice for survival.",
+      "aside": "For anyone who thinks their manager oversteps: this one can dose you remotely.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol15917217w",
+      "title": "Zone One",
+      "author": "Colson Whitehead",
+      "isbn": "9780307455178",
+      "pageCount": 280,
+      "popularity": 86,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "zombie aftermath",
+          "accent": "rose"
+        },
+        {
+          "text": "ruined manhattan",
+          "accent": "gold"
+        },
+        {
+          "text": "cleanup crew",
+          "accent": "sage"
+        },
+        {
+          "text": "280 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In a walled-off Manhattan after a zombie plague, Mark Spitz's squad clears out the undead left behind.",
+      "aside": "The apocalypse, but it's mostly your job. Try not to relate too hard.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol278107w",
+      "title": "20th Century Ghosts",
+      "author": "Joe Hill",
+      "isbn": "9780061541865",
+      "pageCount": 336,
+      "popularity": 64,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "dead callers",
+          "accent": "gold"
+        },
+        {
+          "text": "strange transformations",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Stories featuring a movie-loving ghost, an inflatable boy, a giant locust and a basement phone that rings.",
+      "aside": "Short stories, so you can stop anytime. You won't, but you could.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol109410w",
+      "title": "Sunshine",
+      "author": "Robin McKinley",
+      "isbn": "9780425191781",
+      "pageCount": 412,
+      "popularity": 87,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "vampire captor",
+          "accent": "rose"
+        },
+        {
+          "text": "uneasy alliance",
+          "accent": "gold"
+        },
+        {
+          "text": "lakeside danger",
+          "accent": "sage"
+        },
+        {
+          "text": "412 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Chained up as a vampire's dinner, Sunshine instead finds that he needs her help to survive daylight.",
+      "aside": "You were warned not to go out to the lake alone. So was she.",
       "cover": "c4"
     }
   ]
