@@ -1,5 +1,5 @@
 {
-  "version": 99,
+  "version": 100,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -55852,6 +55852,386 @@
       ],
       "blurb": "Chained up as a vampire's dinner, Sunshine instead finds that he needs her help to survive daylight.",
       "aside": "You were warned not to go out to the lake alone. So was she.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19324556w",
+      "title": "Star Wars - Thrawn",
+      "author": "Timothy Zahn",
+      "isbn": "9781780894843",
+      "pageCount": 496,
+      "popularity": 275,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "uneasy alliance",
+          "accent": "rose"
+        },
+        {
+          "text": "master strategist",
+          "accent": "gold"
+        },
+        {
+          "text": "imperial politics",
+          "accent": "sage"
+        },
+        {
+          "text": "496 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "The Emperor sends rivals Thrawn and Darth Vader to investigate a threat at the edge of known space.",
+      "aside": "Imagine a work trip with Vader. Now imagine being the one who's better at planning.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol21212127w",
+      "title": "Star Wars - Thrawn Ascendancy - Chaos Rising",
+      "author": "Timothy Zahn",
+      "isbn": "9781529101478",
+      "pageCount": 408,
+      "popularity": 50,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "origin story",
+          "accent": "rose"
+        },
+        {
+          "text": "military mystery",
+          "accent": "gold"
+        },
+        {
+          "text": "first command",
+          "accent": "sage"
+        },
+        {
+          "text": "408 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young officer named Thrawn hunts the unseen attackers who shattered the peace of the Chiss Ascendancy.",
+      "aside": "You like watching the clever one notice everything. He will not disappoint you.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol17801248w",
+      "title": "Walkaway",
+      "author": "Cory Doctorow",
+      "isbn": "9781786693044",
+      "pageCount": 496,
+      "popularity": 59,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "opting out",
+          "accent": "rose"
+        },
+        {
+          "text": "class war",
+          "accent": "gold"
+        },
+        {
+          "text": "cheating death",
+          "accent": "sage"
+        },
+        {
+          "text": "496 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Dropouts abandon a broken society to build their own, then discover how to beat death, and the rich object.",
+      "aside": "For everyone who has drafted a resignation letter and pictured walking a very long way.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19731954w",
+      "title": "Markswoman",
+      "author": "Rati Mehrotra",
+      "isbn": "9780062564542",
+      "pageCount": 368,
+      "popularity": 6,
+      "genres": [
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "assassin sisterhood",
+          "accent": "rose"
+        },
+        {
+          "text": "telepathic blades",
+          "accent": "gold"
+        },
+        {
+          "text": "on the run",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "When her mentor dies suspiciously, a young assassin flees into the desert to prove it was murder.",
+      "aside": "The knife reads minds. You'd only have to ask it what she's planning.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19921476w",
+      "title": "Fall; or, Dodge in Hell",
+      "author": "Neal Stephenson",
+      "isbn": "9780062458728",
+      "pageCount": 896,
+      "popularity": 56,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "digital afterlife",
+          "accent": "rose"
+        },
+        {
+          "text": "uploaded minds",
+          "accent": "gold"
+        },
+        {
+          "text": "epic scope",
+          "accent": "sage"
+        },
+        {
+          "text": "896 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A tech billionaire's scanned brain is switched back on, founding a digital afterlife that is no paradise.",
+      "aside": "Nearly nine hundred pages about eternity. You were warned by the premise.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20748912w",
+      "title": "Every Sky a Grave",
+      "author": "Jay Posey",
+      "isbn": "9780008327149",
+      "pageCount": 384,
+      "popularity": 2,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "language as power",
+          "accent": "rose"
+        },
+        {
+          "text": "crisis of faith",
+          "accent": "gold"
+        },
+        {
+          "text": "planet killer",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An agent who ends worlds with words begins to doubt the authorities who send her.",
+      "aside": "You've ruined things with the right words before. She does it professionally.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19734824w",
+      "title": "Semiosis",
+      "author": "Sue Burke",
+      "isbn": "9780765391353",
+      "pageCount": 333,
+      "popularity": 36,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "sentient plants",
+          "accent": "rose"
+        },
+        {
+          "text": "colony survival",
+          "accent": "gold"
+        },
+        {
+          "text": "first contact",
+          "accent": "sage"
+        },
+        {
+          "text": "333 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Colonists seeking a perfect home must learn to communicate with a planet's sentient life or remain its tools.",
+      "aside": "Go on, keep talking to your houseplants. This one has opinions back.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20025179w",
+      "title": "Arkwright",
+      "author": "Allen M. Steele",
+      "isbn": "9780765382153",
+      "pageCount": 344,
+      "popularity": 10,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "generational saga",
+          "accent": "rose"
+        },
+        {
+          "text": "starflight dream",
+          "accent": "gold"
+        },
+        {
+          "text": "family legacy",
+          "accent": "sage"
+        },
+        {
+          "text": "344 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A reclusive science fiction author leaves a foundation that binds generations of his family to reaching another world.",
+      "aside": "Your family argues about the will. Theirs has to launch a starship.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19747899w",
+      "title": "Before Mars",
+      "author": "Emma Newman",
+      "isbn": "9780399587320",
+      "pageCount": 340,
+      "popularity": 2,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "mars base",
+          "accent": "rose"
+        },
+        {
+          "text": "unreliable memory",
+          "accent": "gold"
+        },
+        {
+          "text": "corporate conspiracy",
+          "accent": "sage"
+        },
+        {
+          "text": "340 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A geologist on Mars finds a warning in her own handwriting that she cannot remember writing.",
+      "aside": "You check the stove twice. She has bigger reasons to doubt herself.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20853567w",
+      "title": "The Wrong Stars",
+      "author": "Tim Pratt",
+      "isbn": "9780857667090",
+      "pageCount": 398,
+      "popularity": 13,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "salvage crew",
+          "accent": "rose"
+        },
+        {
+          "text": "ancient explorer",
+          "accent": "gold"
+        },
+        {
+          "text": "alien secrets",
+          "accent": "sage"
+        },
+        {
+          "text": "398 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A salvage crew finds a space explorer carrying alien knowledge that upends what humanity thinks it knows.",
+      "aside": "You never could resist opening the mystery box. Neither could they.",
       "cover": "c4"
     }
   ]
