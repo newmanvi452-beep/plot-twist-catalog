@@ -1,5 +1,5 @@
 {
-  "version": 100,
+  "version": 101,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -56233,6 +56233,420 @@
       "blurb": "A salvage crew finds a space explorer carrying alien knowledge that upends what humanity thinks it knows.",
       "aside": "You never could resist opening the mystery box. Neither could they.",
       "cover": "c4"
+    },
+    {
+      "id": "ol19353457w",
+      "title": "The Golden House",
+      "author": "Salman Rushdie",
+      "isbn": "9780735273573",
+      "pageCount": 382,
+      "popularity": 14,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "family secrets",
+          "accent": "rose"
+        },
+        {
+          "text": "gilded outsiders",
+          "accent": "gold"
+        },
+        {
+          "text": "political satire",
+          "accent": "sage"
+        },
+        {
+          "text": "382 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A young filmmaker worms his way into a mysterious billionaire's Greenwich Village household and its many secrets.",
+      "aside": "You love a rich family with something to hide, and this one has an entire mansion of it.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20521130w",
+      "title": "The Girls at 17 Swann Street",
+      "author": "Yara Zgheib",
+      "isbn": "9781250202444",
+      "pageCount": 384,
+      "popularity": 9,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "eating disorder recovery",
+          "accent": "rose"
+        },
+        {
+          "text": "found sisterhood",
+          "accent": "gold"
+        },
+        {
+          "text": "dancer",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A dancer battling anorexia enters a treatment house and fights to reclaim her life alongside the women there.",
+      "aside": "Bring tissues and a friend to text; these women will not let you read them from a safe distance.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol27417032w",
+      "title": "Ghost Music",
+      "author": "An Yu",
+      "isbn": "9780802159625",
+      "pageCount": 236,
+      "popularity": 9,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "surreal mystery",
+          "accent": "rose"
+        },
+        {
+          "text": "vanished pianist",
+          "accent": "gold"
+        },
+        {
+          "text": "mothers-in-law",
+          "accent": "sage"
+        },
+        {
+          "text": "236 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A former pianist, stuck in a strained marriage, follows mysterious mushroom parcels to a long-vanished musician.",
+      "aside": "If you wanted your family drama with a side of uncanny fungi, we have been expecting you.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20153315w",
+      "title": "The Woman Inside",
+      "author": "E. G. Scott",
+      "isbn": "9781524745349",
+      "pageCount": 336,
+      "popularity": 2,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "marriage implodes",
+          "accent": "rose"
+        },
+        {
+          "text": "affair",
+          "accent": "gold"
+        },
+        {
+          "text": "revenge plot",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A husband and wife, each hiding dangerous things, scheme against one another as their marriage comes apart.",
+      "aside": "You say you only want to know how it ends; you will be picking a side by chapter three.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20882024w",
+      "title": "Sister Dear",
+      "author": "Hannah Mary McKinnon",
+      "isbn": "9780778309550",
+      "pageCount": 368,
+      "popularity": 2,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "secret half-sister",
+          "accent": "rose"
+        },
+        {
+          "text": "envy",
+          "accent": "gold"
+        },
+        {
+          "text": "revenge",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After learning her beloved dad wasn't her father, Eleanor sets out to take her half-sister's perfect life.",
+      "aside": "Go on, side with the quiet one. Nobody has to know.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20656292w",
+      "title": "Eden mine",
+      "author": "S.M. Hulse",
+      "isbn": "9780374146474",
+      "pageCount": 259,
+      "popularity": 2,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "sibling loyalty",
+          "accent": "rose"
+        },
+        {
+          "text": "small-town bombing",
+          "accent": "gold"
+        },
+        {
+          "text": "modern west",
+          "accent": "sage"
+        },
+        {
+          "text": "259 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "When her brother is suspected of a courthouse bombing, Jo must choose between loyalty and justice.",
+      "aside": "You think you know which you'd choose. Jo would like a word.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20742348w",
+      "title": "Little White Lies",
+      "author": "Philippa East",
+      "isbn": "9780008365394",
+      "pageCount": 352,
+      "popularity": 7,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "missing child returns",
+          "accent": "rose"
+        },
+        {
+          "text": "mother and daughter",
+          "accent": "gold"
+        },
+        {
+          "text": "buried memories",
+          "accent": "sage"
+        },
+        {
+          "text": "352 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Seven years after her daughter vanished, Anne gets her back and starts wondering what the girl remembers.",
+      "aside": "The happy ending arrives early here, which should worry you enormously.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19747970w",
+      "title": "All your perfects",
+      "author": "Colleen Hoover",
+      "isbn": "9781501171604",
+      "pageCount": 320,
+      "popularity": 1520,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "marriage in trouble",
+          "accent": "rose"
+        },
+        {
+          "text": "then and now",
+          "accent": "gold"
+        },
+        {
+          "text": "old promise",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Quinn and Graham's perfect beginning has frayed into a painful marriage, and one forgotten promise might save it.",
+      "aside": "You came for the swoon; stay for the part where love has to survive a Tuesday.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol21685700w",
+      "title": "Girl A",
+      "author": "Abigail Dean",
+      "isbn": "9780593295847",
+      "pageCount": 355,
+      "popularity": 10,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "childhood survivor",
+          "accent": "rose"
+        },
+        {
+          "text": "siblings",
+          "accent": "gold"
+        },
+        {
+          "text": "dark family past",
+          "accent": "sage"
+        },
+        {
+          "text": "355 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Lex escaped her parents' house of horrors as a girl; her mother's death drags her back to it.",
+      "aside": "Not a cosy one, and you knew that the moment you picked it up.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19667495w",
+      "title": "Today will be different",
+      "author": "Maria Semple",
+      "isbn": "9780316467063",
+      "pageCount": 259,
+      "popularity": 11,
+      "genres": [
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "one chaotic day",
+          "accent": "rose"
+        },
+        {
+          "text": "family secret",
+          "accent": "gold"
+        },
+        {
+          "text": "comic reinvention",
+          "accent": "sage"
+        },
+        {
+          "text": "259 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Eleanor vows to be her best self today, then her son, her husband and her past intervene.",
+      "aside": "Your to-do list is about to feel wonderfully achievable by comparison.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19351427w",
+      "title": "The past",
+      "author": "Tessa Hadley",
+      "isbn": "9780345816115",
+      "pageCount": 361,
+      "popularity": 8,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "summer house",
+          "accent": "rose"
+        },
+        {
+          "text": "siblings",
+          "accent": "gold"
+        },
+        {
+          "text": "family tensions",
+          "accent": "sage"
+        },
+        {
+          "text": "361 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Four siblings spend three hot weeks in their grandparents' old house, where old tensions and new desires surface.",
+      "aside": "Nothing says holiday like realising you still can't stand your brother's new wife.",
+      "cover": "c1"
     }
   ]
 }
