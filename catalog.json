@@ -1,5 +1,5 @@
 {
-  "version": 101,
+  "version": 102,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -56647,6 +56647,347 @@
       "blurb": "Four siblings spend three hot weeks in their grandparents' old house, where old tensions and new desires surface.",
       "aside": "Nothing says holiday like realising you still can't stand your brother's new wife.",
       "cover": "c1"
+    },
+    {
+      "id": "ol20664315w",
+      "title": "The Flatshare",
+      "author": "Beth O'Leary",
+      "isbn": "9781250295651",
+      "pageCount": 342,
+      "popularity": 168,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "flatmates",
+          "accent": "rose"
+        },
+        {
+          "text": "love notes",
+          "accent": "gold"
+        },
+        {
+          "text": "slow burn",
+          "accent": "sage"
+        },
+        {
+          "text": "342 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two strangers share one flat in shifts, and fall for each other through the notes they leave.",
+      "aside": "You have definitely read more into a sticky note than this.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19670214w",
+      "title": "The wedding date",
+      "author": "Jasmine Guillory",
+      "isbn": "9781683247418",
+      "pageCount": 352,
+      "popularity": 138,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "fake date",
+          "accent": "rose"
+        },
+        {
+          "text": "stuck in a lift",
+          "accent": "gold"
+        },
+        {
+          "text": "long distance",
+          "accent": "sage"
+        },
+        {
+          "text": "352 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A stalled lift turns a stranger into a fake wedding date, then into a long-distance problem.",
+      "aside": "You've checked flight prices for less promising people.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20783236w",
+      "title": "Waiting for Tom Hanks",
+      "author": "Kerry Winfrey",
+      "isbn": "9781643582993",
+      "pageCount": 311,
+      "popularity": 4,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "rom-com superfan",
+          "accent": "rose"
+        },
+        {
+          "text": "movie set",
+          "accent": "gold"
+        },
+        {
+          "text": "meet annoying",
+          "accent": "sage"
+        },
+        {
+          "text": "311 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A rom-com devotee lands a film-set job and keeps having movie moments with the wrong leading man.",
+      "aside": "For anyone who has ever held a real man to Nora Ephron standards.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol17925311w",
+      "title": "Now that you mention it",
+      "author": "Kristan Higgins",
+      "isbn": "9781335012814",
+      "pageCount": 392,
+      "popularity": 4,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "back home",
+          "accent": "rose"
+        },
+        {
+          "text": "island town",
+          "accent": "gold"
+        },
+        {
+          "text": "second chances",
+          "accent": "sage"
+        },
+        {
+          "text": "392 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After a brutal breakup and an accident, a Boston doctor retreats to the Maine island that never missed her.",
+      "aside": "Going home is a great idea, said nobody who has actually done it.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol29189552w",
+      "title": "Silent Vows",
+      "author": "Jill Ramsower",
+      "isbn": "9781957398303",
+      "pageCount": 348,
+      "popularity": 584,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "arranged marriage",
+          "accent": "rose"
+        },
+        {
+          "text": "mafia romance",
+          "accent": "gold"
+        },
+        {
+          "text": "silent heroine",
+          "accent": "sage"
+        },
+        {
+          "text": "348 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Promised to an Irish crime family, a woman who stopped speaking must decide whether to trust her husband.",
+      "aside": "You say you want a red flag who listens. Here's your test.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol27640264w",
+      "title": "Praise",
+      "author": "Sara Cate",
+      "isbn": "9781728282138",
+      "pageCount": 336,
+      "popularity": 277,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "age gap",
+          "accent": "rose"
+        },
+        {
+          "text": "boss romance",
+          "accent": "gold"
+        },
+        {
+          "text": "forbidden",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A heartbroken woman takes a job with a club owner who happens to be her ex's father.",
+      "aside": "Maybe don't read the chapter titles aloud on the train.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol27838518w",
+      "title": "From Blood and Ash",
+      "author": "Jennifer L. Armentrout",
+      "isbn": "9781952457760",
+      "pageCount": 493,
+      "popularity": 582,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "cliffhangers for sequels"
+      ],
+      "tags": [
+        {
+          "text": "forbidden guard",
+          "accent": "rose"
+        },
+        {
+          "text": "chosen maiden",
+          "accent": "gold"
+        },
+        {
+          "text": "dark secrets",
+          "accent": "sage"
+        },
+        {
+          "text": "493 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A maiden forbidden to be touched falls for her new guard while her kingdom's lies unravel.",
+      "aside": "You'll say one more chapter, and you'll be lying.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19717938w",
+      "title": "Disorderly conduct",
+      "author": "Tessa Bailey",
+      "isbn": "9780062467089",
+      "pageCount": 370,
+      "popularity": 2,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Spicy",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "no strings",
+          "accent": "rose"
+        },
+        {
+          "text": "police cadet",
+          "accent": "gold"
+        },
+        {
+          "text": "catching feelings",
+          "accent": "sage"
+        },
+        {
+          "text": "370 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A police cadet agrees to keep things casual, then falls apart when she ends it.",
+      "aside": "\"Nothing serious\" has never once gone according to plan, and you know it.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20035216w",
+      "title": "Vow of celibacy",
+      "author": "Erin Judge",
+      "isbn": "9781942600725",
+      "pageCount": 297,
+      "popularity": 10,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "vow of celibacy",
+          "accent": "rose"
+        },
+        {
+          "text": "bisexual heroine",
+          "accent": "gold"
+        },
+        {
+          "text": "self-discovery",
+          "accent": "sage"
+        },
+        {
+          "text": "297 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After a string of conquests, Natalie swears off sex to work out why none of it stuck.",
+      "aside": "A witnessed, signed vow. You'd have wanted a loophole.",
+      "cover": "c4"
     }
   ]
 }
