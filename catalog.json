@@ -1,5 +1,5 @@
 {
-  "version": 102,
+  "version": 103,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -56988,6 +56988,384 @@
       "blurb": "After a string of conquests, Natalie swears off sex to work out why none of it stuck.",
       "aside": "A witnessed, signed vow. You'd have wanted a loophole.",
       "cover": "c4"
+    },
+    {
+      "id": "ol3171069w",
+      "title": "The Haunting of Hill House",
+      "author": "Shirley Jackson",
+      "isbn": "9781445836348",
+      "pageCount": 283,
+      "popularity": 969,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "paranormal study",
+          "accent": "gold"
+        },
+        {
+          "text": "unraveling mind",
+          "accent": "sage"
+        },
+        {
+          "text": "283 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Four strangers investigate notorious Hill House, and the house begins deciding which one to keep.",
+      "aside": "The house picks a favourite. You do not want to be anyone's favourite here.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol11374647w",
+      "title": "The Elementals",
+      "author": "Michael McDowell",
+      "isbn": "9780380783601",
+      "pageCount": 302,
+      "popularity": 49,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "southern gothic",
+          "accent": "rose"
+        },
+        {
+          "text": "haunted summer house",
+          "accent": "gold"
+        },
+        {
+          "text": "family secrets",
+          "accent": "sage"
+        },
+        {
+          "text": "302 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two Alabama families summer beside a third house filling with sand and something far worse.",
+      "aside": "A beach holiday where the sand is the least of it. Pack accordingly.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19742707w",
+      "title": "The Cabin at the End of the World",
+      "author": "Paul Tremblay",
+      "isbn": "9780062912237",
+      "pageCount": 336,
+      "popularity": 101,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "home invasion",
+          "accent": "rose"
+        },
+        {
+          "text": "remote cabin",
+          "accent": "gold"
+        },
+        {
+          "text": "impossible choice",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A family's lakeside holiday breaks apart when a very large, very friendly stranger walks up the drive.",
+      "aside": "He's polite, he's apologetic, and you should absolutely not open that door.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol42458393w",
+      "title": "The Buffalo Hunter Hunter",
+      "author": "Stephen Graham Jones",
+      "isbn": "9781835414309",
+      "pageCount": 448,
+      "popularity": 36,
+      "genres": [
+        "Horror",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "vampire confession",
+          "accent": "rose"
+        },
+        {
+          "text": "American West",
+          "accent": "gold"
+        },
+        {
+          "text": "revenge",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Blackfeet vampire confesses his long, bloody history to a Lutheran pastor in 1912 Montana.",
+      "aside": "Confession is good for the soul. Hearing this one is not.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol27742721w",
+      "title": "A House With Good Bones",
+      "author": "T. Kingfisher",
+      "isbn": "9781803363363",
+      "pageCount": 320,
+      "popularity": 31,
+      "genres": [
+        "Horror",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "southern gothic",
+          "accent": "rose"
+        },
+        {
+          "text": "family secrets",
+          "accent": "gold"
+        },
+        {
+          "text": "ominous vultures",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Sam visits her newly jumpy mother and finds vultures circling a house full of buried family history.",
+      "aside": "Mum repainted everything and won't say why. Ask her. Actually, check the roses first.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20013014w",
+      "title": "Brother",
+      "author": "Ania Ahlborn",
+      "isbn": "9781476783734",
+      "pageCount": 322,
+      "popularity": 110,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "murderous family",
+          "accent": "rose"
+        },
+        {
+          "text": "Appalachian isolation",
+          "accent": "gold"
+        },
+        {
+          "text": "longing to escape",
+          "accent": "sage"
+        },
+        {
+          "text": "322 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Michael dreams of leaving his murderous Appalachian family, then meets a girl at a record shop.",
+      "aside": "You think your family makes dating awkward. Sit down.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol25957924w",
+      "title": "Mary",
+      "author": "Nat Cassidy",
+      "isbn": "9781250265234",
+      "pageCount": 416,
+      "popularity": 25,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "midlife awakening",
+          "accent": "rose"
+        },
+        {
+          "text": "ghostly visions",
+          "accent": "gold"
+        },
+        {
+          "text": "serial killer echoes",
+          "accent": "sage"
+        },
+        {
+          "text": "416 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An overlooked middle-aged woman returns home, where gruesome visions tie her to an infamous serial killer.",
+      "aside": "Everyone said the hot flashes were normal. Everyone was not looking in her mirror.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol37623101w",
+      "title": "Incidents Around the House",
+      "author": "Josh Malerman",
+      "isbn": "9780593723128",
+      "pageCount": 367,
+      "popularity": 62,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "child narrator",
+          "accent": "rose"
+        },
+        {
+          "text": "malevolent entity",
+          "accent": "gold"
+        },
+        {
+          "text": "marriage cracking",
+          "accent": "sage"
+        },
+        {
+          "text": "367 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Eight-year-old Bela's family frays as the entity she calls Other Mommy demands to be let in.",
+      "aside": "The answer is no. Keep saying no, and maybe leave a light on.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol42402547w",
+      "title": "Victorian Psycho",
+      "author": "Virginia Feito",
+      "isbn": "9780008739614",
+      "pageCount": 206,
+      "popularity": 18,
+      "genres": [
+        "Horror",
+        "Historical Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "murderous governess",
+          "accent": "rose"
+        },
+        {
+          "text": "gothic satire",
+          "accent": "gold"
+        },
+        {
+          "text": "dark comedy",
+          "accent": "sage"
+        },
+        {
+          "text": "206 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A new Victorian governess struggles to suppress her violent urges around a thoroughly awful family.",
+      "aside": "Check her references. All of them. In person, if any are still alive.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol28445046w",
+      "title": "Lone Women",
+      "author": "Victor D. LaValle",
+      "isbn": "9780525512080",
+      "pageCount": 275,
+      "popularity": 20,
+      "genres": [
+        "Horror",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "frontier homesteaders",
+          "accent": "rose"
+        },
+        {
+          "text": "locked trunk",
+          "accent": "gold"
+        },
+        {
+          "text": "buried secret",
+          "accent": "sage"
+        },
+        {
+          "text": "275 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Adelaide flees to homestead in 1915 Montana, dragging a locked trunk that makes people disappear.",
+      "aside": "She travels with one piece of luggage. Please don't offer to help with it.",
+      "cover": "c5"
     }
   ]
 }
