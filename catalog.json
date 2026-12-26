@@ -1,5 +1,5 @@
 {
-  "version": 104,
+  "version": 105,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -57708,6 +57708,343 @@
       ],
       "blurb": "A thief steals a prison ship and turns its sleeping criminals into her own mercenary army.",
       "aside": "Her recruitment policy involves explosive collars. Retention is reportedly excellent.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol24593432w",
+      "title": "Dungeon Crawler Carl",
+      "author": "Matt Dinniman",
+      "isbn": "9780593820254",
+      "pageCount": 466,
+      "popularity": 431,
+      "genres": [
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "talking animals"
+      ],
+      "tags": [
+        {
+          "text": "deadly game show",
+          "accent": "rose"
+        },
+        {
+          "text": "apocalypse",
+          "accent": "gold"
+        },
+        {
+          "text": "litrpg",
+          "accent": "sage"
+        },
+        {
+          "text": "466 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Earth collapses into a televised alien dungeon, and Carl must survive it with his ex-girlfriend's cat.",
+      "aside": "Ratings matter more than muscle down there. Practise looking charming while killing goblins.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol3261155w",
+      "title": "Outlander",
+      "author": "Diana Gabaldon",
+      "isbn": "9781446494301",
+      "pageCount": 764,
+      "popularity": 1366,
+      "genres": [
+        "Historical Fiction",
+        "Romance",
+        "Fantasy"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "time travel",
+          "accent": "rose"
+        },
+        {
+          "text": "scottish highlands",
+          "accent": "gold"
+        },
+        {
+          "text": "forced marriage",
+          "accent": "sage"
+        },
+        {
+          "text": "764 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A wartime nurse steps through a standing stone into 1743 Scotland and finds danger, intrigue and Jamie Fraser.",
+      "aside": "She already has a husband two centuries away. You are going to take sides.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol78359w",
+      "title": "A Tree Grows in Brooklyn",
+      "author": "Betty Smith",
+      "isbn": "9780061652769",
+      "pageCount": 443,
+      "popularity": 394,
+      "genres": [
+        "Historical Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "coming of age",
+          "accent": "rose"
+        },
+        {
+          "text": "family saga",
+          "accent": "gold"
+        },
+        {
+          "text": "tenement life",
+          "accent": "sage"
+        },
+        {
+          "text": "443 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Young, idealistic Francie Nolan grows up poor in turn-of-the-century Williamsburg, among family who love and frustrate her.",
+      "aside": "You will finish it wanting to call a relative and apologise for something.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol81628w",
+      "title": "The Gunslinger",
+      "author": "Stephen King",
+      "isbn": "9780340896211",
+      "pageCount": 255,
+      "popularity": 1482,
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "lone gunslinger",
+          "accent": "rose"
+        },
+        {
+          "text": "dark quest",
+          "accent": "gold"
+        },
+        {
+          "text": "weird west",
+          "accent": "sage"
+        },
+        {
+          "text": "255 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "The last gunslinger pursues the man in black across a vast desert where western, fantasy and horror meet.",
+      "aside": "It is the short one that starts the long habit. Do not say nobody warned you.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol42410470w",
+      "title": "We All Live Here",
+      "author": "Jojo Moyes",
+      "isbn": "9781984879325",
+      "pageCount": 448,
+      "popularity": 14,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "family chaos",
+          "accent": "rose"
+        },
+        {
+          "text": "estranged father",
+          "accent": "gold"
+        },
+        {
+          "text": "starting over",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Lila's marriage, career and house are falling apart when her long-absent father turns up on the doorstep.",
+      "aside": "Your own household will look remarkably calm afterwards. That alone is worth the price.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol42393490w",
+      "title": "Three Days in June",
+      "author": "Anne Tyler",
+      "isbn": "9780593803486",
+      "pageCount": 176,
+      "popularity": 14,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "wedding weekend",
+          "accent": "rose"
+        },
+        {
+          "text": "exes",
+          "accent": "gold"
+        },
+        {
+          "text": "later-life romance",
+          "accent": "sage"
+        },
+        {
+          "text": "176 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "On the eve of their daughter's wedding, Gail's ex-husband arrives with a cat and nowhere to stay.",
+      "aside": "Short enough to finish before the reception, and wiser than most of the speeches.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19359208w",
+      "title": "The Other Us",
+      "author": "Fiona Harper",
+      "isbn": "9780008278632",
+      "pageCount": 475,
+      "popularity": 1,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "second chances",
+          "accent": "rose"
+        },
+        {
+          "text": "time slip",
+          "accent": "gold"
+        },
+        {
+          "text": "the one that got away",
+          "accent": "sage"
+        },
+        {
+          "text": "475 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Stuck in a stale marriage, Maggie wakes up twenty-one again and gets to choose the other man.",
+      "aside": "Go on, wonder about that old flame. This way nobody has to find out.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20828522w",
+      "title": "A Cottage in the Country",
+      "author": "Linn B. Halton",
+      "isbn": "9780008146924",
+      "pageCount": 267,
+      "popularity": 2,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "fresh start",
+          "accent": "rose"
+        },
+        {
+          "text": "forced proximity",
+          "accent": "gold"
+        },
+        {
+          "text": "grumpy builder",
+          "accent": "sage"
+        },
+        {
+          "text": "267 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After her husband's affair, Maddie flees to a rundown cottage and gets flooded in with an abrupt ex-soldier.",
+      "aside": "Never trust a listing that says rustic charm. Do trust a man who can rewire a kitchen.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol42393605w",
+      "title": "Something Cheeky",
+      "author": "Thien-Kim Lam",
+      "isbn": "9780063237339",
+      "pageCount": 336,
+      "popularity": 1,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "friends to lovers",
+          "accent": "rose"
+        },
+        {
+          "text": "second chance",
+          "accent": "gold"
+        },
+        {
+          "text": "theatre",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A lingerie designer reunites with her college best friend to stage their musical, and sparks follow.",
+      "aside": "He has been pining since freshman year. Someone please give that man a cue.",
       "cover": "c4"
     }
   ]
