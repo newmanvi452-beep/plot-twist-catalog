@@ -1,5 +1,5 @@
 {
-  "version": 103,
+  "version": 104,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -57366,6 +57366,349 @@
       "blurb": "Adelaide flees to homestead in 1915 Montana, dragging a locked trunk that makes people disappear.",
       "aside": "She travels with one piece of luggage. Please don't offer to help with it.",
       "cover": "c5"
+    },
+    {
+      "id": "ol20051000w",
+      "title": "Change agent",
+      "author": "Daniel Suarez",
+      "isbn": "9781101984673",
+      "pageCount": 416,
+      "popularity": 34,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "genetic crime",
+          "accent": "rose"
+        },
+        {
+          "text": "stolen identity",
+          "accent": "gold"
+        },
+        {
+          "text": "on the run",
+          "accent": "sage"
+        },
+        {
+          "text": "416 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An Interpol agent hunting illegal gene editors wakes up transformed into his own most wanted suspect.",
+      "aside": "You think your passport photo is bad. He woke up with someone else's whole face.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20028052w",
+      "title": "Company Town",
+      "author": "Madeline Ashby",
+      "isbn": "9780765398871",
+      "pageCount": 287,
+      "popularity": 6,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "oil rig city",
+          "accent": "rose"
+        },
+        {
+          "text": "bodyguard",
+          "accent": "gold"
+        },
+        {
+          "text": "serial killer",
+          "accent": "sage"
+        },
+        {
+          "text": "287 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "On a family-owned oil rig city, an unenhanced bodyguard guards an heir while a killer closes in.",
+      "aside": "Everyone else bought upgrades. She just learned to hit very hard, which also works.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20088449w",
+      "title": "The Perfect Wife",
+      "author": "J. P. Delaney",
+      "isbn": "9781786488558",
+      "pageCount": 412,
+      "popularity": 13,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "second person",
+        "present tense",
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "android wife",
+          "accent": "rose"
+        },
+        {
+          "text": "tech billionaire",
+          "accent": "gold"
+        },
+        {
+          "text": "missing memories",
+          "accent": "sage"
+        },
+        {
+          "text": "412 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A woman wakes to learn her tech-founder husband has brought her back, then starts doubting his story.",
+      "aside": "He says you were the perfect wife. Notice who's supplying all the adjectives.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19995857w",
+      "title": "The Mechanical",
+      "author": "Ian Tregillis",
+      "isbn": "9780356502328",
+      "pageCount": 471,
+      "popularity": 15,
+      "genres": [
+        "Science Fiction",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "mechanical servants",
+          "accent": "rose"
+        },
+        {
+          "text": "alternate history",
+          "accent": "gold"
+        },
+        {
+          "text": "bid for freedom",
+          "accent": "sage"
+        },
+        {
+          "text": "471 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In a world ruled by Dutch clockwork armies, one mechanical servant makes a dangerous break for freedom.",
+      "aside": "Somebody built the perfect obedient machine. You can guess how long that stays comfortable.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19721974w",
+      "title": "Retrograde",
+      "author": "Peter Cawdron",
+      "isbn": "9781543602678",
+      "pageCount": 256,
+      "popularity": 3,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "mars colony",
+          "accent": "rose"
+        },
+        {
+          "text": "disaster on earth",
+          "accent": "gold"
+        },
+        {
+          "text": "isolation",
+          "accent": "sage"
+        },
+        {
+          "text": "256 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A buried Mars colony is ready for every emergency except disaster striking back home on Earth.",
+      "aside": "They planned for everything on Mars. Nobody thought to check on the neighbours.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol21738577w",
+      "title": "Bright and Dangerous Objects",
+      "author": "Anneliese Mackintosh",
+      "isbn": "9781951142100",
+      "pageCount": 121,
+      "popularity": 2,
+      "genres": [
+        "Science Fiction",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "mars mission",
+          "accent": "rose"
+        },
+        {
+          "text": "deep-sea diver",
+          "accent": "gold"
+        },
+        {
+          "text": "secret ambition",
+          "accent": "sage"
+        },
+        {
+          "text": "121 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A deep-sea diver shortlisted for a one-way Mars mission hasn't yet told her partner, who wants a baby.",
+      "aside": "Telling him should be easy. It's only a permanent move to another planet.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol18819051w",
+      "title": "Invasive",
+      "author": "Chuck Wendig",
+      "isbn": "9780062351579",
+      "pageCount": 161,
+      "popularity": 7,
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "killer ants",
+          "accent": "rose"
+        },
+        {
+          "text": "remote island",
+          "accent": "gold"
+        },
+        {
+          "text": "FBI futurist",
+          "accent": "sage"
+        },
+        {
+          "text": "161 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An FBI futurist traces a body skinned by engineered ants to a billionaire's remote island lab.",
+      "aside": "A billionaire, a private island and modified ants. Pack repellent, then don't go.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20050163w",
+      "title": "Roboteer",
+      "author": "Alex Lamb",
+      "isbn": "9781473206090",
+      "pageCount": 439,
+      "popularity": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "space war",
+          "accent": "rose"
+        },
+        {
+          "text": "star colonies",
+          "accent": "gold"
+        },
+        {
+          "text": "hard sci-fi",
+          "accent": "sage"
+        },
+        {
+          "text": "439 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Humanity's colonisation of the stars has gone badly, while civilisation on Earth has collapsed under terrorism.",
+      "aside": "For readers who like their space travel difficult and their optimism strictly rationed.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19731184w",
+      "title": "The bastard legion",
+      "author": "Gavin G. Smith",
+      "isbn": "9781473217256",
+      "pageCount": 322,
+      "popularity": 0,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "prison ship",
+          "accent": "rose"
+        },
+        {
+          "text": "hacker heroine",
+          "accent": "gold"
+        },
+        {
+          "text": "conscript army",
+          "accent": "sage"
+        },
+        {
+          "text": "322 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A thief steals a prison ship and turns its sleeping criminals into her own mercenary army.",
+      "aside": "Her recruitment policy involves explosive collars. Retention is reportedly excellent.",
+      "cover": "c4"
     }
   ]
 }
