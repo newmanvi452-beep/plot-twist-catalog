@@ -1,5 +1,5 @@
 {
-  "version": 106,
+  "version": 107,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -58317,6 +58317,265 @@
       "blurb": "A single mom tries to thaw the grieving widower next door, with help from his late wife's ghost.",
       "aside": "His late wife has resorted to haunting him, which is apparently what it takes to get a man decorating.",
       "cover": "c5"
+    },
+    {
+      "id": "ol19763349w",
+      "title": "The siren and the specter",
+      "author": "Jonathan Janz",
+      "isbn": "9781787580053",
+      "pageCount": 292,
+      "popularity": 2,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "professional skeptic",
+          "accent": "gold"
+        },
+        {
+          "text": "ghost from the past",
+          "accent": "sage"
+        },
+        {
+          "text": "292 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A celebrated skeptic spends a month in Virginia's most haunted house and confronts a ghost of his own.",
+      "aside": "He plans to debunk the place for a bestseller, exactly the sort of confidence a haunted house enjoys.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol28710765w",
+      "title": "Anybody Home?",
+      "author": "Michael Seidlinger",
+      "isbn": "9781955904773",
+      "pageCount": 258,
+      "popularity": 1,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "home invasion",
+          "accent": "rose"
+        },
+        {
+          "text": "villain narrator",
+          "accent": "gold"
+        },
+        {
+          "text": "suburban dread",
+          "accent": "sage"
+        },
+        {
+          "text": "258 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A seasoned home invader coaches newcomers through the craft, from casing a quiet house to getting inside.",
+      "aside": "A how-to guide from the last person you want writing one, and it will send you to check the locks.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol25307297w",
+      "title": "Blood Like Garnets",
+      "author": "Leigh Harlen",
+      "isbn": "9781952203749",
+      "pageCount": 160,
+      "popularity": 1,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "illustrated horror",
+          "accent": "gold"
+        },
+        {
+          "text": "monstrous love",
+          "accent": "sage"
+        },
+        {
+          "text": "160 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Eight illustrated horror stories in which love turns to obsession and the line between monster and human blurs.",
+      "aside": "Any collection that can find fresh ways to ruin karaoke night has clearly been putting in the work.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20000799w",
+      "title": "Gutshot",
+      "author": "Amelia Gray",
+      "isbn": "9780374175443",
+      "pageCount": 209,
+      "popularity": 9,
+      "genres": [
+        "Literary Fiction",
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "grotesque humour",
+          "accent": "gold"
+        },
+        {
+          "text": "surreal",
+          "accent": "sage"
+        },
+        {
+          "text": "209 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Grotesque, funny short stories about isolation and coupling, featuring a ductwork creeper and a town-splitting reptile.",
+      "aside": "It goes poking around in places stories are not supposed to go, and seems to be having a wonderful time.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20171731w",
+      "title": "City of Ash and Red",
+      "author": "Hye-young Pyun",
+      "isbn": "9781628727814",
+      "pageCount": 256,
+      "popularity": 8,
+      "genres": [
+        "Literary Fiction",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "plague city",
+          "accent": "rose"
+        },
+        {
+          "text": "prime suspect",
+          "accent": "gold"
+        },
+        {
+          "text": "paranoia",
+          "accent": "sage"
+        },
+        {
+          "text": "256 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A rat exterminator stranded in a plague-ridden country learns he is the prime suspect in his ex-wife's murder.",
+      "aside": "A work trip so dire that killing rats for a living turns out to be the easy part.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol21627987w",
+      "title": "Dollmaker",
+      "author": "Nina Allan",
+      "isbn": "9781787472549",
+      "pageCount": 400,
+      "popularity": 2,
+      "genres": [
+        "Literary Fiction",
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "eerie dolls",
+          "accent": "rose"
+        },
+        {
+          "text": "pen pals",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fairytales",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A dollmaker sets out to rescue his secretive pen pal from an institution on Bodmin Moor.",
+      "aside": "Eerie dolls, eldritch fairytales and a personal ad in a collectors' magazine: nothing here could possibly go oddly.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20032800w",
+      "title": "A natural history of hell",
+      "author": "Jeffrey Ford",
+      "isbn": "9781618731180",
+      "pageCount": 279,
+      "popularity": 8,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "dark fantasy",
+          "accent": "gold"
+        },
+        {
+          "text": "country witch",
+          "accent": "sage"
+        },
+        {
+          "text": "279 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Strange stories about the hell of being alive, in which Emily Dickinson takes a carriage ride with Death.",
+      "aside": "This is a book where the neighbours invite you round for their daughter's exorcism, so bring a dish.",
+      "cover": "c3"
     }
   ]
 }
