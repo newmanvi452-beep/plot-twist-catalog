@@ -1,5 +1,5 @@
 {
-  "version": 105,
+  "version": 106,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -58046,6 +58046,277 @@
       "blurb": "A lingerie designer reunites with her college best friend to stage their musical, and sparks follow.",
       "aside": "He has been pining since freshman year. Someone please give that man a cue.",
       "cover": "c4"
+    },
+    {
+      "id": "ol20812914w",
+      "title": "How Not to Die Alone",
+      "author": "Richard Roper",
+      "isbn": "9780525539902",
+      "pageCount": 339,
+      "popularity": 22,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "white lie",
+          "accent": "rose"
+        },
+        {
+          "text": "found friendship",
+          "accent": "gold"
+        },
+        {
+          "text": "lonely hearts",
+          "accent": "sage"
+        },
+        {
+          "text": "339 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A man who invented a wife and children meets a colleague who makes the truth look tempting.",
+      "aside": "He has kept up an imaginary family for years, so you can manage one honest text.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19112292w",
+      "title": "Next Year, For Sure",
+      "author": "Zoey Leigh Peterson",
+      "isbn": "9781501145858",
+      "pageCount": 256,
+      "popularity": 3,
+      "genres": [
+        "Contemporary",
+        "Romance",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "open relationship",
+          "accent": "rose"
+        },
+        {
+          "text": "long-term couple",
+          "accent": "gold"
+        },
+        {
+          "text": "communal living",
+          "accent": "sage"
+        },
+        {
+          "text": "256 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A devoted couple of nine years opens their relationship and finds the experiment has plans of its own.",
+      "aside": "Encouraging your boyfriend to chase the girl from the laundromat is a bold strategy, and you will want to watch.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20003044w",
+      "title": "The Sunlit Night",
+      "author": "Rebecca Dinerstein",
+      "isbn": "9781632861122",
+      "pageCount": 264,
+      "popularity": 3,
+      "genres": [
+        "Literary Fiction",
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "artist colony",
+          "accent": "rose"
+        },
+        {
+          "text": "arctic summer",
+          "accent": "gold"
+        },
+        {
+          "text": "family fallout",
+          "accent": "sage"
+        },
+        {
+          "text": "264 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A painter fleeing a breakup and a young baker burying his father collide above the Arctic Circle.",
+      "aside": "You keep saying you need to get away, and this goes about as far north as away gets.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol46366508w",
+      "title": "Just One Look At You",
+      "author": "Jill Mansell",
+      "isbn": "9781035410033",
+      "pageCount": 304,
+      "popularity": 0,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "Venice holiday",
+          "accent": "rose"
+        },
+        {
+          "text": "old secrets",
+          "accent": "gold"
+        },
+        {
+          "text": "best friends",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Venice holiday with her grandmother turns complicated when love, a charmer and an old letter arrive.",
+      "aside": "Grandma has a secret and the handsome one knows he is handsome, so clear your weekend.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19733134w",
+      "title": "A Wedding at Two Love Lane",
+      "author": "Kieran Kramer",
+      "isbn": "9781250111067",
+      "pageCount": 340,
+      "popularity": 1,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "secret identity",
+          "accent": "rose"
+        },
+        {
+          "text": "matchmaker",
+          "accent": "gold"
+        },
+        {
+          "text": "hidden nobility",
+          "accent": "sage"
+        },
+        {
+          "text": "340 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A baron hiding his identity joins a tech-obsessed matchmaker at a cocktail party contest.",
+      "aside": "She matches people for a living and still has not clocked the aristocrat standing next to her.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20034469w",
+      "title": "A Christmas Bride",
+      "author": "Hope Ramsay",
+      "isbn": "9781432882761",
+      "pageCount": 371,
+      "popularity": 1,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "grumpy widower",
+          "accent": "rose"
+        },
+        {
+          "text": "holiday wedding",
+          "accent": "gold"
+        },
+        {
+          "text": "single dad",
+          "accent": "sage"
+        },
+        {
+          "text": "371 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A wedding planner keeping a promise to her late friend takes on a Christmas-hating innkeeper.",
+      "aside": "He says bah humbug, she brings garlands, and you already know who is losing that argument.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol25906498w",
+      "title": "A Little Christmas Spirit",
+      "author": "Sheila Roberts",
+      "isbn": "9780778312147",
+      "pageCount": 336,
+      "popularity": 2,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "grumpy neighbour",
+          "accent": "rose"
+        },
+        {
+          "text": "holiday cheer",
+          "accent": "gold"
+        },
+        {
+          "text": "friendly ghost",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A single mom tries to thaw the grieving widower next door, with help from his late wife's ghost.",
+      "aside": "His late wife has resorted to haunting him, which is apparently what it takes to get a man decorating.",
+      "cover": "c5"
     }
   ]
 }
