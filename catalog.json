@@ -1,5 +1,5 @@
 {
-  "version": 107,
+  "version": 108,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -58576,6 +58576,348 @@
       "blurb": "Strange stories about the hell of being alive, in which Emily Dickinson takes a carriage ride with Death.",
       "aside": "This is a book where the neighbours invite you round for their daughter's exorcism, so bring a dish.",
       "cover": "c3"
+    },
+    {
+      "id": "ol17933293w",
+      "title": "Dogs of War",
+      "author": "Adrian Tchaikovsky",
+      "isbn": "9781786693907",
+      "pageCount": 380,
+      "popularity": 15,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "talking animals",
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "engineered soldier",
+          "accent": "rose"
+        },
+        {
+          "text": "off the leash",
+          "accent": "gold"
+        },
+        {
+          "text": "war on trial",
+          "accent": "sage"
+        },
+        {
+          "text": "380 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Rex, an engineered war dog built to kill, only wants to be good. Then someone questions Master.",
+      "aside": "You will care about a seven-foot weapon asking if he's a good boy. Don't pretend otherwise.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20010438w",
+      "title": "A borrowed man",
+      "author": "Gene Wolfe",
+      "isbn": "9780765381156",
+      "pageCount": 304,
+      "popularity": 11,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "library clone",
+          "accent": "rose"
+        },
+        {
+          "text": "missing father",
+          "accent": "gold"
+        },
+        {
+          "text": "sleuth on loan",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A mystery writer's clone, shelved at the library, gets checked out to investigate a woman's vanished father.",
+      "aside": "The rare library loan that asks questions back, and you thought your late fees were complicated.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19715543w",
+      "title": "Noumenon",
+      "author": "Marina J. Lostetter",
+      "isbn": "9780008223359",
+      "pageCount": 426,
+      "popularity": 9,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "generation ships",
+          "accent": "rose"
+        },
+        {
+          "text": "clone crew",
+          "accent": "gold"
+        },
+        {
+          "text": "strange star",
+          "accent": "sage"
+        },
+        {
+          "text": "426 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Generations of clones aboard nine ships carry a centuries-long mission toward a star that shouldn't exist.",
+      "aside": "You complain about a long commute; these people are born into one.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20019064w",
+      "title": "And again",
+      "author": "Jessica Chiarella",
+      "isbn": "9781501116117",
+      "pageCount": 322,
+      "popularity": 2,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "new bodies",
+          "accent": "rose"
+        },
+        {
+          "text": "second chance",
+          "accent": "gold"
+        },
+        {
+          "text": "old lives",
+          "accent": "sage"
+        },
+        {
+          "text": "322 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Four terminally ill people receive perfect copies of their bodies, then have to face their old lives.",
+      "aside": "A fresh body fixes everything, you assume. These four would like a word about the rest of it.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20030226w",
+      "title": "The dark side",
+      "author": "Anthony O'Neill",
+      "isbn": "9781501119569",
+      "pageCount": 390,
+      "popularity": 3,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "lunar noir",
+          "accent": "rose"
+        },
+        {
+          "text": "rogue android",
+          "accent": "gold"
+        },
+        {
+          "text": "exiled detective",
+          "accent": "sage"
+        },
+        {
+          "text": "390 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An exiled detective reaches a lunar penal colony just as a psychotic android starts killing across the far side.",
+      "aside": "A new posting, a murderous android, nowhere to run: your first week at work was fine.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20693827w",
+      "title": "Vagabonds",
+      "author": "Hao Jingfang",
+      "isbn": "9781982143312",
+      "pageCount": 608,
+      "popularity": 8,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "Mars versus Earth",
+          "accent": "rose"
+        },
+        {
+          "text": "between worlds",
+          "accent": "gold"
+        },
+        {
+          "text": "coming home",
+          "accent": "sage"
+        },
+        {
+          "text": "608 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Young Martians return from a mission to Earth and find they no longer fit on either planet.",
+      "aside": "For anyone who went away once and has been insufferable about home ever since.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20003034w",
+      "title": "The Book of Phoenix",
+      "author": "Nnedi Okorafor",
+      "isbn": "9780756410797",
+      "pageCount": 240,
+      "popularity": 28,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "created in a lab",
+          "accent": "rose"
+        },
+        {
+          "text": "great escape",
+          "accent": "gold"
+        },
+        {
+          "text": "rising fury",
+          "accent": "sage"
+        },
+        {
+          "text": "240 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An accelerated woman raised in a New York tower discovers her home is a prison and breaks out.",
+      "aside": "Keeping her on a treadmill with a stack of e-books was never going to hold. You saw this coming.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol24528030w",
+      "title": "Immunity Index",
+      "author": "Sue Burke",
+      "isbn": "9781250317872",
+      "pageCount": 240,
+      "popularity": 1,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "secret clones",
+          "accent": "rose"
+        },
+        {
+          "text": "outbreak",
+          "accent": "gold"
+        },
+        {
+          "text": "cover-up",
+          "accent": "sage"
+        },
+        {
+          "text": "240 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Three women discover what they share just as a deadly virus hits a country on the brink of revolt.",
+      "aside": "Read it if you like your family reunions with a pandemic and a conspiracy attached.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19994491w",
+      "title": "Love in the age of mechanical reproduction",
+      "author": "Judd Trichter",
+      "isbn": "9781250036025",
+      "pageCount": 314,
+      "popularity": 4,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "android love",
+          "accent": "rose"
+        },
+        {
+          "text": "future noir",
+          "accent": "gold"
+        },
+        {
+          "text": "revenge quest",
+          "accent": "sage"
+        },
+        {
+          "text": "314 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "When his android love is dismantled and sold for parts, Eliot hunts them down to rebuild her.",
+      "aside": "You wouldn't even assemble flat-pack furniture for someone; Eliot is making the rest of us look bad.",
+      "cover": "c4"
     }
   ]
 }
