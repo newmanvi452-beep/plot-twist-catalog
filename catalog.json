@@ -1,5 +1,5 @@
 {
-  "version": 108,
+  "version": 109,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -58918,6 +58918,417 @@
       "blurb": "When his android love is dismantled and sold for parts, Eliot hunts them down to rebuild her.",
       "aside": "You wouldn't even assemble flat-pack furniture for someone; Eliot is making the rest of us look bad.",
       "cover": "c4"
+    },
+    {
+      "id": "ol27591348w",
+      "title": "Legends & Lattes",
+      "author": "Travis Baldree",
+      "isbn": "9781955252690",
+      "pageCount": 316,
+      "popularity": 239,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cozy fantasy",
+          "accent": "rose"
+        },
+        {
+          "text": "found family",
+          "accent": "gold"
+        },
+        {
+          "text": "fresh start",
+          "accent": "sage"
+        },
+        {
+          "text": "316 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A battle-weary orc hangs up her sword to open her city's first coffee shop.",
+      "aside": "The stakes are whether anyone will buy a latte, and somehow you will be on the edge of your seat.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol453936w",
+      "title": "Good Omens",
+      "author": "Terry Pratchett",
+      "isbn": "9780060853983",
+      "pageCount": 400,
+      "popularity": 1347,
+      "genres": [
+        "Fantasy",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "apocalypse comedy",
+          "accent": "rose"
+        },
+        {
+          "text": "angel and demon",
+          "accent": "gold"
+        },
+        {
+          "text": "prophecy",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "The world is due to end next Saturday, just after tea, as one reliable witch foretold.",
+      "aside": "Armageddon, with footnotes and the faint sense that someone in charge has lost the baby.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol679360w",
+      "title": "American Gods",
+      "author": "Neil Gaiman",
+      "isbn": "9780061792663",
+      "pageCount": 584,
+      "popularity": 883,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "old gods",
+          "accent": "rose"
+        },
+        {
+          "text": "american mythology",
+          "accent": "gold"
+        },
+        {
+          "text": "road trip",
+          "accent": "sage"
+        },
+        {
+          "text": "584 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A taciturn man called Shadow is pulled into a tangle of ancient and modern myths across America.",
+      "aside": "A road trip where every odd old man turns out to be someone you should have looked up.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol679333w",
+      "title": "Neverwhere",
+      "author": "Neil Gaiman",
+      "isbn": "9780062459084",
+      "pageCount": 388,
+      "popularity": 507,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "hidden london",
+          "accent": "rose"
+        },
+        {
+          "text": "portal fantasy",
+          "accent": "gold"
+        },
+        {
+          "text": "reluctant hero",
+          "accent": "sage"
+        },
+        {
+          "text": "388 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "One kindness to a bleeding girl drops an ordinary man into the dangerous world beneath London.",
+      "aside": "You will never again trust the name of an Underground station, which is probably wise.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19351054w",
+      "title": "The Poppy War",
+      "author": "R. F. Kuang",
+      "isbn": "9780008239848",
+      "pageCount": 522,
+      "popularity": 634,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "military academy",
+          "accent": "rose"
+        },
+        {
+          "text": "dark magic",
+          "accent": "gold"
+        },
+        {
+          "text": "war orphan",
+          "accent": "sage"
+        },
+        {
+          "text": "522 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A war orphan aces the empire's hardest exam and discovers a dangerous power as war looms.",
+      "aside": "Starts as a school story. Do not get comfortable.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol2707183w",
+      "title": "Assassin's Apprentice",
+      "author": "Robin Hobb",
+      "isbn": "9780593722824",
+      "pageCount": 400,
+      "popularity": 487,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "royal bastard",
+          "accent": "rose"
+        },
+        {
+          "text": "assassin training",
+          "accent": "gold"
+        },
+        {
+          "text": "court intrigue",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A prince's unwanted son is secretly trained to kill for the king who keeps him close.",
+      "aside": "Never has a boy needed a hug and a different career adviser so badly.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol34116011w",
+      "title": "Starling House",
+      "author": "Alix E. Harrow",
+      "isbn": "9781250799050",
+      "pageCount": 400,
+      "popularity": 32,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "small town gothic",
+          "accent": "gold"
+        },
+        {
+          "text": "sibling devotion",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A cynical cashier determined to save her brother is drawn to the town's uncanny mansion.",
+      "aside": "Everyone agrees to ignore the creepy house, so naturally she takes a job there.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol28357039w",
+      "title": "The Adventures of Amina Al-Sirafi",
+      "author": "Shannon A. Chakraborty",
+      "isbn": "9780008381363",
+      "pageCount": 492,
+      "popularity": 33,
+      "genres": [
+        "Fantasy",
+        "Historical Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "pirate captain",
+          "accent": "rose"
+        },
+        {
+          "text": "one last job",
+          "accent": "gold"
+        },
+        {
+          "text": "sea monsters",
+          "accent": "sage"
+        },
+        {
+          "text": "492 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A retired pirate captain and devoted mother is lured back for one last, sorcerous job.",
+      "aside": "Proof that retirement is just the bit between the last heist and the next one.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol24243445w",
+      "title": "The Shadow of the Gods",
+      "author": "John Gwynne",
+      "isbn": "9780356514215",
+      "pageCount": 478,
+      "popularity": 127,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs",
+        "cliffhangers for sequels"
+      ],
+      "tags": [
+        {
+          "text": "norse inspired",
+          "accent": "rose"
+        },
+        {
+          "text": "dead gods",
+          "accent": "gold"
+        },
+        {
+          "text": "mercenary band",
+          "accent": "sage"
+        },
+        {
+          "text": "478 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A huntress, a noblewoman and a thrall chase vengeance and glory among the bones of dead gods.",
+      "aside": "Come for the god bones, stay for a mother you would be very unwise to annoy.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol21889081w",
+      "title": "The Midnight Bargain",
+      "author": "C. L. Polk",
+      "isbn": "9781645660347",
+      "pageCount": 384,
+      "popularity": 18,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "regency magic",
+          "accent": "rose"
+        },
+        {
+          "text": "marriage market",
+          "accent": "gold"
+        },
+        {
+          "text": "forbidden sorcery",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A sorceress must choose between mastering magic and saving her family through a marriage that would end it.",
+      "aside": "The marriage market has never had worse terms, and she has read every one of them.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol27245489w",
+      "title": "Thistlefoot",
+      "author": "GennaRose Nethercott",
+      "isbn": "9780593314166",
+      "pageCount": 448,
+      "popularity": 28,
+      "genres": [
+        "Fantasy",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "baba yaga",
+          "accent": "rose"
+        },
+        {
+          "text": "estranged siblings",
+          "accent": "gold"
+        },
+        {
+          "text": "family inheritance",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Estranged siblings reunite to claim a mysterious inheritance rooted in the old tales of Baba Yaga.",
+      "aside": "Most families squabble over the silverware. This one has to deal with a house on chicken legs.",
+      "cover": "c1"
     }
   ]
 }
