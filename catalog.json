@@ -1,5 +1,5 @@
 {
-  "version": 109,
+  "version": 110,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -59329,6 +59329,422 @@
       "blurb": "Estranged siblings reunite to claim a mysterious inheritance rooted in the old tales of Baba Yaga.",
       "aside": "Most families squabble over the silverware. This one has to deal with a house on chicken legs.",
       "cover": "c1"
+    },
+    {
+      "id": "ol20660812w",
+      "title": "The Return",
+      "author": "Rachel Harrison",
+      "isbn": "9780593641675",
+      "pageCount": 304,
+      "popularity": 11,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "missing friend returns",
+          "accent": "rose"
+        },
+        {
+          "text": "remote inn",
+          "accent": "gold"
+        },
+        {
+          "text": "old friends",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A friend vanishes for two years, then returns to a reunion weekend looking and acting very wrong.",
+      "aside": "You wanted her back. Nobody specified which version.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol37683324w",
+      "title": "So Thirsty",
+      "author": "Rachel Harrison",
+      "isbn": "9780593642542",
+      "pageCount": 336,
+      "popularity": 10,
+      "genres": [
+        "Horror",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "vampires",
+          "accent": "rose"
+        },
+        {
+          "text": "best friends",
+          "accent": "gold"
+        },
+        {
+          "text": "birthday getaway",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A birthday weekend with her wildest friend leaves a restless wife facing consequences that last forever.",
+      "aside": "If your birthdays feel flat, this one offers a fairly drastic fix.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol42431897w",
+      "title": "Play Nice",
+      "author": "Rachel Harrison",
+      "isbn": "9780593642573",
+      "pageCount": 336,
+      "popularity": 10,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "possessed house",
+          "accent": "rose"
+        },
+        {
+          "text": "sisters",
+          "accent": "gold"
+        },
+        {
+          "text": "house flipping",
+          "accent": "sage"
+        },
+        {
+          "text": "336 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An influencer sets out to flip the childhood home her late mother swore was possessed.",
+      "aside": "Great content opportunity. Terrible time to find out Mum had a point.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol42423708w",
+      "title": "When the Wolf Comes Home",
+      "author": "Nat Cassidy",
+      "isbn": "9781250354341",
+      "pageCount": 304,
+      "popularity": 11,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "on the run",
+          "accent": "rose"
+        },
+        {
+          "text": "dangerous child",
+          "accent": "gold"
+        },
+        {
+          "text": "violent father",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A struggling actress flees with a runaway boy whose fears have a way of becoming real.",
+      "aside": "Think twice before telling this kid a scary bedtime story.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20656826w",
+      "title": "The Deep",
+      "author": "Alma Katsu",
+      "isbn": "9780525537908",
+      "pageCount": 320,
+      "popularity": 9,
+      "genres": [
+        "Horror",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "haunted ship",
+          "accent": "rose"
+        },
+        {
+          "text": "titanic",
+          "accent": "gold"
+        },
+        {
+          "text": "two voyages",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Something stalks the Titanic's passengers, and years later it follows a survivor aboard her sister ship.",
+      "aside": "You already know the ship sinks. That was not the worst part.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol27894127w",
+      "title": "Bad Cree",
+      "author": "Jessica Johns",
+      "isbn": "9780385548694",
+      "pageCount": 272,
+      "popularity": 44,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "nightmares",
+          "accent": "rose"
+        },
+        {
+          "text": "sisters and grief",
+          "accent": "gold"
+        },
+        {
+          "text": "coming home",
+          "accent": "sage"
+        },
+        {
+          "text": "272 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Cree woman's dreams follow her into waking life, pulling her home to face her sister's death.",
+      "aside": "Waking up holding a crow's head is a strong argument for calling your family.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol5850729w",
+      "title": "Come Closer",
+      "author": "Sara Gran",
+      "isbn": "9780425216477",
+      "pageCount": 168,
+      "popularity": 197,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "demonic possession",
+          "accent": "rose"
+        },
+        {
+          "text": "unravelling marriage",
+          "accent": "gold"
+        },
+        {
+          "text": "short and sharp",
+          "accent": "sage"
+        },
+        {
+          "text": "168 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A successful architect's tidy life unravels as a voice in her head starts making suggestions.",
+      "aside": "Short enough for one sitting, which is convenient, since you won't be sleeping.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol1810248w",
+      "title": "The House Next Door",
+      "author": "Anne Rivers Siddons",
+      "isbn": "9781416544920",
+      "pageCount": 348,
+      "popularity": 52,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted new build",
+          "accent": "rose"
+        },
+        {
+          "text": "nosy neighbours",
+          "accent": "gold"
+        },
+        {
+          "text": "suburban dread",
+          "accent": "sage"
+        },
+        {
+          "text": "348 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A comfortable couple watch the beautiful new house next door ruin everyone who moves in.",
+      "aside": "Proof that a haunted house needn't be old, just very well designed.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol19737769w",
+      "title": "Kill Creek",
+      "author": "Scott Thomas",
+      "isbn": "9781942645825",
+      "pageCount": 414,
+      "popularity": 28,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "rival authors",
+          "accent": "gold"
+        },
+        {
+          "text": "halloween stunt",
+          "accent": "sage"
+        },
+        {
+          "text": "414 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Horror writers agree to a Halloween publicity stunt in a haunted house, and something follows them home.",
+      "aside": "Four experts in bad decisions, making one together.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol36519049w",
+      "title": "The Salt Grows Heavy",
+      "author": "Cassandra Khaw",
+      "isbn": "9781803363424",
+      "pageCount": 128,
+      "popularity": 31,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "mermaid",
+          "accent": "rose"
+        },
+        {
+          "text": "plague doctor",
+          "accent": "gold"
+        },
+        {
+          "text": "dark fairy tale",
+          "accent": "sage"
+        },
+        {
+          "text": "128 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A mermaid and a plague doctor flee a ruined kingdom into a village ruled by three strange saints.",
+      "aside": "A fairy tale for anyone who suspected the mermaid should have bitten sooner.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20849290w",
+      "title": "Ararat",
+      "author": "Christopher Golden",
+      "isbn": "9781472234308",
+      "pageCount": 305,
+      "popularity": 3,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "ancient ark",
+          "accent": "rose"
+        },
+        {
+          "text": "mountain expedition",
+          "accent": "gold"
+        },
+        {
+          "text": "trapped by storm",
+          "accent": "sage"
+        },
+        {
+          "text": "305 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Adventurers find an ancient ship inside Mount Ararat, along with a coffin that should have stayed shut.",
+      "aside": "Lesson one of archaeology: horned occupants are not a selling point.",
+      "cover": "c2"
     }
   ]
 }
