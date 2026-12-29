@@ -1,5 +1,5 @@
 {
-  "version": 110,
+  "version": 111,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -59745,6 +59745,350 @@
       "blurb": "Adventurers find an ancient ship inside Mount Ararat, along with a coffin that should have stayed shut.",
       "aside": "Lesson one of archaeology: horned occupants are not a selling point.",
       "cover": "c2"
+    },
+    {
+      "id": "ol18821119w",
+      "title": "The Duchess Deal",
+      "author": "Tessa Dare",
+      "isbn": "9780008280390",
+      "pageCount": 384,
+      "popularity": 52,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "marriage of convenience",
+          "accent": "rose"
+        },
+        {
+          "text": "seamstress bride",
+          "accent": "gold"
+        },
+        {
+          "text": "regency",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A duke who needs a wife proposes terms to a vicar's daughter turned seamstress.",
+      "aside": "They both drew up rules first, which is adorable, and you know how long rules last.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19995502w",
+      "title": "Married to a Perfect Stranger",
+      "author": "Jane Ashford",
+      "isbn": "9781492601906",
+      "pageCount": 372,
+      "popularity": 31,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "strangers again",
+          "accent": "rose"
+        },
+        {
+          "text": "arranged marriage",
+          "accent": "gold"
+        },
+        {
+          "text": "regency",
+          "accent": "sage"
+        },
+        {
+          "text": "372 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two years after marrying to please their families, a quiet couple reunite as near strangers.",
+      "aside": "Falling for your own spouse is terribly inefficient, and you will enjoy every delayed minute of it.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol29183250w",
+      "title": "A Most Agreeable Murder",
+      "author": "Julia Seales",
+      "isbn": "9780593449981",
+      "pageCount": 352,
+      "popularity": 11,
+      "genres": [
+        "Mystery & Thriller",
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "ballroom murder",
+          "accent": "rose"
+        },
+        {
+          "text": "amateur sleuth",
+          "accent": "gold"
+        },
+        {
+          "text": "comedy of manners",
+          "accent": "sage"
+        },
+        {
+          "text": "352 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A true-crime-obsessed young lady investigates when an eligible bachelor drops dead mid-minuet.",
+      "aside": "For anyone who has read Austen and thought it needed a body on the dance floor.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol27815835w",
+      "title": "Fraud Squad",
+      "author": "Kyla Zhao",
+      "isbn": "9780593546130",
+      "pageCount": 370,
+      "popularity": 3,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "high society",
+          "accent": "rose"
+        },
+        {
+          "text": "social climbing",
+          "accent": "gold"
+        },
+        {
+          "text": "Singapore",
+          "accent": "sage"
+        },
+        {
+          "text": "370 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A PR underling fakes her way into Singapore's elite to land a magazine job.",
+      "aside": "Borrowed gowns, a gossip columnist and you pretending you would never try it yourself.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20853690w",
+      "title": "A Noble Masquerade",
+      "author": "Kristi Ann Hunter",
+      "isbn": "9780764214325",
+      "pageCount": 451,
+      "popularity": 35,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "secret letters",
+          "accent": "rose"
+        },
+        {
+          "text": "mysterious valet",
+          "accent": "gold"
+        },
+        {
+          "text": "regency",
+          "accent": "sage"
+        },
+        {
+          "text": "451 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A lady with no suitors finds private letters and a new valet complicating her fourth season.",
+      "aside": "Do keep an eye on the help; this one is clearly not here to press cravats.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol17764484w",
+      "title": "My not so Perfect Life",
+      "author": "Sophie Kinsella",
+      "isbn": "9781784162825",
+      "pageCount": 451,
+      "popularity": 83,
+      "genres": [
+        "Contemporary",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "terrible boss",
+          "accent": "rose"
+        },
+        {
+          "text": "glamping",
+          "accent": "gold"
+        },
+        {
+          "text": "fresh start",
+          "accent": "sage"
+        },
+        {
+          "text": "451 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Fired from her dream job, a Londoner builds a glamping business until her old boss checks in.",
+      "aside": "You have a revenge fantasy about a manager; here is a chance to watch one get complicated.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol17852195w",
+      "title": "Earls just want to have fun",
+      "author": "Shana Galen",
+      "isbn": "9781402298714",
+      "pageCount": 376,
+      "popularity": 6,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "pickpocket heroine",
+          "accent": "rose"
+        },
+        {
+          "text": "lost heiress",
+          "accent": "gold"
+        },
+        {
+          "text": "society makeover",
+          "accent": "sage"
+        },
+        {
+          "text": "376 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A thief from Seven Dials, once a little girl named Elizabeth, gets hauled into high society.",
+      "aside": "He thinks he is giving the lessons, the poor confident man.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19748947w",
+      "title": "If you leave me",
+      "author": "Crystal Hana Kim",
+      "isbn": "9780062645173",
+      "pageCount": 417,
+      "popularity": 6,
+      "genres": [
+        "Historical Fiction",
+        "Romance"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs",
+        "love triangles"
+      ],
+      "tags": [
+        {
+          "text": "Korean War",
+          "accent": "rose"
+        },
+        {
+          "text": "refugee life",
+          "accent": "gold"
+        },
+        {
+          "text": "forbidden love",
+          "accent": "sage"
+        },
+        {
+          "text": "417 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In wartime Korea, a young woman chooses security for her family over the boy she loves.",
+      "aside": "Clear your evening and do not expect anyone here to get off lightly, including you.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol77327w",
+      "title": "Ask the dust",
+      "author": "John Fante",
+      "isbn": "9780862418397",
+      "pageCount": 208,
+      "popularity": 59,
+      "genres": [
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "struggling writer",
+          "accent": "rose"
+        },
+        {
+          "text": "1930s Los Angeles",
+          "accent": "gold"
+        },
+        {
+          "text": "love and hate",
+          "accent": "sage"
+        },
+        {
+          "text": "208 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A broke young writer in a seedy Los Angeles hotel falls into a vicious romance with a waitress.",
+      "aside": "He has published one story and would like you to know it, repeatedly.",
+      "cover": "c4"
     }
   ]
 }
