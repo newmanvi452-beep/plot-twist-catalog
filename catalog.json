@@ -1,5 +1,5 @@
 {
-  "version": 111,
+  "version": 112,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -60089,6 +60089,384 @@
       "blurb": "A broke young writer in a seedy Los Angeles hotel falls into a vicious romance with a waitress.",
       "aside": "He has published one story and would like you to know it, repeatedly.",
       "cover": "c4"
+    },
+    {
+      "id": "ol19339818w",
+      "title": "Dark Orbit",
+      "author": "Carolyn Gilman",
+      "isbn": "9780765336309",
+      "pageCount": 304,
+      "popularity": 7,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "first contact",
+          "accent": "rose"
+        },
+        {
+          "text": "shipboard murder",
+          "accent": "gold"
+        },
+        {
+          "text": "crystal planet",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A scientific survey of a crystalline planet turns deadly when a crew member is murdered and another vanishes.",
+      "aside": "She was sent to keep an eye on one unstable colleague, and has already lost track.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol17274274w",
+      "title": "Saturn Run",
+      "author": "John Sandford",
+      "isbn": "9780399176951",
+      "pageCount": 636,
+      "popularity": 24,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "space race",
+          "accent": "rose"
+        },
+        {
+          "text": "first contact",
+          "accent": "gold"
+        },
+        {
+          "text": "hard science",
+          "accent": "sage"
+        },
+        {
+          "text": "636 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Something decelerating near Saturn sends America and China racing to reach alien technology first.",
+      "aside": "Space objects don't hit the brakes, which is how an intern ruined everyone's week.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19730231w",
+      "title": "Outpost",
+      "author": "W. Michael Gear",
+      "isbn": "9780756413385",
+      "pageCount": 443,
+      "popularity": 7,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "frontier colony",
+          "accent": "rose"
+        },
+        {
+          "text": "ghost ship",
+          "accent": "gold"
+        },
+        {
+          "text": "stalking killer",
+          "accent": "sage"
+        },
+        {
+          "text": "443 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "On a dangerous alien planet, a ghost ship and a brutal killer compound the colonists' troubles.",
+      "aside": "The crew arrived dead of old age, and someone still wants to borrow the ship.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19750345w",
+      "title": "A big ship at the edge of the universe",
+      "author": "Alex White",
+      "isbn": "9780316412063",
+      "pageCount": 473,
+      "popularity": 10,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "ragtag crew",
+          "accent": "rose"
+        },
+        {
+          "text": "lost warship",
+          "accent": "gold"
+        },
+        {
+          "text": "framed for murder",
+          "accent": "sage"
+        },
+        {
+          "text": "473 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A washed-up treasure hunter and a framed racing star join smugglers to find a legendary warship.",
+      "aside": "She sells fake treasure maps for a living, so naturally the real one causes trouble.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19745577w",
+      "title": "Medusa uploaded",
+      "author": "Emily Devenport",
+      "isbn": "9781250169341",
+      "pageCount": 315,
+      "popularity": 5,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "generation ship",
+          "accent": "rose"
+        },
+        {
+          "text": "AI ally",
+          "accent": "gold"
+        },
+        {
+          "text": "secret assassin",
+          "accent": "sage"
+        },
+        {
+          "text": "315 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Thrown out an airlock and rescued by an AI, a woman wages covert war on her ship's rulers.",
+      "aside": "Being officially dead has done wonders for her work ethic.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol28445199w",
+      "title": "Users",
+      "author": "Colin Winnette",
+      "isbn": "9781593767372",
+      "pageCount": 274,
+      "popularity": 3,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "virtual reality",
+          "accent": "rose"
+        },
+        {
+          "text": "tech industry",
+          "accent": "gold"
+        },
+        {
+          "text": "unravelling mind",
+          "accent": "sage"
+        },
+        {
+          "text": "274 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A middling creative hits it big at a virtual-reality company and then comes apart.",
+      "aside": "Finally good at his job, and you can see how well that's going.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20036866w",
+      "title": "Neon green",
+      "author": "Margaret Wappler",
+      "isbn": "9781939419712",
+      "pageCount": 324,
+      "popularity": 1,
+      "genres": [
+        "Science Fiction",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "alternate 1990s",
+          "accent": "rose"
+        },
+        {
+          "text": "suburban family",
+          "accent": "gold"
+        },
+        {
+          "text": "alien sweepstakes",
+          "accent": "sage"
+        },
+        {
+          "text": "324 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In a slightly altered 1994 Chicago suburb, a sweepstakes can land a Jupiter spaceship in your backyard.",
+      "aside": "Some families win a car; others get to argue about the thing on the lawn.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19761894w",
+      "title": "Come with me",
+      "author": "Helen Schulman",
+      "isbn": "9780062459145",
+      "pageCount": 314,
+      "popularity": 2,
+      "genres": [
+        "Literary Fiction",
+        "Science Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "dark comedy",
+          "accent": "rose"
+        },
+        {
+          "text": "family drama",
+          "accent": "gold"
+        },
+        {
+          "text": "parallel lives",
+          "accent": "sage"
+        },
+        {
+          "text": "314 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Three pivotal days upend a couple and their three sons in a dark comedy spanning infinite possibilities.",
+      "aside": "One marriage is plenty to manage, and here you are being offered several versions.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19760951w",
+      "title": "Sisyphean",
+      "author": "Denpō Torishima",
+      "isbn": "9781421580821",
+      "pageCount": 429,
+      "popularity": 11,
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "far future",
+          "accent": "rose"
+        },
+        {
+          "text": "body horror",
+          "accent": "gold"
+        },
+        {
+          "text": "biotech workplace",
+          "accent": "sage"
+        },
+        {
+          "text": "429 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In a far future of radically altered bodies, people still trudge to work and school.",
+      "aside": "Evolution changed everything except, tragically, the obligation to clock in.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20008059w",
+      "title": "Press start to play",
+      "author": "Daniel H. Wilson",
+      "isbn": "9781101873304",
+      "pageCount": 507,
+      "popularity": 7,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "video games",
+          "accent": "rose"
+        },
+        {
+          "text": "short stories",
+          "accent": "gold"
+        },
+        {
+          "text": "virtual worlds",
+          "accent": "sage"
+        },
+        {
+          "text": "507 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Twenty-six stories explore what happens when video games and science fiction collide.",
+      "aside": "You said one more level twenty-six stories ago.",
+      "cover": "c5"
     }
   ]
 }
