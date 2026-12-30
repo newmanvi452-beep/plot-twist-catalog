@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 113,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -60466,6 +60466,394 @@
       ],
       "blurb": "Twenty-six stories explore what happens when video games and science fiction collide.",
       "aside": "You said one more level twenty-six stories ago.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol20988369w",
+      "title": "The Bone Shard Daughter",
+      "author": "Andrea Stewart",
+      "isbn": "9780316541428",
+      "pageCount": 448,
+      "popularity": 37,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "empire in revolt",
+          "accent": "rose"
+        },
+        {
+          "text": "forbidden magic",
+          "accent": "gold"
+        },
+        {
+          "text": "locked doors",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An emperor's sidelined daughter sets out to master the forbidden bone magic propping up his failing rule.",
+      "aside": "Dad won't name you heir, so naturally you start picking his locks. We support this.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol42425938w",
+      "title": "The Raven Scholar",
+      "author": "Antonia Hodgson",
+      "isbn": "9780316577229",
+      "pageCount": 658,
+      "popularity": 11,
+      "genres": [
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "talking animals"
+      ],
+      "tags": [
+        {
+          "text": "deadly trials",
+          "accent": "rose"
+        },
+        {
+          "text": "murder mystery",
+          "accent": "gold"
+        },
+        {
+          "text": "throne contest",
+          "accent": "sage"
+        },
+        {
+          "text": "658 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A brilliant court scholar must solve a contestant's murder while fighting for the emperor's throne herself.",
+      "aside": "She thinks she's working alone. The narrators, who are birds, would like a word.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol37568021w",
+      "title": "The Book of Doors",
+      "author": "Gareth Brown",
+      "isbn": "9780063323988",
+      "pageCount": 448,
+      "popularity": 20,
+      "genres": [
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "magic books",
+          "accent": "rose"
+        },
+        {
+          "text": "any door",
+          "accent": "gold"
+        },
+        {
+          "text": "hunted",
+          "accent": "sage"
+        },
+        {
+          "text": "448 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A bookseller inherits a book that turns any door into every door, and dangerous people want it.",
+      "aside": "You would use it to skip your commute. That is why nobody gave it to you.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol37568402w",
+      "title": "The Familiar",
+      "author": "Leigh Bardugo",
+      "isbn": "9780241655313",
+      "pageCount": 400,
+      "popularity": 33,
+      "genres": [
+        "Fantasy",
+        "Historical Fiction",
+        "Romance"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "golden age spain",
+          "accent": "rose"
+        },
+        {
+          "text": "hidden magic",
+          "accent": "gold"
+        },
+        {
+          "text": "dangerous patron",
+          "accent": "sage"
+        },
+        {
+          "text": "400 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In Spain's new capital, a scullion's small magic draws her into a perilous game among the powerful.",
+      "aside": "Being noticed is lovely until the people noticing include the Inquisition. Keep your miracles modest.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol37574559w",
+      "title": "A Letter to the Luminous Deep",
+      "author": "Sylvie Cathrall",
+      "isbn": "9780356522777",
+      "pageCount": 392,
+      "popularity": 3,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Mystery & Thriller"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "letters",
+          "accent": "rose"
+        },
+        {
+          "text": "underwater home",
+          "accent": "gold"
+        },
+        {
+          "text": "vanished siblings",
+          "accent": "sage"
+        },
+        {
+          "text": "392 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two grieving relatives piece together letters to learn what happened to the correspondents who fell in love and vanished.",
+      "aside": "Reading other people's love letters is rude, unless they disappeared. Then it's research.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol5703422w",
+      "title": "Jonathan Strange & Mr Norrell",
+      "author": "Susanna Clarke",
+      "isbn": "9781408803448",
+      "pageCount": 864,
+      "popularity": 160,
+      "genres": [
+        "Fantasy",
+        "Historical Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "rival magicians",
+          "accent": "rose"
+        },
+        {
+          "text": "napoleonic england",
+          "accent": "gold"
+        },
+        {
+          "text": "returned magic",
+          "accent": "sage"
+        },
+        {
+          "text": "864 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two very different magicians bring magic back to England during the Napoleonic Wars.",
+      "aside": "Yes, it's enormous. You've rewatched entire series out of spite; you can manage this.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol37567720w",
+      "title": "The City of Stardust",
+      "author": "Georgia Summers",
+      "isbn": "9780316561488",
+      "pageCount": 355,
+      "popularity": 9,
+      "genres": [
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "family curse",
+          "accent": "rose"
+        },
+        {
+          "text": "missing mother",
+          "accent": "gold"
+        },
+        {
+          "text": "magical underworld",
+          "accent": "sage"
+        },
+        {
+          "text": "355 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Violet has ten years to find her vanished mother and break a curse, or take her place.",
+      "aside": "A ten-year deadline sounds generous until you remember how you handle deadlines.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol42410303w",
+      "title": "Water Moon",
+      "author": "Samantha Sotto Yambao",
+      "isbn": "9781804993323",
+      "pageCount": 384,
+      "popularity": 26,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "magic pawnshop",
+          "accent": "rose"
+        },
+        {
+          "text": "pawned regrets",
+          "accent": "gold"
+        },
+        {
+          "text": "tokyo",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "The new owner of a pawnshop for regrets finds it ransacked, her father missing, and a charming stranger waiting.",
+      "aside": "You've got a few regrets you'd happily hock. Read the small print first.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol31507067w",
+      "title": "Voyage of the Damned",
+      "author": "Frances White",
+      "isbn": "9780778387428",
+      "pageCount": 464,
+      "popularity": 10,
+      "genres": [
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "locked ship",
+          "accent": "rose"
+        },
+        {
+          "text": "murdered heir",
+          "accent": "gold"
+        },
+        {
+          "text": "no powers",
+          "accent": "sage"
+        },
+        {
+          "text": "464 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A powerless slacker must unmask a killer aboard a ship full of magically gifted heirs.",
+      "aside": "The class clown is now the detective. Lower your expectations, then enjoy being wrong.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol44495442w",
+      "title": "The Everlasting",
+      "author": "Alix E. Harrow",
+      "isbn": "9781529061208",
+      "pageCount": 320,
+      "popularity": 14,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs",
+        "second person"
+      ],
+      "tags": [
+        {
+          "text": "lady knight",
+          "accent": "rose"
+        },
+        {
+          "text": "time loop",
+          "accent": "gold"
+        },
+        {
+          "text": "legend rewritten",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A struggling scholar travels into the past to meet the legendary knight whose story always ends in death.",
+      "aside": "He had a crush on a woman in a history book. It escalates.",
       "cover": "c5"
     }
   ]
