@@ -1,5 +1,5 @@
 {
-  "version": 113,
+  "version": 114,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -60855,6 +60855,273 @@
       "blurb": "A struggling scholar travels into the past to meet the legendary knight whose story always ends in death.",
       "aside": "He had a crush on a woman in a history book. It escalates.",
       "cover": "c5"
+    },
+    {
+      "id": "ol19663905w",
+      "title": "Commonwealth",
+      "author": "Ann Patchett",
+      "isbn": "9780062491794",
+      "pageCount": 322,
+      "popularity": 26,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "blended family",
+          "accent": "rose"
+        },
+        {
+          "text": "family secrets",
+          "accent": "gold"
+        },
+        {
+          "text": "five decades",
+          "accent": "sage"
+        },
+        {
+          "text": "322 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An uninvited guest's kiss breaks two marriages and binds six children together for fifty years.",
+      "aside": "One gatecrasher, two divorces, fifty years of fallout. You will think twice about your guest list.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19750332w",
+      "title": "Our house",
+      "author": "Louise Candlish",
+      "isbn": "9781471168062",
+      "pageCount": 438,
+      "popularity": 9,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "house theft",
+          "accent": "rose"
+        },
+        {
+          "text": "co-parenting",
+          "accent": "gold"
+        },
+        {
+          "text": "marital lies",
+          "accent": "sage"
+        },
+        {
+          "text": "438 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Fiona comes home to find strangers moving into the house she never sold.",
+      "aside": "You think your ex is difficult. Check who is carrying boxes through your front door.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19996202w",
+      "title": "Our endless numbered days",
+      "author": "Claire Fuller",
+      "isbn": "9781941040010",
+      "pageCount": 382,
+      "popularity": 17,
+      "genres": [
+        "Contemporary",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "survivalist father",
+          "accent": "rose"
+        },
+        {
+          "text": "remote forest",
+          "accent": "gold"
+        },
+        {
+          "text": "buried secret",
+          "accent": "sage"
+        },
+        {
+          "text": "382 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A girl whose survivalist father says the world has ended must piece together how she got home.",
+      "aside": "Dad says everyone else is gone. You may want a second opinion on that.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol17606520w",
+      "title": "The Widow",
+      "author": "Fiona Barton",
+      "isbn": "9781628999235",
+      "pageCount": 401,
+      "popularity": 28,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "marriage secrets",
+          "accent": "rose"
+        },
+        {
+          "text": "dead suspect",
+          "accent": "gold"
+        },
+        {
+          "text": "media frenzy",
+          "accent": "sage"
+        },
+        {
+          "text": "401 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Her husband, suspected of a terrible crime, is dead, and now everyone wants the widow's story.",
+      "aside": "She stood by her man. Now he cannot interrupt, and you are dying to hear it.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20043091w",
+      "title": "Evelyn, after",
+      "author": "Victoria Helen Stone",
+      "isbn": "9781503938717",
+      "pageCount": 258,
+      "popularity": 5,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cheating husband",
+          "accent": "rose"
+        },
+        {
+          "text": "suburban revenge",
+          "accent": "gold"
+        },
+        {
+          "text": "obsession",
+          "accent": "sage"
+        },
+        {
+          "text": "258 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A late-night call reveals her psychiatrist husband's affair with a patient, and Evelyn starts plotting.",
+      "aside": "She agreed to keep quiet. She did not agree to behave, and you will enjoy that.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19750103w",
+      "title": "The Other Sister",
+      "author": "Sarah Zettel",
+      "isbn": "9781538760901",
+      "pageCount": 379,
+      "popularity": 2,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "sisters in league",
+          "accent": "rose"
+        },
+        {
+          "text": "toxic father",
+          "accent": "gold"
+        },
+        {
+          "text": "small-town family",
+          "accent": "sage"
+        },
+        {
+          "text": "379 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A wayward sister returns home, where she and the dutiful one plot to kill their father.",
+      "aside": "Sisterly bonding takes many forms. This one needs an alibi, so take notes quietly.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19724743w",
+      "title": "I am watching you",
+      "author": "Teresa Driscoll",
+      "isbn": "9781543617665",
+      "pageCount": 287,
+      "popularity": 120,
+      "genres": [
+        "Contemporary",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "missing girl",
+          "accent": "rose"
+        },
+        {
+          "text": "guilty witness",
+          "accent": "gold"
+        },
+        {
+          "text": "threatening letters",
+          "accent": "sage"
+        },
+        {
+          "text": "287 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A year after failing to warn a girl who vanished, a witness starts receiving threatening letters.",
+      "aside": "You would have made the call, obviously. Read this and then be quite sure.",
+      "cover": "c3"
     }
   ]
 }
