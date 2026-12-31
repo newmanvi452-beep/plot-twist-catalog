@@ -1,5 +1,5 @@
 {
-  "version": 114,
+  "version": 115,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -61122,6 +61122,229 @@
       "blurb": "A year after failing to warn a girl who vanished, a witness starts receiving threatening letters.",
       "aside": "You would have made the call, obviously. Read this and then be quite sure.",
       "cover": "c3"
+    },
+    {
+      "id": "ol42442774w",
+      "title": "All of Us Murderers",
+      "author": "K. J. Charles",
+      "isbn": "9781464227523",
+      "pageCount": 320,
+      "popularity": 6,
+      "genres": [
+        "Mystery & Thriller",
+        "Romance",
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "gothic manor",
+          "accent": "rose"
+        },
+        {
+          "text": "second chance",
+          "accent": "gold"
+        },
+        {
+          "text": "locked in",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Heirs trapped in a Dartmoor manor scramble for a fortune while something unnatural watches from the shadows.",
+      "aside": "Stuck in a locked house with your ex and your relatives, and somehow the ghost is the easy part.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol38886387w",
+      "title": "They Bloom at Night",
+      "author": "Trang Thanh Tran",
+      "isbn": "9781547611119",
+      "pageCount": 262,
+      "popularity": 2,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "sapphic",
+          "accent": "rose"
+        },
+        {
+          "text": "drowned town",
+          "accent": "gold"
+        },
+        {
+          "text": "sea monster",
+          "accent": "sage"
+        },
+        {
+          "text": "262 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "After a hurricane, a Louisiana girl hunts the creature drowning residents while hiding her own monstrous changes.",
+      "aside": "You will never answer a knock after dark again, which frankly was already a sound policy.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol20193963w",
+      "title": "Greener Pastures",
+      "author": "Michael Wehunt",
+      "isbn": "9781937009540",
+      "pageCount": 226,
+      "popularity": 12,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "weird fiction",
+          "accent": "gold"
+        },
+        {
+          "text": "found footage",
+          "accent": "sage"
+        },
+        {
+          "text": "226 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Strange, grief-soaked stories where the unknown creeps into small towns, mountains, woods and bedrooms.",
+      "aside": "For when you want your dread beautifully written and are not especially attached to sleeping.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20052465w",
+      "title": "13 views of the suicide woods",
+      "author": "Bracken MacLeod",
+      "isbn": "9781771485142",
+      "pageCount": 269,
+      "popularity": 0,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "short stories",
+          "accent": "rose"
+        },
+        {
+          "text": "quiet dread",
+          "accent": "gold"
+        },
+        {
+          "text": "dark woods",
+          "accent": "sage"
+        },
+        {
+          "text": "269 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Stories of pain and resignation, from a cultish winemaking town to a desperate man's psychic surgery.",
+      "aside": "Heavy going in the best way, so maybe not the one you pack for the beach.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol25263686w",
+      "title": "The House of Little Bones",
+      "author": "Beverley Lee",
+      "isbn": "9780993549052",
+      "pageCount": 199,
+      "popularity": 0,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "haunted house",
+          "accent": "rose"
+        },
+        {
+          "text": "moorland",
+          "accent": "gold"
+        },
+        {
+          "text": "old curse",
+          "accent": "sage"
+        },
+        {
+          "text": "199 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A disgraced horror writer retreats to a glass-walled house on the moor, where something buried stirs.",
+      "aside": "He went there to outrun a scandal, and the floor had other plans.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20038321w",
+      "title": "Blood crime",
+      "author": "Sebastià Alzamora i Martín",
+      "isbn": "9781616956288",
+      "pageCount": 288,
+      "popularity": 2,
+      "genres": [
+        "Horror",
+        "Historical Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "vampire narrator",
+          "accent": "rose"
+        },
+        {
+          "text": "spanish civil war",
+          "accent": "gold"
+        },
+        {
+          "text": "gothic",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In war-torn 1936 Barcelona, an inspector investigates two bloodless murders while a vampire narrates the carnage.",
+      "aside": "A murder mystery told by someone with a suspiciously professional interest in blood.",
+      "cover": "c2"
     }
   ]
 }
