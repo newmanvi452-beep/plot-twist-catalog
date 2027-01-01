@@ -1,5 +1,5 @@
 {
-  "version": 116,
+  "version": 117,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -61727,6 +61727,391 @@
       ],
       "blurb": "A sleeping sickness spreads from a college dorm through a small town, filling victims with vivid dreams.",
       "aside": "Ideal bedtime reading, if you never intended to sleep again.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19993538w",
+      "title": "Marriage Made in Money",
+      "author": "Sophia James",
+      "isbn": "9780263255423",
+      "pageCount": 288,
+      "popularity": 9,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "marriage of convenience",
+          "accent": "rose"
+        },
+        {
+          "text": "heiress",
+          "accent": "gold"
+        },
+        {
+          "text": "regency",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A wary heiress and a debt-ridden lord agree to marry for money, then one kiss complicates the arithmetic.",
+      "aside": "He is marrying her fortune and resenting it, which lasts roughly as long as you'd guess.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20033274w",
+      "title": "The Cinderella Governess",
+      "author": "Georgie Lee",
+      "isbn": "9781489214249",
+      "pageCount": 280,
+      "popularity": 9,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "governess",
+          "accent": "rose"
+        },
+        {
+          "text": "class divide",
+          "accent": "gold"
+        },
+        {
+          "text": "role reversal",
+          "accent": "sage"
+        },
+        {
+          "text": "280 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A lonely new governess and a dashing major trade glances across a class divide that is about to flip.",
+      "aside": "Everyone in the house is rude to her except the one man she shouldn't be talking to.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19997274w",
+      "title": "A Lady for Lord Randall",
+      "author": "Sarah Mallory",
+      "isbn": "9780263255621",
+      "pageCount": 288,
+      "popularity": 10,
+      "genres": [
+        "Romance",
+        "Historical Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "wartime",
+          "accent": "rose"
+        },
+        {
+          "text": "soldier hero",
+          "accent": "gold"
+        },
+        {
+          "text": "waterloo",
+          "accent": "sage"
+        },
+        {
+          "text": "288 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "With a major battle looming, an independent woman and a stubborn lord seize what happiness they can.",
+      "aside": "She has no intention of surrendering to a man. Napoleon's timetable has other ideas.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol19662812w",
+      "title": "The Lonely Hearts Hotel",
+      "author": "Heather O'Neill",
+      "isbn": "9780735213739",
+      "pageCount": 389,
+      "popularity": 10,
+      "genres": [
+        "Historical Fiction",
+        "Literary Fiction",
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "childhood sweethearts",
+          "accent": "rose"
+        },
+        {
+          "text": "circus dreams",
+          "accent": "gold"
+        },
+        {
+          "text": "underworld",
+          "accent": "sage"
+        },
+        {
+          "text": "389 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two gifted Montreal orphans fall in love, lose each other, and fight their way back to one spectacular dream.",
+      "aside": "Clowns, gangsters and snowfall, for anyone who likes a love story with some bruises on it.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol17872808w",
+      "title": "Resisting the Sicilian playboy",
+      "author": "Amanda Cinelli",
+      "isbn": "9780263258943",
+      "pageCount": 192,
+      "popularity": 11,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "fake dating",
+          "accent": "rose"
+        },
+        {
+          "text": "playboy",
+          "accent": "gold"
+        },
+        {
+          "text": "sicilian castle",
+          "accent": "sage"
+        },
+        {
+          "text": "192 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A wedding planner needs a playboy's castle, and the price is posing as his girlfriend.",
+      "aside": "She brought a sensible suit to a Sicilian castello and honestly believed that would work.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol18144867w",
+      "title": "Expecting the Earl's Baby",
+      "author": "Jessica Gilmore",
+      "isbn": "9780263256673",
+      "pageCount": 252,
+      "popularity": 10,
+      "genres": [
+        "Romance"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "surprise pregnancy",
+          "accent": "rose"
+        },
+        {
+          "text": "earl",
+          "accent": "gold"
+        },
+        {
+          "text": "valentine fling",
+          "accent": "sage"
+        },
+        {
+          "text": "252 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A Valentine's fling leaves Daisy pregnant, and the earl responsible is determined to make them a family.",
+      "aside": "One holiday, one earl, one very long-term souvenir.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol42432130w",
+      "title": "The Irresistible Urge to Fall for Your Enemy",
+      "author": "Brigitte Knightley",
+      "isbn": "9780356524733",
+      "pageCount": 399,
+      "popularity": 24,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "enemies to lovers",
+          "accent": "rose"
+        },
+        {
+          "text": "healer and assassin",
+          "accent": "gold"
+        },
+        {
+          "text": "forced proximity",
+          "accent": "sage"
+        },
+        {
+          "text": "399 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A desperate healer takes an enemy assassin's bribe to cure him while a deadly pox returns.",
+      "aside": "She loathes him, professionally and personally. Give it a few hundred pages.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol37587629w",
+      "title": "Truly, Madly, Deeply",
+      "author": "Alexandria Bellefleur",
+      "isbn": "9780349435633",
+      "pageCount": 384,
+      "popularity": 9,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Open door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "enemies to friends",
+          "accent": "rose"
+        },
+        {
+          "text": "podcast co-hosts",
+          "accent": "gold"
+        },
+        {
+          "text": "queer romance",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A heartbroken romance novelist co-hosts an advice podcast with a cynical divorce lawyer she cannot stand.",
+      "aside": "Taking relationship advice from these two is risky. Watching them take it is not.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol44415507w",
+      "title": "Cozy Girl Fall",
+      "author": "Willow Hurst",
+      "isbn": "9781804997956",
+      "pageCount": 304,
+      "popularity": 1,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "second chance",
+          "accent": "rose"
+        },
+        {
+          "text": "small town",
+          "accent": "gold"
+        },
+        {
+          "text": "apple orchard",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Home for the apple harvest, Penny finds her childhood sweetheart working the orchard and her exit plan wobbling.",
+      "aside": "She's definitely leaving by December, says the woman admiring a man's flannel.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol42405777w",
+      "title": "Winging It with You",
+      "author": "Chip Pons",
+      "isbn": "9780593853504",
+      "pageCount": 384,
+      "popularity": 6,
+      "genres": [
+        "Romance",
+        "Contemporary"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Bring it on",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "fake dating",
+          "accent": "rose"
+        },
+        {
+          "text": "reality competition",
+          "accent": "gold"
+        },
+        {
+          "text": "forced proximity",
+          "accent": "sage"
+        },
+        {
+          "text": "384 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Dumped at the airport, Asher recruits a grounded pilot as his partner in a round-the-world reality race.",
+      "aside": "Rebounding over mozzarella sticks with a stranger in uniform is, apparently, a strategy.",
       "cover": "c5"
     }
   ]
