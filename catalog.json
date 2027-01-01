@@ -1,5 +1,5 @@
 {
-  "version": 115,
+  "version": 116,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -61345,6 +61345,389 @@
       "blurb": "In war-torn 1936 Barcelona, an inspector investigates two bloodless murders while a vampire narrates the carnage.",
       "aside": "A murder mystery told by someone with a suspiciously professional interest in blood.",
       "cover": "c2"
+    },
+    {
+      "id": "ol24702931w",
+      "title": "The World Gives Way",
+      "author": "Marissa Levien",
+      "isbn": "9780316592413",
+      "pageCount": 416,
+      "popularity": 2,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "on the run",
+          "accent": "rose"
+        },
+        {
+          "text": "indentured heroine",
+          "accent": "gold"
+        },
+        {
+          "text": "world ending",
+          "accent": "sage"
+        },
+        {
+          "text": "416 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A contract worker suddenly freed by her employers' deaths flees with their baby and a catastrophic secret.",
+      "aside": "Freedom arrives decades early, which is lovely until you learn why nobody will be enforcing the contract.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol19988985w",
+      "title": "Inside a silver box",
+      "author": "Walter Mosley",
+      "isbn": "9780765375223",
+      "pageCount": 302,
+      "popularity": 1,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "alien artifact",
+          "accent": "rose"
+        },
+        {
+          "text": "unlikely allies",
+          "accent": "gold"
+        },
+        {
+          "text": "save the world",
+          "accent": "sage"
+        },
+        {
+          "text": "302 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Two strangers bound by a terrible act must stop an alien race reclaiming the universe's most dangerous box.",
+      "aside": "You think your group project partner is a bad match; try saving Earth with yours.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19748975w",
+      "title": "The Stars Now Unclaimed",
+      "author": "Drew Williams",
+      "isbn": "9781471171116",
+      "pageCount": 444,
+      "popularity": 4,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "space opera",
+          "accent": "rose"
+        },
+        {
+          "text": "found family",
+          "accent": "gold"
+        },
+        {
+          "text": "gifted child",
+          "accent": "sage"
+        },
+        {
+          "text": "444 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "An agent and a telekinetic girl outrun fascist zealots across a galaxy knocked back into dark ages.",
+      "aside": "Come for the chases, stay because you have clearly adopted this entire crew already.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol20648767w",
+      "title": "Do You Dream of Terra-Two?",
+      "author": "Temi Oh",
+      "isbn": "9781534437432",
+      "pageCount": 528,
+      "popularity": 11,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "generation voyage",
+          "accent": "rose"
+        },
+        {
+          "text": "locked in space",
+          "accent": "gold"
+        },
+        {
+          "text": "coming of age",
+          "accent": "sage"
+        },
+        {
+          "text": "528 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Ten astronauts, six of them teenagers, begin a twenty-three-year voyage to an Earth-like planet.",
+      "aside": "Twenty-three years with the same nine people, and you complain about a long car ride.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol20028051w",
+      "title": "Central Station",
+      "author": "Lavie Tidhar",
+      "isbn": "9781786360649",
+      "pageCount": 325,
+      "popularity": 22,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "future tel aviv",
+          "accent": "rose"
+        },
+        {
+          "text": "mosaic novel",
+          "accent": "gold"
+        },
+        {
+          "text": "cyborgs",
+          "accent": "sage"
+        },
+        {
+          "text": "325 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Beneath a vast spaceport, a returning man finds family, lovers and machines all quietly changing.",
+      "aside": "Everyone here is connected, which makes avoiding your ex especially ambitious.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol19746466w",
+      "title": "Suicide club",
+      "author": "Rachel Heng",
+      "isbn": "9781473672918",
+      "pageCount": 372,
+      "popularity": 10,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "near future",
+          "accent": "rose"
+        },
+        {
+          "text": "immortality",
+          "accent": "gold"
+        },
+        {
+          "text": "estranged father",
+          "accent": "sage"
+        },
+        {
+          "text": "372 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In a New York where some live three hundred years, a high achiever is drawn toward those refusing forever.",
+      "aside": "For anyone who has ever treated a green juice as a personality.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol20882042w",
+      "title": "The Companions",
+      "author": "Katie M. Flynn",
+      "isbn": "9781982122157",
+      "pageCount": 272,
+      "popularity": 3,
+      "genres": [
+        "Science Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "uploaded minds",
+          "accent": "rose"
+        },
+        {
+          "text": "quarantine",
+          "accent": "gold"
+        },
+        {
+          "text": "robot rights",
+          "accent": "sage"
+        },
+        {
+          "text": "272 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "In quarantined California, the dead return as rentable companions owned by the company that built them.",
+      "aside": "Read the terms and conditions, then read them again, preferably while still alive.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol19765057w",
+      "title": "Unholy land",
+      "author": "Lavie Tidhar",
+      "isbn": "9781616963040",
+      "pageCount": 295,
+      "popularity": 7,
+      "genres": [
+        "Science Fiction",
+        "Mystery & Thriller"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "alternate history",
+          "accent": "rose"
+        },
+        {
+          "text": "parallel worlds",
+          "accent": "gold"
+        },
+        {
+          "text": "murder suspect",
+          "accent": "sage"
+        },
+        {
+          "text": "295 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A pulp writer returns to a Jewish state in East Africa and becomes a suspect as realities bleed together.",
+      "aside": "Going home is always disorienting, though usually your hometown stays in one universe.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol26519094w",
+      "title": "This Time Tomorrow",
+      "author": "Emma Straub",
+      "isbn": "9780593713082",
+      "pageCount": 328,
+      "popularity": 42,
+      "genres": [
+        "Science Fiction",
+        "Contemporary"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "time travel",
+          "accent": "rose"
+        },
+        {
+          "text": "father and daughter",
+          "accent": "gold"
+        },
+        {
+          "text": "second chances",
+          "accent": "sage"
+        },
+        {
+          "text": "328 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "On the morning after turning forty, Alice wakes at sixteen, with her ailing father young again.",
+      "aside": "You would fix your love life; she keeps looking at her dad, and so will you.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol18191892w",
+      "title": "The Dreamers",
+      "author": "Karen Thompson Walker",
+      "isbn": "9780812994162",
+      "pageCount": 320,
+      "popularity": 23,
+      "genres": [
+        "Science Fiction",
+        "Literary Fiction"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs",
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "mystery illness",
+          "accent": "rose"
+        },
+        {
+          "text": "quarantine",
+          "accent": "gold"
+        },
+        {
+          "text": "college town",
+          "accent": "sage"
+        },
+        {
+          "text": "320 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A sleeping sickness spreads from a college dorm through a small town, filling victims with vivid dreams.",
+      "aside": "Ideal bedtime reading, if you never intended to sleep again.",
+      "cover": "c5"
     }
   ]
 }
