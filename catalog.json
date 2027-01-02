@@ -1,5 +1,5 @@
 {
-  "version": 117,
+  "version": 118,
   "retired": {
     "ol19661009w": "tattooist",
     "ol20742637w": "guestlist"
@@ -62113,6 +62113,348 @@
       "blurb": "Dumped at the airport, Asher recruits a grounded pilot as his partner in a round-the-world reality race.",
       "aside": "Rebounding over mozzarella sticks with a stranger in uniform is, apparently, a strategy.",
       "cover": "c5"
+    },
+    {
+      "id": "ol24151366w",
+      "title": "My Heart Is a Chainsaw",
+      "author": "Stephen Graham Jones",
+      "isbn": "9781982137632",
+      "pageCount": 416,
+      "popularity": 42,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "slasher superfan",
+          "accent": "rose"
+        },
+        {
+          "text": "final girl",
+          "accent": "gold"
+        },
+        {
+          "text": "small town",
+          "accent": "sage"
+        },
+        {
+          "text": "416 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A slasher-obsessed teen is sure a real massacre is starting in her mountain town.",
+      "aside": "Jade has seen every horror movie ever made, and she would love for someone to finally listen.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol42396331w",
+      "title": "Hemlock and Silver",
+      "author": "T. Kingfisher",
+      "isbn": "9781035052691",
+      "pageCount": 368,
+      "popularity": 9,
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "talking animals"
+      ],
+      "tags": [
+        {
+          "text": "fairytale retelling",
+          "accent": "rose"
+        },
+        {
+          "text": "mirror world",
+          "accent": "gold"
+        },
+        {
+          "text": "poison expert",
+          "accent": "sage"
+        },
+        {
+          "text": "368 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A healer who doses herself with poison must save the king's dying daughter, Snow.",
+      "aside": "You know how the apple goes, but you have not met this woman's notes on it.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol16152191w",
+      "title": "The devil in silver",
+      "author": "Victor LaValle",
+      "isbn": "9781400069866",
+      "pageCount": 432,
+      "popularity": 21,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "psych ward",
+          "accent": "rose"
+        },
+        {
+          "text": "unlikely allies",
+          "accent": "gold"
+        },
+        {
+          "text": "monster in the halls",
+          "accent": "sage"
+        },
+        {
+          "text": "432 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Wrongly committed to a psychiatric hospital, Pepper rallies fellow patients against the devil stalking its halls.",
+      "aside": "Night rounds are bad enough before something with hooves starts making them.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol42552307w",
+      "title": "King Sorrow",
+      "author": "Joe Hill",
+      "isbn": "9780062200600",
+      "pageCount": 837,
+      "popularity": 16,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "dragon bargain",
+          "accent": "rose"
+        },
+        {
+          "text": "college friends",
+          "accent": "gold"
+        },
+        {
+          "text": "dark pact",
+          "accent": "sage"
+        },
+        {
+          "text": "837 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Six friends summon a dragon to solve one problem and owe it a sacrifice every year.",
+      "aside": "Your group project was never this binding, and it still felt like it.",
+      "cover": "c4"
+    },
+    {
+      "id": "ol42426081w",
+      "title": "The Starving Saints",
+      "author": "Caitlin Starling",
+      "isbn": "9780063418837",
+      "pageCount": 352,
+      "popularity": 18,
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [
+        "multiple POVs"
+      ],
+      "tags": [
+        {
+          "text": "castle under siege",
+          "accent": "rose"
+        },
+        {
+          "text": "uncanny saints",
+          "accent": "gold"
+        },
+        {
+          "text": "sapphic tension",
+          "accent": "sage"
+        },
+        {
+          "text": "352 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Saints arrive to feed a starving castle, and three women notice what the feasts really cost.",
+      "aside": "Maybe ask what is on the platter before you go back for seconds.",
+      "cover": "c5"
+    },
+    {
+      "id": "ol6220705w",
+      "title": "Dark Harvest",
+      "author": "Norman Partridge",
+      "isbn": "9781587671470",
+      "pageCount": 178,
+      "popularity": 50,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "Halloween ritual",
+          "accent": "rose"
+        },
+        {
+          "text": "small town secret",
+          "accent": "gold"
+        },
+        {
+          "text": "the hunt",
+          "accent": "sage"
+        },
+        {
+          "text": "178 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "Every Halloween, a town's teenage boys hunt the knife-wielding October Boy for a way out.",
+      "aside": "Short, mean and over in a night, much like your candy supply.",
+      "cover": "c1"
+    },
+    {
+      "id": "ol16653954w",
+      "title": "A Short Stay in Hell",
+      "author": "Steven L. Peck",
+      "isbn": "9780983748441",
+      "pageCount": 108,
+      "popularity": 284,
+      "genres": [
+        "Horror",
+        "Literary Fiction"
+      ],
+      "pace": "Steady",
+      "romanceLevel": "A little is nice",
+      "spiceLevel": "Fade to black",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "infinite library",
+          "accent": "rose"
+        },
+        {
+          "text": "afterlife",
+          "accent": "gold"
+        },
+        {
+          "text": "existential dread",
+          "accent": "sage"
+        },
+        {
+          "text": "108 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A dead man must search an almost endless library for the one book telling his life.",
+      "aside": "You think your reading pile is long, which is adorable.",
+      "cover": "c2"
+    },
+    {
+      "id": "ol42410218w",
+      "title": "Bat Eater",
+      "author": "Kylie Lee Baker",
+      "isbn": "9781399729819",
+      "pageCount": 304,
+      "popularity": 11,
+      "genres": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "pace": "Fast-paced",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [
+        "present tense"
+      ],
+      "tags": [
+        {
+          "text": "hungry ghosts",
+          "accent": "rose"
+        },
+        {
+          "text": "crime scene cleaner",
+          "accent": "gold"
+        },
+        {
+          "text": "grief",
+          "accent": "sage"
+        },
+        {
+          "text": "304 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "A crime scene cleaner haunted by her sister's murder keeps finding dead bats at her jobs.",
+      "aside": "Skip the Hungry Ghost Festival prep if you like, but your aunt did warn you.",
+      "cover": "c3"
+    },
+    {
+      "id": "ol37615779w",
+      "title": "Horror Movie",
+      "author": "Paul Tremblay",
+      "isbn": "9781420520057",
+      "pageCount": 364,
+      "popularity": 16,
+      "genres": [
+        "Horror"
+      ],
+      "pace": "Slow burn",
+      "romanceLevel": "Not really my thing",
+      "spiceLevel": "Closed door",
+      "contentFlags": [],
+      "tags": [
+        {
+          "text": "cursed film",
+          "accent": "rose"
+        },
+        {
+          "text": "unreliable memory",
+          "accent": "gold"
+        },
+        {
+          "text": "Hollywood reboot",
+          "accent": "sage"
+        },
+        {
+          "text": "364 pages",
+          "accent": "textSoft"
+        }
+      ],
+      "blurb": "The last surviving cast member of a notorious lost horror film is pulled into its reboot.",
+      "aside": "Three scenes leaked and you would absolutely have watched them.",
+      "cover": "c4"
     }
   ]
 }
